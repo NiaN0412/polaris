@@ -26,8 +26,9 @@ button { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); b
 #steps li { margin: 6px 0; color: #c4d2e6 }
 #steps li.gate { color: #d9b8ff }
 
-#stage { position: relative; min-width: 0; min-height: 0 }
-#canvasWrap { position: absolute; inset: 0; touch-action: none }
+/* overflow + isolation：CSS2D 標籤自帶 z-index，必須關在舞台裡，否則會蓋到工具列與下方面板 */
+#stage { position: relative; min-width: 0; min-height: 0; overflow: hidden; isolation: isolate }
+#canvasWrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; touch-action: none }
 #canvasWrap canvas { display: block }
 #toolbar { position: absolute; z-index: 5; top: 10px; left: 10px; right: 10px; display: flex; gap: 8px; flex-wrap: wrap; pointer-events: none }
 #toolbar > * { pointer-events: auto }
@@ -42,11 +43,13 @@ button { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); b
 #selCard .sub { color: var(--mute); font-size: 12px; margin: 2px 0 8px }
 #selCard button { margin: 3px 4px 0 0 }
 
-.nl { font-size: 11px; color: #dce8fa; background: rgba(10, 16, 28, .72); padding: 1px 5px; border-radius: 5px; white-space: nowrap; transform: translateY(-14px) }
+/* 標籤位置由 CSS2DObject.center 控制（renderer 會覆寫 transform），這裡只管外觀 */
+.nl { font-size: 11px; line-height: 15px; color: #dce8fa; background: rgba(10, 16, 28, .72); padding: 1px 5px; border-radius: 5px; white-space: nowrap }
 .nl.exit { color: #7dffc4 }
 .nl.paid { color: #e2c6ff }
+.nl.onroute { border: 1px solid rgba(34, 224, 255, .6); color: #fff }
 .fl { font-size: 13px; font-weight: 700; color: #fff; background: rgba(34, 224, 255, .18); border: 1px solid rgba(34, 224, 255, .4); padding: 2px 8px; border-radius: 6px }
-.pin { font-size: 12px; font-weight: 700; color: #fff; padding: 2px 8px; border-radius: 10px; transform: translateY(-30px) }
+.pin { font-size: 12px; font-weight: 700; color: #fff; padding: 2px 8px; border-radius: 10px; white-space: nowrap }
 .pin.from { background: #2b7fff } .pin.to { background: #ff8a2b }
 
 #toasts { position: fixed; z-index: 50; top: 12px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; gap: 6px; align-items: center; pointer-events: none }

@@ -12,6 +12,19 @@ const vOffset = (t: EdgeType) => (t === 'stairs' ? -2.5 : t === 'elevator' ? 2.5
 
 export type ViewKind = 'oblique' | 'side' | 'top';
 
+/** 標籤優先序：碰撞時高者保留。 */
+const PRI = { pin: 100, floor: 90, route: 80, exit: 40, node: 10 } as const;
+
+interface LabelEntry { obj: CSS2DObject; w: number; h: number; pri: number }
+type Rect = [number, number, number, number];
+
+/** 粗估標籤像素寬度（避免每幀量 DOM）：CJK 字 = 字級寬，其餘約 0.6 倍。 */
+function estimateWidth(text: string, fontPx: number, padX: number) {
+  let w = 0;
+  for (const ch of text) w += ch.charCodeAt(0) > 0xff ? fontPx : fontPx * 0.6;
+  return Math.ceil(w + padX * 2);
+}
+
 export interface SceneState {
   focus: string;                       // 'all' 或樓層 id
   route: Route | null;
@@ -33,14 +46,21 @@ export class StationScene {
   private camGoal: { p: THREE.Vector3; t: THREE.Vector3 } | null = null;
   private floorY = new Map<string, number>();
   private gap = 62;
+  private labelList: LabelEntry[] = [];
+  private avoid: HTMLElement[];
+  private avoidRects: Rect[] = [];
+  private size = { w: 0, h: 0 };
+  private bounds = new THREE.Box3();
   onPick: (id: string | null) => void = () => {};
 
   private container: HTMLElement;
   private idx: StationIndex;
 
-  constructor(container: HTMLElement, idx: StationIndex) {
+  /** avoid：疊在畫面上的 UI（工具列、資訊卡），標籤不會畫在它們底下。 */
+  constructor(container: HTMLElement, idx: StationIndex, avoid: HTMLElement[] = []) {
     this.container = container;
     this.idx = idx;
+    this.avoid = avoid;
     this.scene.background = new THREE.Color(0x0d1420);
     this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     container.appendChild(this.renderer.domElement);
@@ -49,13 +69,22 @@ export class StationScene {
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
     this.controls.enableDamping = true;
     this.controls.minDistance = 60;
-    this.controls.maxDistance = 1500;
+    this.controls.maxDistance = 1100;
+    // 不准轉到樓板底下，避免手機上滑幾下就翻面、視角亂掉
+    this.controls.maxPolarAngle = Math.PI * 0.49;
+    this.controls.rotateSpeed = 0.7;
+    this.controls.addEventListener('change', () => this.clampTarget());
     Object.values(this.groups).forEach(g => this.scene.add(g));
 
     const floors = [...idx.station.floors].sort((a, b) => a.level - b.level);
     floors.forEach((f, i) => this.floorY.set(f.id, i * this.gap));
+    // 平移邊界：注視點不能離開車站範圍
+    this.bounds.set(new THREE.Vector3(-190, -20, -140), new THREE.Vector3(190, (floors.length - 1) * this.gap + 20, 110));
 
     new ResizeObserver(() => this.resize()).observe(container);
+    // 工具列換行、資訊卡出現/隱藏都會改變尺寸 → 重算遮擋區
+    const ro = new ResizeObserver(() => this.measureAvoid());
+    avoid.forEach(el => ro.observe(el));
     this.resize();
     this.bindPicking();
     this.setView('oblique', false);
@@ -67,13 +96,16 @@ export class StationScene {
     return new THREE.Vector3(n.x + dx, this.floorY.get(n.floor) ?? 0, n.z);
   }
 
-  private label(text: string, cls: string, parent: THREE.Object3D, offset = new THREE.Vector3()) {
+  private label(text: string, cls: string, parent: THREE.Object3D, pri: number, offset = new THREE.Vector3(), centerY = 0.5) {
     const el = document.createElement('div');
     el.className = cls;
     el.textContent = text;
     const o = new CSS2DObject(el);
     o.position.copy(offset);
+    o.center.set(0.5, centerY);   // centerY > 1：標籤浮在錨點上方
     parent.add(o);
+    const big = pri >= PRI.floor;
+    this.labelList.push({ obj: o, pri, w: estimateWidth(text, big ? 13 : 11, big ? 8 : 5), h: big ? 24 : 19 });
   }
 
   private clear(g: THREE.Group) {
@@ -90,6 +122,7 @@ export class StationScene {
     Object.values(this.groups).forEach(g => this.clear(g));
     this.pickables = [];
     this.pins = [];
+    this.labelList = [];
     const keep = new Set<string>(s.route?.nodes ?? []);
     if (s.from) keep.add(s.from);
     if (s.to) keep.add(s.to);
@@ -105,7 +138,7 @@ export class StationScene {
       const outline = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color, transparent: true, opacity: on ? 0.9 : 0.2 }));
       outline.position.copy(slab.position);
       this.groups.floors.add(slab, outline);
-      this.label(f.name, 'fl', this.groups.floors, new THREE.Vector3(-165, y + 6, -115));
+      this.label(f.name, 'fl', this.groups.floors, PRI.floor, new THREE.Vector3(-165, y + 6, -115));
     });
 
     for (const e of this.idx.station.edges) {
@@ -134,7 +167,9 @@ export class StationScene {
       this.groups.nodes.add(m);
       this.pickables.push(m);
       const cls = 'nl' + (n.kind === 'exit' ? ' exit' : n.area !== 'free' ? ' paid' : '');
-      this.label(n.code ?? n.name, cls, m);
+      const onRoute = keep.has(n.id);
+      const pri = onRoute ? PRI.route : n.kind === 'exit' ? PRI.exit : PRI.node;
+      this.label(n.code ?? n.name, cls + (onRoute ? ' onroute' : ''), m, pri, undefined, 1.35);
     }
 
     if (s.route) {
@@ -161,7 +196,7 @@ export class StationScene {
     cone.rotation.x = Math.PI;
     cone.position.y = 9;
     g.add(cone);
-    this.label(text, `pin ${cls}`, g, new THREE.Vector3(0, 16, 0));
+    this.label(text, `pin ${cls}`, g, PRI.pin, new THREE.Vector3(0, 16, 0), 1);
     g.position.copy(this.pos(id));
     this.groups.pins.add(g);
     this.pins.push(g);
@@ -182,6 +217,8 @@ export class StationScene {
   private resize() {
     const w = this.container.clientWidth, h = this.container.clientHeight;
     if (!w || !h) return;
+    this.size = { w, h };
+    this.measureAvoid();
     this.renderer.setSize(w, h);
     this.labels.setSize(w, h);
     this.camera.aspect = w / h;
@@ -197,7 +234,51 @@ export class StationScene {
     for (const p of this.pins) p.children[0]!.position.y = 9 + Math.sin(t / 300) * 1.6;
     this.controls.update();
     this.renderer.render(this.scene, this.camera);
+    this.declutter();
     this.labels.render(this.scene, this.camera);
+  }
+
+  /** 平移時注視點超出車站範圍就拉回（相機一起平移，視角不變）。 */
+  private clampTarget() {
+    const t = this.controls.target;
+    const d = this.bounds.clampPoint(t, new THREE.Vector3()).sub(t);
+    if (d.lengthSq() > 1e-6) {
+      t.add(d);
+      this.camera.position.add(d);
+    }
+  }
+
+  /** 遮擋區（工具列、資訊卡）以容器座標記錄；版面變動時呼叫。 */
+  measureAvoid() {
+    const base = this.container.getBoundingClientRect();
+    this.avoidRects = this.avoid
+      .filter(el => !el.hidden && el.offsetParent !== null)
+      .map(el => {
+        const r = el.getBoundingClientRect();
+        return [r.left - base.left, r.top - base.top, r.right - base.left, r.bottom - base.top] as Rect;
+      });
+  }
+
+  /**
+   * 標籤避讓：依優先序貪婪擺放，與已放的標籤或 UI 重疊、或超出畫面就隱藏。
+   * 不論怎麼旋轉縮放，畫面上都不會疊成一團；放大後被藏的標籤會自然出現。
+   */
+  private declutter() {
+    const { w, h } = this.size;
+    const placed: Rect[] = [...this.avoidRects];
+    const v = new THREE.Vector3();
+    const pad = 2;
+    for (const L of [...this.labelList].sort((a, b) => b.pri - a.pri)) {
+      L.obj.getWorldPosition(v).project(this.camera);
+      if (v.z < -1 || v.z > 1) { L.obj.visible = false; continue; }
+      const cx = ((v.x + 1) / 2) * w, cy = ((1 - v.y) / 2) * h;
+      const x0 = cx - L.w * L.obj.center.x, y0 = cy - L.h * L.obj.center.y;
+      const box: Rect = [x0 - pad, y0 - pad, x0 + L.w + pad, y0 + L.h + pad];
+      const inView = box[0] >= 0 && box[1] >= 0 && box[2] <= w && box[3] <= h;
+      const hit = placed.some(p => box[0] < p[2] && box[2] > p[0] && box[1] < p[3] && box[3] > p[1]);
+      L.obj.visible = inView && !hit;
+      if (L.obj.visible) placed.push(box);
+    }
   }
 
   private bindPicking() {

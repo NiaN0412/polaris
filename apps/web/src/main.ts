@@ -31,7 +31,7 @@ if (!idx.nodes.has(S.from!)) S.from = station.nodes[0]?.id ?? null;
 if (!idx.nodes.has(S.to!)) S.to = station.nodes[1]?.id ?? null;
 
 $('simWarn').hidden = !station.meta.simulated;
-const scene = new StationScene($('canvasWrap'), idx);
+const scene = new StationScene($('canvasWrap'), idx, [$('floorTabs'), $('viewTabs'), $('selCard')]);
 
 // ---------- 選單 ----------
 const floorsTopDown = [...station.floors].sort((a, b) => b.level - a.level);
