@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1420">
+  <title>Polaris 北車導航</title>
+</head>
+<body>
+  <div id="app">
+    <main id="stage">
+      <div id="toolbar">
+        <div id="floorTabs" class="seg"></div>
+        <div class="seg" id="viewTabs">
+          <button data-view="oblique" class="on">斜視</button>
+          <button data-view="side">側視</button>
+          <button data-view="top">俯視</button>
+        </div>
+      </div>
+      <div id="canvasWrap"></div>
+      <div id="legend">
+        <span><i style="background:#6b7a90"></i>平路</span>
+        <span><i style="background:#ff8a65"></i>樓梯</span>
+        <span><i style="background:#ffd54f"></i>手扶梯</span>
+        <span><i style="background:#4dd0a1"></i>電梯</span>
+        <span><i style="background:#c77dff"></i>閘門</span>
+        <span><i style="background:#ff3b30"></i>封閉</span>
+      </div>
+      <div id="selCard" hidden></div>
+    </main>
+
+    <aside id="panel">
+      <header>
+        <h1>★ Polaris <small>v2 · Phase 0</small></h1>
+        <div id="status" class="status"><span class="dot"></span><span id="statusText">連線中…</span></div>
+        <div id="simWarn" class="warn" hidden>⚠ 目前為<b>示意資料</b>（非真實測繪）</div>
+      </header>
+
+      <section class="card">
+        <label>出發地 <select id="fromSel"></select></label>
+        <label>目的地 <select id="toSel"></select></label>
+        <label>模式
+          <select id="modeSel">
+            <option value="normal">一般</option>
+            <option value="luggage">🧳 行李箱</option>
+            <option value="wheelchair">♿ 輪椅</option>
+            <option value="rush">🏃 趕車</option>
+          </select>
+        </label>
+        <div id="fromDesc" class="desc"></div>
+        <div id="routeSum" class="sum"></div>
+        <ol id="steps"></ol>
+      </section>
+    </aside>
+  </div>
+  <div id="toasts"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

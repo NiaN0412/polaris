@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "name": "台北車站（示意資料・非真實測繪）",
+    "version": 2,
+    "simulated": true,
+    "note": "v1 示意資料轉成 v2 格式：加上付費區、閘門、單向手扶梯與營業時間。正式資料會用編輯器重建。"
+  },
+  "floors": [
+    { "id": "1F", "name": "1F 地面", "level": 0 },
+    { "id": "B1", "name": "B1", "level": -1 },
+    { "id": "B2", "name": "B2", "level": -2 },
+    { "id": "B3", "name": "B3", "level": -3 },
+    { "id": "B4", "name": "B4", "level": -4 }
+  ],
+  "nodes": [
+    { "id": "TRA_HALL", "name": "台鐵一樓大廳", "floor": "1F", "x": 0, "z": 0, "kind": "poi", "area": "free", "zone": "台鐵", "landmark": "大廳中央" },
+    { "id": "PLAZA", "name": "站前廣場", "floor": "1F", "x": 0, "z": -45, "kind": "poi", "area": "free", "zone": "站前廣場", "landmark": "廣場中央" },
+    { "id": "TRA_GATE", "name": "台鐵剪票口", "floor": "1F", "x": -20, "z": 8, "kind": "gate", "area": "paid:TRA", "zone": "台鐵", "landmark": "剪票口內" },
+
+    { "id": "Y22", "name": "Y22出口", "code": "Y22", "floor": "B1", "x": -140, "z": -90, "kind": "exit", "area": "free", "zone": "Y區", "landmark": "西端Y22出口旁" },
+    { "id": "Y_CEN", "name": "Y12出口", "code": "Y12", "floor": "B1", "x": -40, "z": -90, "kind": "exit", "area": "free", "zone": "Y區", "landmark": "中段Y12出口旁" },
+    { "id": "Y_ACC", "name": "Y區飾品街", "floor": "B1", "x": 10, "z": -90, "kind": "shop", "area": "free", "zone": "Y區", "landmark": "飾品街中段" },
+    { "id": "Y1", "name": "Y1出口", "code": "Y1", "floor": "B1", "x": 60, "z": -90, "kind": "exit", "area": "free", "zone": "Y區", "landmark": "東端Y1出口旁" },
+    { "id": "K_W", "name": "K區西側", "floor": "B1", "x": -55, "z": -50, "kind": "shop", "area": "free", "zone": "K區", "landmark": "動漫店街西側" },
+    { "id": "K_MID", "name": "K區中央", "floor": "B1", "x": 0, "z": -50, "kind": "junction", "area": "free", "zone": "K區", "landmark": "動漫店街中央、往站前廣場階梯旁" },
+    { "id": "K_E", "name": "K區東側", "floor": "B1", "x": 55, "z": -50, "kind": "shop", "area": "free", "zone": "K區", "landmark": "動漫店街東側" },
+    { "id": "AMRT", "name": "機場捷運A1大廳", "floor": "B1", "x": -80, "z": -20, "kind": "poi", "area": "free", "zone": "機場捷運", "landmark": "A1大廳售票機旁" },
+    { "id": "B1_CEN", "name": "B1中央穿堂", "floor": "B1", "x": 0, "z": -15, "kind": "junction", "area": "free", "zone": "中央穿堂", "landmark": "電扶梯與電梯旁" },
+    { "id": "Z_W", "name": "Z2出口", "code": "Z2", "floor": "B1", "x": -110, "z": 35, "kind": "exit", "area": "free", "zone": "Z區", "landmark": "西端Z2出口旁" },
+    { "id": "Z_MC", "name": "Z區麥當勞", "floor": "B1", "x": -45, "z": 35, "kind": "shop", "area": "free", "zone": "Z區", "landmark": "麥當勞旁" },
+    { "id": "Z_ES", "name": "Z區誠品", "floor": "B1", "x": 10, "z": 35, "kind": "shop", "area": "free", "zone": "Z區", "landmark": "誠品前方" },
+    { "id": "Z8", "name": "Z8出口", "code": "Z8", "floor": "B1", "x": 60, "z": 35, "kind": "exit", "area": "free", "zone": "Z區", "landmark": "Z8出口旁" },
+
+    { "id": "B2_CEN", "name": "B2中央穿堂", "floor": "B2", "x": 0, "z": -5, "kind": "junction", "area": "free", "zone": "中央穿堂", "landmark": "手扶梯旁" },
+    { "id": "TRA_PLAT", "name": "台鐵月台", "floor": "B2", "x": -20, "z": -30, "kind": "platform", "area": "paid:TRA", "zone": "台鐵", "landmark": "月台層" },
+    { "id": "THSR", "name": "高鐵售票區", "floor": "B2", "x": -65, "z": 10, "kind": "poi", "area": "free", "zone": "高鐵", "landmark": "售票區與閘門外" },
+    { "id": "BL_HALL", "name": "板南線穿堂", "floor": "B2", "x": 70, "z": 15, "kind": "junction", "area": "free", "zone": "板南線", "landmark": "穿堂閘門外" },
+    { "id": "BL_GATE", "name": "板南線閘門", "floor": "B2", "x": 82, "z": 15, "kind": "gate", "area": "paid:MRT", "zone": "板南線", "landmark": "閘門內" },
+
+    { "id": "RED_HALL", "name": "淡水信義線穿堂", "floor": "B3", "x": 0, "z": 5, "kind": "junction", "area": "free", "zone": "淡水信義線", "landmark": "B3穿堂閘門外" },
+    { "id": "RED_GATE", "name": "淡水信義線閘門", "floor": "B3", "x": 0, "z": 18, "kind": "gate", "area": "paid:MRT", "zone": "淡水信義線", "landmark": "閘門內" },
+    { "id": "BL_PLAT", "name": "板南線月台", "floor": "B3", "x": 80, "z": 20, "kind": "platform", "area": "paid:MRT", "zone": "板南線", "landmark": "月台層" },
+
+    { "id": "RED_PLAT", "name": "淡水信義線月台", "floor": "B4", "x": 0, "z": 18, "kind": "platform", "area": "paid:MRT", "zone": "淡水信義線", "landmark": "月台層" }
+  ],
+  "edges": [
+    { "from": "Y22", "to": "Y_CEN", "type": "walk", "dist": 100, "hours": { "open": "07:00", "close": "22:00" } },
+    { "from": "Y_CEN", "to": "Y_ACC", "type": "walk", "dist": 50, "hours": { "open": "07:00", "close": "22:00" } },
+    { "from": "Y_ACC", "to": "Y1", "type": "walk", "dist": 50, "hours": { "open": "07:00", "close": "22:00" } },
+    { "from": "Y_ACC", "to": "K_MID", "type": "stairs", "dist": 40, "hours": { "open": "07:00", "close": "22:00" } },
+    { "from": "Y1", "to": "K_E", "type": "walk", "dist": 50 },
+    { "from": "K_W", "to": "K_MID", "type": "walk", "dist": 55 },
+    { "from": "K_MID", "to": "K_E", "type": "walk", "dist": 55 },
+    { "from": "K_MID", "to": "B1_CEN", "type": "walk", "dist": 35 },
+    { "from": "K_W", "to": "AMRT", "type": "walk", "dist": 40 },
+    { "from": "AMRT", "to": "B1_CEN", "type": "walk", "dist": 85 },
+    { "from": "B1_CEN", "to": "Z_ES", "type": "walk", "dist": 50 },
+    { "from": "Z_ES", "to": "Z_MC", "type": "walk", "dist": 55 },
+    { "from": "Z_MC", "to": "Z_W", "type": "walk", "dist": 65 },
+    { "from": "Z_ES", "to": "Z8", "type": "walk", "dist": 50 },
+
+    { "from": "PLAZA", "to": "TRA_HALL", "type": "walk", "dist": 45 },
+    { "from": "PLAZA", "to": "K_MID", "type": "stairs", "dist": 20 },
+    { "from": "PLAZA", "to": "K_MID", "type": "escalator", "dist": 20, "oneway": true },
+
+    { "from": "TRA_HALL", "to": "B1_CEN", "type": "stairs", "dist": 25 },
+    { "from": "TRA_HALL", "to": "B1_CEN", "type": "escalator", "dist": 25, "oneway": true },
+    { "from": "B1_CEN", "to": "TRA_HALL", "type": "escalator", "dist": 25, "oneway": true },
+    { "from": "TRA_HALL", "to": "B1_CEN", "type": "elevator", "dist": 25 },
+
+    { "from": "B1_CEN", "to": "B2_CEN", "type": "stairs", "dist": 20 },
+    { "from": "B1_CEN", "to": "B2_CEN", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "B2_CEN", "to": "B1_CEN", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "B1_CEN", "to": "B2_CEN", "type": "elevator", "dist": 20 },
+
+    { "from": "TRA_HALL", "to": "TRA_GATE", "type": "gate", "dist": 10 },
+    { "from": "TRA_GATE", "to": "TRA_PLAT", "type": "stairs", "dist": 30 },
+    { "from": "TRA_GATE", "to": "TRA_PLAT", "type": "escalator", "dist": 30, "oneway": true },
+    { "from": "TRA_PLAT", "to": "TRA_GATE", "type": "escalator", "dist": 30, "oneway": true },
+    { "from": "TRA_GATE", "to": "TRA_PLAT", "type": "elevator", "dist": 30 },
+    { "from": "TRA_PLAT", "to": "B2_CEN", "type": "gate", "dist": 40 },
+
+    { "from": "B2_CEN", "to": "THSR", "type": "walk", "dist": 60 },
+    { "from": "B2_CEN", "to": "BL_HALL", "type": "walk", "dist": 75 },
+
+    { "from": "B2_CEN", "to": "RED_HALL", "type": "stairs", "dist": 20 },
+    { "from": "B2_CEN", "to": "RED_HALL", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "RED_HALL", "to": "B2_CEN", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "B2_CEN", "to": "RED_HALL", "type": "elevator", "dist": 20 },
+
+    { "from": "RED_HALL", "to": "RED_GATE", "type": "gate", "dist": 10 },
+    { "from": "RED_GATE", "to": "RED_PLAT", "type": "stairs", "dist": 20 },
+    { "from": "RED_GATE", "to": "RED_PLAT", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "RED_PLAT", "to": "RED_GATE", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "RED_GATE", "to": "RED_PLAT", "type": "elevator", "dist": 20 },
+    { "from": "RED_GATE", "to": "BL_PLAT", "type": "walk", "dist": 90 },
+
+    { "from": "BL_HALL", "to": "BL_GATE", "type": "gate", "dist": 10 },
+    { "from": "BL_GATE", "to": "BL_PLAT", "type": "stairs", "dist": 20 },
+    { "from": "BL_GATE", "to": "BL_PLAT", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "BL_PLAT", "to": "BL_GATE", "type": "escalator", "dist": 20, "oneway": true },
+    { "from": "BL_GATE", "to": "BL_PLAT", "type": "elevator", "dist": 20 },
+
+    { "from": "Z8", "to": "BL_HALL", "type": "stairs", "dist": 25 },
+    { "from": "Z8", "to": "BL_HALL", "type": "escalator", "dist": 25, "oneway": true }
+  ]
+}

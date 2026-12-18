@@ -1,0 +1,27 @@
+{
+  "name": "polaris",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c cyan,magenta \"npm run dev -w @polaris/server\" \"npm run dev -w @polaris/web\"",
+    "build": "npm run build -w @polaris/web",
+    "start": "npm run start -w @polaris/server",
+    "test": "vitest run",
+    "validate": "node scripts/validate-station.ts",
+    "typecheck": "tsc -p packages/core && tsc -p apps/server && tsc -p apps/web",
+    "tunnel": "cloudflared tunnel --url http://localhost:8787"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
