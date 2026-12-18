@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1420">
+  <title>Polaris 地圖編輯器</title>
+</head>
+<body>
+  <div id="ed">
+    <header id="edTop">
+      <b class="brand">★ Polaris 編輯器</b>
+      <div id="floorTabs" class="seg"></div>
+      <div id="tools" class="seg">
+        <button data-tool="select" title="V">選取 <kbd>V</kbd></button>
+        <button data-tool="node" title="N">節點 <kbd>N</kbd></button>
+        <button data-tool="edge" title="E">連線 <kbd>E</kbd></button>
+        <button data-tool="plan" title="P">底圖 <kbd>P</kbd></button>
+      </div>
+      <label class="chk"><input type="checkbox" id="ghost" checked> 顯示上下層</label>
+      <span class="grow"></span>
+      <button id="undoBtn" title="Ctrl+Z">↶</button>
+      <button id="redoBtn" title="Ctrl+Y">↷</button>
+      <button id="importBtn">匯入</button>
+      <button id="exportBtn">匯出 JSON</button>
+      <button id="saveBtn" class="primary" title="Ctrl+S">存到伺服器</button>
+      <input type="file" id="importFile" accept=".json,application/json" hidden>
+    </header>
+
+    <main id="edStage">
+      <canvas id="edCanvas"></canvas>
+      <div id="hint"></div>
+      <div id="coord"></div>
+    </main>
+
+    <aside id="edSide">
+      <section class="card" id="permCard"></section>
+      <section class="card" id="inspector"></section>
+      <section class="card" id="planCard"></section>
+      <section class="card">
+        <h3>驗證 <span id="issueCount"></span></h3>
+        <ul id="issues"></ul>
+      </section>
+      <section class="card" id="metaCard"></section>
+    </aside>
+  </div>
+  <input type="file" id="planFile" accept="image/png,image/jpeg,image/webp" hidden>
+  <div id="toasts"></div>
+  <script type="module" src="/src/editor.ts"></script>
+</body>
+</html>

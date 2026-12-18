@@ -27,6 +27,11 @@ const S = {
   mode: 'normal' as Mode,
   route: null as Route | null,
 };
+const kept = sessionStorage.getItem('polaris.keep');
+if (kept) {
+  sessionStorage.removeItem('polaris.keep');
+  try { Object.assign(S, JSON.parse(kept)); } catch { /* 忽略壞資料 */ }
+}
 if (!idx.nodes.has(S.from!)) S.from = station.nodes[0]?.id ?? null;
 if (!idx.nodes.has(S.to!)) S.to = station.nodes[1]?.id ?? null;
 
@@ -95,6 +100,7 @@ function update() {
 function render() {
   if (S.from) fromSel.value = S.from;
   if (S.to) toSel.value = S.to;
+  modeSel.value = S.mode;
   $('fromDesc').textContent = S.from ? `你在：${describeLocation(idx, S.from)!.text}` : '';
   const sum = $('routeSum'), ol = $('steps');
   ol.innerHTML = '';
@@ -131,6 +137,12 @@ function connect(retry = 0) {
       S.states = { ...S.states, [m.id]: { status: m.status, verifiedAt: m.verifiedAt } };
       toast(m.status === 'closed' ? '🚧 有路段封閉，已重新規劃' : '✅ 路段狀態更新');
       update();
+    }
+    if (m.t === 'station') {
+      // 編輯器存了新地圖：保留出發地／目的地／模式後重新載入
+      sessionStorage.setItem('polaris.keep', JSON.stringify({ from: S.from, to: S.to, mode: S.mode }));
+      toast('🗺 地圖資料已更新，重新載入中…', 1500);
+      setTimeout(() => location.reload(), 1200);
     }
   };
 }

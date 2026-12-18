@@ -8,3 +8,8 @@ dist/
 .env.*
 *.log
 .DS_Store
+
+# 官方平面圖有著作權，只留在本機；存檔備份也不進版控
+data/plans/
+data/backups/
+*.tmp

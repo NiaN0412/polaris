@@ -57,14 +57,16 @@
 
 ### Phase 0 — 基礎建設（約 1 天）
 
-> **進度（2026-12-18）**：✅ Node 26、✅ git、✅ TS monorepo（core / server / web）、✅ 有向路徑核心＋付費區／閘門／單向手扶梯／營業時間、✅ 資料驗證、✅ 16 個測試、✅ WebSocket 推送封路。
-> ⏳ 還沒做：Cloudflare Tunnel（https、手機驗收）、推上 GitHub。
+> **✅ 完成（2026-12-18）**：Node 26、git、TS monorepo（core / server / web）、有向路徑核心＋付費區／閘門／單向手扶梯／營業時間、資料驗證、WebSocket 推送封路、Cloudflare Tunnel 手機驗收通過（另修正手機上 3D 標籤重疊）、推上 GitHub（NiaN0412/polaris）。
 - 建立 git repo 並推上 GitHub，避免再發生 A3
 - 決定技術棧（見第三節的決策）
 - 準備部署：開發時用 Cloudflare Tunnel 拿到 https 網址；正式版部署到雲端
 - **驗收標準**：手機用行動網路打開 https 網址，看得到畫面
 
 ### Phase 1 — 空間模型 v2 與資料工具（最重要）
+
+> **進度（2026-12-18）**：✅ 資料編輯器 `/editor`（底圖、兩點校正、連線工具、跨樓層連線、復原、草稿暫存、即時驗證、存檔熱更新）、✅ 驗證加強（付費區進出閘門、孤立節點、重複邊、距離合理性、營業時間格式，並標出問題位置）、✅ 寫入權限（本機或 EDITOR_TOKEN）、✅ 資料來源調查（[docs/SOURCES.md](docs/SOURCES.md)）、23 個測試。
+> ⏳ 還沒做：實際描圖建立 B1＋轉乘資料（要先決定要不要匯入 OSM，見 SOURCES.md 的授權注意）。
 - **新的資料結構**
   - 節點：`id, floor, x, z, kind（出入口/閘門/電梯/樓梯口/手扶梯口/店家/指示牌/路口）, area（free｜paid:MRT｜paid:TRA｜paid:THSR｜paid:A1）, landmarks[], signs[]`
   - 邊：`from, to, type, dist, oneway, hours, width, steps`

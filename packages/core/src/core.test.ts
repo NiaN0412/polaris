@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import sample from '../../../data/station.sample.json' with { type: 'json' };
 import {
-  confidence, describeLocation, findRoute, indexStation, loadStation, validateStation,
+  calibratePlan, confidence, describeLocation, findRoute, indexStation, loadStation, planToWorld,
+  suggestDist, validateStation, worldToPlan,
   type RawStation, type Route, type Station,
 } from './index.ts';
 
@@ -102,14 +103,69 @@ describe('confidence', () => {
 describe('validateStation', () => {
   it('抓出沒有閘門的跨區邊', () => {
     const st = tiny([{ from: 'A', to: 'P', type: 'walk', dist: 10 }], { P: 'paid:MRT' });
-    expect(validateStation(st).some(i => i.level === 'error' && i.msg.includes('不是 gate'))).toBe(true);
+    const issue = validateStation(st).find(i => i.level === 'error' && i.msg.includes('不是閘門'));
+    expect(issue?.edge).toBe('A>P:walk');
   });
   it('抓出單向死路', () => {
     const st = tiny([
       { from: 'A', to: 'B', type: 'walk', dist: 10 },
       { from: 'B', to: 'C', type: 'escalator', dist: 10, oneway: true },
     ]);
-    expect(validateStation(st).some(i => i.msg.includes('出不來'))).toBe(true);
+    expect(validateStation(st).some(i => i.msg.includes('出不來') && i.node === 'C')).toBe(true);
+  });
+  it('付費區只有進站閘門時報錯', () => {
+    const st = tiny([
+      { from: 'A', to: 'P', type: 'gate', dist: 5, oneway: true },
+      { from: 'P', to: 'Q', type: 'walk', dist: 5 },
+    ], { P: 'paid:MRT', Q: 'paid:MRT' });
+    const msgs = validateStation(st).map(i => i.msg);
+    expect(msgs.some(m => m.includes('paid:MRT 沒有可以離開的閘門'))).toBe(true);
+    expect(msgs.some(m => m.includes('沒有可以進入'))).toBe(false);
+  });
+  it('抓出孤立節點', () => {
+    const st = tiny([{ from: 'A', to: 'B', type: 'walk', dist: 10 }]);
+    st.nodes.push({ ...st.nodes[0]!, id: 'LONE' });
+    const lone = validateStation(st).filter(i => i.node === 'LONE');
+    expect(lone.map(i => i.msg)).toEqual(['節點 LONE 沒有連到任何邊（孤立）']);
+  });
+  it('抓出雙向重複的邊，但允許上下兩條單向手扶梯', () => {
+    const dup = tiny([{ from: 'A', to: 'B', type: 'walk', dist: 10 }, { from: 'B', to: 'A', type: 'walk', dist: 10 }]);
+    expect(validateStation(dup).some(i => i.msg.includes('重複'))).toBe(true);
+    const pair = tiny([
+      { from: 'A', to: 'B', type: 'escalator', dist: 10, oneway: true },
+      { from: 'B', to: 'A', type: 'escalator', dist: 10, oneway: true },
+    ]);
+    expect(validateStation(pair).some(i => i.msg.includes('重複'))).toBe(false);
+  });
+  it('營業時間格式錯誤', () => {
+    const st = tiny([{ from: 'A', to: 'B', type: 'walk', dist: 10, hours: { open: '7:00', close: '22:00' } }]);
+    expect(validateStation(st).some(i => i.level === 'error' && i.msg.includes('HH:MM'))).toBe(true);
+  });
+});
+
+describe('geometry', () => {
+  const plan = { file: 'x.png', x: 10, z: -5, scale: 0.2, rotation: 30 };
+  it('planToWorld 與 worldToPlan 互為反函數', () => {
+    const w = planToWorld(plan, 120, 45);
+    const p = worldToPlan(plan, w.x, w.z);
+    expect(p.u).toBeCloseTo(120, 6);
+    expect(p.v).toBeCloseTo(45, 6);
+  });
+  it('兩點校正後距離正確，且第一點位置不變', () => {
+    const a = { u: 100, v: 100 }, b = { u: 400, v: 500 };   // 500 像素
+    const before = planToWorld(plan, a.u, a.v);
+    const next = calibratePlan(plan, a, b, 80);
+    expect(next.scale).toBeCloseTo(0.16, 9);
+    const wa = planToWorld(next, a.u, a.v), wb = planToWorld(next, b.u, b.v);
+    expect(Math.hypot(wb.x - wa.x, wb.z - wa.z)).toBeCloseTo(80, 6);
+    expect(wa.x).toBeCloseTo(before.x, 6);
+    expect(wa.z).toBeCloseTo(before.z, 6);
+  });
+  it('suggestDist：平面取直線距離，樓梯加上每層等效距離', () => {
+    const a = idx.nodes.get('Z_MC')!;
+    const b = { ...a, x: a.x + 3, z: a.z + 4 };
+    expect(suggestDist(a, b, 'walk')).toBe(5);
+    expect(suggestDist(a, b, 'stairs', 1)).toBe(20);
   });
 });
 

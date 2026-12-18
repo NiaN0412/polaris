@@ -1,0 +1,736 @@
+{
+  "meta": {
+    "name": "台北車站（示意資料・非真實測繪）",
+    "version": 2,
+    "simulated": true,
+    "note": "v1 示意資料轉成 v2 格式：加上付費區、閘門、單向手扶梯與營業時間。正式資料會用編輯器重建。",
+    "updatedAt": "2026-12-18T05:57:45.659Z"
+  },
+  "floors": [
+    {
+      "id": "1F",
+      "name": "1F 地面",
+      "level": 0
+    },
+    {
+      "id": "B1",
+      "name": "B1",
+      "level": -1
+    },
+    {
+      "id": "B2",
+      "name": "B2",
+      "level": -2
+    },
+    {
+      "id": "B3",
+      "name": "B3",
+      "level": -3
+    },
+    {
+      "id": "B4",
+      "name": "B4",
+      "level": -4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "TRA_HALL",
+      "name": "台鐵一樓大廳",
+      "floor": "1F",
+      "x": 0,
+      "z": 0,
+      "kind": "poi",
+      "area": "free",
+      "zone": "台鐵",
+      "landmark": "大廳中央"
+    },
+    {
+      "id": "PLAZA",
+      "name": "站前廣場",
+      "floor": "1F",
+      "x": 0,
+      "z": -45,
+      "kind": "poi",
+      "area": "free",
+      "zone": "站前廣場",
+      "landmark": "廣場中央"
+    },
+    {
+      "id": "TRA_GATE",
+      "name": "台鐵剪票口",
+      "floor": "1F",
+      "x": -20,
+      "z": 8,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "剪票口內"
+    },
+    {
+      "id": "Y22",
+      "name": "Y22出口",
+      "code": "Y22",
+      "floor": "B1",
+      "x": -140,
+      "z": -90,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "西端Y22出口旁"
+    },
+    {
+      "id": "Y_CEN",
+      "name": "Y12出口",
+      "code": "Y12",
+      "floor": "B1",
+      "x": -40,
+      "z": -90,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "中段Y12出口旁"
+    },
+    {
+      "id": "Y_ACC",
+      "name": "Y區飾品街",
+      "floor": "B1",
+      "x": 10,
+      "z": -90,
+      "kind": "shop",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "飾品街中段"
+    },
+    {
+      "id": "Y1",
+      "name": "Y1出口",
+      "code": "Y1",
+      "floor": "B1",
+      "x": 60,
+      "z": -90,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "東端Y1出口旁"
+    },
+    {
+      "id": "K_W",
+      "name": "K區西側",
+      "floor": "B1",
+      "x": -55,
+      "z": -50,
+      "kind": "shop",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "動漫店街西側"
+    },
+    {
+      "id": "K_MID",
+      "name": "K區中央",
+      "floor": "B1",
+      "x": 0,
+      "z": -50,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "動漫店街中央、往站前廣場階梯旁"
+    },
+    {
+      "id": "K_E",
+      "name": "K區東側",
+      "floor": "B1",
+      "x": 55,
+      "z": -50,
+      "kind": "shop",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "動漫店街東側"
+    },
+    {
+      "id": "AMRT",
+      "name": "機場捷運A1大廳",
+      "floor": "B1",
+      "x": -80,
+      "z": -20,
+      "kind": "poi",
+      "area": "free",
+      "zone": "機場捷運",
+      "landmark": "A1大廳售票機旁"
+    },
+    {
+      "id": "B1_CEN",
+      "name": "B1中央穿堂",
+      "floor": "B1",
+      "x": 0,
+      "z": -15,
+      "kind": "junction",
+      "area": "free",
+      "zone": "中央穿堂",
+      "landmark": "電扶梯與電梯旁"
+    },
+    {
+      "id": "Z_W",
+      "name": "Z2出口",
+      "code": "Z2",
+      "floor": "B1",
+      "x": -110,
+      "z": 35,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "西端Z2出口旁"
+    },
+    {
+      "id": "Z_MC",
+      "name": "Z區麥當勞",
+      "floor": "B1",
+      "x": -45,
+      "z": 35,
+      "kind": "shop",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "麥當勞旁"
+    },
+    {
+      "id": "Z_ES",
+      "name": "Z區誠品",
+      "floor": "B1",
+      "x": 10,
+      "z": 35,
+      "kind": "shop",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "誠品前方"
+    },
+    {
+      "id": "Z8",
+      "name": "Z8出口",
+      "code": "Z8",
+      "floor": "B1",
+      "x": 60,
+      "z": 35,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "Z8出口旁"
+    },
+    {
+      "id": "B2_CEN",
+      "name": "B2中央穿堂",
+      "floor": "B2",
+      "x": 0,
+      "z": -5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "中央穿堂",
+      "landmark": "手扶梯旁"
+    },
+    {
+      "id": "TRA_PLAT",
+      "name": "台鐵月台",
+      "floor": "B2",
+      "x": -20,
+      "z": -30,
+      "kind": "platform",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "月台層"
+    },
+    {
+      "id": "THSR",
+      "name": "高鐵售票區",
+      "floor": "B2",
+      "x": -65,
+      "z": 10,
+      "kind": "poi",
+      "area": "free",
+      "zone": "高鐵",
+      "landmark": "售票區與閘門外"
+    },
+    {
+      "id": "BL_HALL",
+      "name": "板南線穿堂",
+      "floor": "B2",
+      "x": 70,
+      "z": 15,
+      "kind": "junction",
+      "area": "free",
+      "zone": "板南線",
+      "landmark": "穿堂閘門外"
+    },
+    {
+      "id": "BL_GATE",
+      "name": "板南線閘門",
+      "floor": "B2",
+      "x": 82,
+      "z": 15,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "板南線",
+      "landmark": "閘門內"
+    },
+    {
+      "id": "RED_HALL",
+      "name": "淡水信義線穿堂",
+      "floor": "B3",
+      "x": 0,
+      "z": 5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "淡水信義線",
+      "landmark": "B3穿堂閘門外"
+    },
+    {
+      "id": "RED_GATE",
+      "name": "淡水信義線閘門",
+      "floor": "B3",
+      "x": 0,
+      "z": 18,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "淡水信義線",
+      "landmark": "閘門內"
+    },
+    {
+      "id": "BL_PLAT",
+      "name": "板南線月台",
+      "floor": "B3",
+      "x": 80,
+      "z": 20,
+      "kind": "platform",
+      "area": "paid:MRT",
+      "zone": "板南線",
+      "landmark": "月台層"
+    },
+    {
+      "id": "RED_PLAT",
+      "name": "淡水信義線月台",
+      "floor": "B4",
+      "x": 0,
+      "z": 18,
+      "kind": "platform",
+      "area": "paid:MRT",
+      "zone": "淡水信義線",
+      "landmark": "月台層"
+    },
+    {
+      "id": "1F-001",
+      "name": "",
+      "floor": "1F",
+      "x": -18,
+      "z": 6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "台鐵",
+      "landmark": ""
+    },
+    {
+      "id": "1F-002",
+      "name": "",
+      "floor": "1F",
+      "x": -12,
+      "z": 6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "台鐵",
+      "landmark": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "Y22",
+      "to": "Y_CEN",
+      "type": "walk",
+      "dist": 100,
+      "hours": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "id": "Y22>Y_CEN:walk"
+    },
+    {
+      "from": "Y_CEN",
+      "to": "Y_ACC",
+      "type": "walk",
+      "dist": 50,
+      "hours": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "id": "Y_CEN>Y_ACC:walk"
+    },
+    {
+      "from": "Y_ACC",
+      "to": "Y1",
+      "type": "walk",
+      "dist": 50,
+      "hours": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "id": "Y_ACC>Y1:walk"
+    },
+    {
+      "from": "Y_ACC",
+      "to": "K_MID",
+      "type": "stairs",
+      "dist": 40,
+      "hours": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "id": "Y_ACC>K_MID:stairs"
+    },
+    {
+      "from": "Y1",
+      "to": "K_E",
+      "type": "walk",
+      "dist": 50,
+      "id": "Y1>K_E:walk"
+    },
+    {
+      "from": "K_W",
+      "to": "K_MID",
+      "type": "walk",
+      "dist": 55,
+      "id": "K_W>K_MID:walk"
+    },
+    {
+      "from": "K_MID",
+      "to": "K_E",
+      "type": "walk",
+      "dist": 55,
+      "id": "K_MID>K_E:walk"
+    },
+    {
+      "from": "K_MID",
+      "to": "B1_CEN",
+      "type": "walk",
+      "dist": 35,
+      "id": "K_MID>B1_CEN:walk"
+    },
+    {
+      "from": "K_W",
+      "to": "AMRT",
+      "type": "walk",
+      "dist": 40,
+      "id": "K_W>AMRT:walk"
+    },
+    {
+      "from": "AMRT",
+      "to": "B1_CEN",
+      "type": "walk",
+      "dist": 85,
+      "id": "AMRT>B1_CEN:walk"
+    },
+    {
+      "from": "B1_CEN",
+      "to": "Z_ES",
+      "type": "walk",
+      "dist": 50,
+      "id": "B1_CEN>Z_ES:walk"
+    },
+    {
+      "from": "Z_ES",
+      "to": "Z_MC",
+      "type": "walk",
+      "dist": 55,
+      "id": "Z_ES>Z_MC:walk"
+    },
+    {
+      "from": "Z_MC",
+      "to": "Z_W",
+      "type": "walk",
+      "dist": 65,
+      "id": "Z_MC>Z_W:walk"
+    },
+    {
+      "from": "Z_ES",
+      "to": "Z8",
+      "type": "walk",
+      "dist": 50,
+      "id": "Z_ES>Z8:walk"
+    },
+    {
+      "from": "PLAZA",
+      "to": "TRA_HALL",
+      "type": "walk",
+      "dist": 45,
+      "id": "PLAZA>TRA_HALL:walk"
+    },
+    {
+      "from": "PLAZA",
+      "to": "K_MID",
+      "type": "stairs",
+      "dist": 20,
+      "id": "PLAZA>K_MID:stairs"
+    },
+    {
+      "from": "PLAZA",
+      "to": "K_MID",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "PLAZA>K_MID:escalator"
+    },
+    {
+      "from": "TRA_HALL",
+      "to": "B1_CEN",
+      "type": "stairs",
+      "dist": 25,
+      "id": "TRA_HALL>B1_CEN:stairs"
+    },
+    {
+      "from": "TRA_HALL",
+      "to": "B1_CEN",
+      "type": "escalator",
+      "dist": 25,
+      "oneway": true,
+      "id": "TRA_HALL>B1_CEN:escalator"
+    },
+    {
+      "from": "B1_CEN",
+      "to": "TRA_HALL",
+      "type": "escalator",
+      "dist": 25,
+      "oneway": true,
+      "id": "B1_CEN>TRA_HALL:escalator"
+    },
+    {
+      "from": "TRA_HALL",
+      "to": "B1_CEN",
+      "type": "elevator",
+      "dist": 25,
+      "id": "TRA_HALL>B1_CEN:elevator"
+    },
+    {
+      "from": "B1_CEN",
+      "to": "B2_CEN",
+      "type": "stairs",
+      "dist": 20,
+      "id": "B1_CEN>B2_CEN:stairs"
+    },
+    {
+      "from": "B1_CEN",
+      "to": "B2_CEN",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "B1_CEN>B2_CEN:escalator"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "B1_CEN",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "B2_CEN>B1_CEN:escalator"
+    },
+    {
+      "from": "B1_CEN",
+      "to": "B2_CEN",
+      "type": "elevator",
+      "dist": 20,
+      "id": "B1_CEN>B2_CEN:elevator"
+    },
+    {
+      "from": "TRA_HALL",
+      "to": "TRA_GATE",
+      "type": "gate",
+      "dist": 10,
+      "id": "TRA_HALL>TRA_GATE:gate"
+    },
+    {
+      "from": "TRA_GATE",
+      "to": "TRA_PLAT",
+      "type": "stairs",
+      "dist": 30,
+      "id": "TRA_GATE>TRA_PLAT:stairs"
+    },
+    {
+      "from": "TRA_GATE",
+      "to": "TRA_PLAT",
+      "type": "escalator",
+      "dist": 30,
+      "oneway": true,
+      "id": "TRA_GATE>TRA_PLAT:escalator"
+    },
+    {
+      "from": "TRA_PLAT",
+      "to": "TRA_GATE",
+      "type": "escalator",
+      "dist": 30,
+      "oneway": true,
+      "id": "TRA_PLAT>TRA_GATE:escalator"
+    },
+    {
+      "from": "TRA_GATE",
+      "to": "TRA_PLAT",
+      "type": "elevator",
+      "dist": 30,
+      "id": "TRA_GATE>TRA_PLAT:elevator"
+    },
+    {
+      "from": "TRA_PLAT",
+      "to": "B2_CEN",
+      "type": "gate",
+      "dist": 40,
+      "id": "TRA_PLAT>B2_CEN:gate"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "THSR",
+      "type": "walk",
+      "dist": 60,
+      "id": "B2_CEN>THSR:walk"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "BL_HALL",
+      "type": "walk",
+      "dist": 75,
+      "id": "B2_CEN>BL_HALL:walk"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "RED_HALL",
+      "type": "stairs",
+      "dist": 20,
+      "id": "B2_CEN>RED_HALL:stairs"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "RED_HALL",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "B2_CEN>RED_HALL:escalator"
+    },
+    {
+      "from": "RED_HALL",
+      "to": "B2_CEN",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "RED_HALL>B2_CEN:escalator"
+    },
+    {
+      "from": "B2_CEN",
+      "to": "RED_HALL",
+      "type": "elevator",
+      "dist": 20,
+      "id": "B2_CEN>RED_HALL:elevator"
+    },
+    {
+      "from": "RED_HALL",
+      "to": "RED_GATE",
+      "type": "gate",
+      "dist": 10,
+      "id": "RED_HALL>RED_GATE:gate"
+    },
+    {
+      "from": "RED_GATE",
+      "to": "RED_PLAT",
+      "type": "stairs",
+      "dist": 20,
+      "id": "RED_GATE>RED_PLAT:stairs"
+    },
+    {
+      "from": "RED_GATE",
+      "to": "RED_PLAT",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "RED_GATE>RED_PLAT:escalator"
+    },
+    {
+      "from": "RED_PLAT",
+      "to": "RED_GATE",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "RED_PLAT>RED_GATE:escalator"
+    },
+    {
+      "from": "RED_GATE",
+      "to": "RED_PLAT",
+      "type": "elevator",
+      "dist": 20,
+      "id": "RED_GATE>RED_PLAT:elevator"
+    },
+    {
+      "from": "RED_GATE",
+      "to": "BL_PLAT",
+      "type": "walk",
+      "dist": 90,
+      "id": "RED_GATE>BL_PLAT:walk"
+    },
+    {
+      "from": "BL_HALL",
+      "to": "BL_GATE",
+      "type": "gate",
+      "dist": 10,
+      "id": "BL_HALL>BL_GATE:gate"
+    },
+    {
+      "from": "BL_GATE",
+      "to": "BL_PLAT",
+      "type": "stairs",
+      "dist": 20,
+      "id": "BL_GATE>BL_PLAT:stairs"
+    },
+    {
+      "from": "BL_GATE",
+      "to": "BL_PLAT",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "BL_GATE>BL_PLAT:escalator"
+    },
+    {
+      "from": "BL_PLAT",
+      "to": "BL_GATE",
+      "type": "escalator",
+      "dist": 20,
+      "oneway": true,
+      "id": "BL_PLAT>BL_GATE:escalator"
+    },
+    {
+      "from": "BL_GATE",
+      "to": "BL_PLAT",
+      "type": "elevator",
+      "dist": 20,
+      "id": "BL_GATE>BL_PLAT:elevator"
+    },
+    {
+      "from": "Z8",
+      "to": "BL_HALL",
+      "type": "stairs",
+      "dist": 25,
+      "id": "Z8>BL_HALL:stairs"
+    },
+    {
+      "from": "Z8",
+      "to": "BL_HALL",
+      "type": "escalator",
+      "dist": 25,
+      "oneway": true,
+      "id": "Z8>BL_HALL:escalator"
+    },
+    {
+      "id": "1F-002>1F-001:walk",
+      "from": "1F-002",
+      "to": "1F-001",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "1F-001>TRA_GATE:gate",
+      "from": "1F-001",
+      "to": "TRA_GATE",
+      "type": "gate",
+      "dist": 3
+    }
+  ]
+}
