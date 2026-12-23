@@ -13,6 +13,7 @@
     "test": "vitest run",
     "validate": "node scripts/validate-station.ts",
     "import:osm": "node scripts/osm-import.ts",
+    "trace:core": "node scripts/trace-metro-core.ts",
     "typecheck": "tsc -p packages/core && tsc -p apps/server && tsc -p apps/web && tsc -p scripts",
     "tunnel": "cloudflared tunnel --url http://localhost:8787"
   },

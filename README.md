@@ -76,3 +76,15 @@ npm run import:osm              # 用已下載的資料重新轉換
 
 **授權**：`data/station.osm.json` 以及由它修改而來的資料衍生自 OpenStreetMap，
 依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) 釋出，須標示「© OpenStreetMap contributors」。
+
+## 核心轉乘路網（描圖草稿）
+
+```bash
+npm run trace:core            # 產生 data/station.core.json
+npm run trace:core -- --apply # 另外寫入 data/station.json（舊檔先備份）
+```
+
+依北捷「台北車站資訊圖」描出 B1 大廳、台鐵／高鐵閘門與月台、B3 轉乘通道、板南線與淡水信義線。
+節點以平面圖像素記錄，B1–B3 會和底圖（`data/plans/metro-B1.png` 等，自行放置、不進版控）對齊。
+北捷圖是示意圖，位置誤差約 15–25 公尺；手扶梯、閘門位置、台鐵高鐵月台連通都是推測，須現場確認。
+想直接看草稿：伺服器啟動時設 `STATION_FILE=data/station.core.json`。

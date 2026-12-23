@@ -1,0 +1,2496 @@
+{
+  "meta": {
+    "name": "台北車站（核心轉乘路網・描圖草稿）",
+    "version": 2,
+    "simulated": true,
+    "note": "依北捷台北車站資訊圖（BL12R10-SW 26.05）與 OpenStreetMap（© OpenStreetMap contributors，ODbL 1.0）描繪。北捷圖是示意圖，位置誤差約 15–25 公尺；閘門、手扶梯、台鐵高鐵月台連通為推測，未經現場確認。"
+  },
+  "floors": [
+    {
+      "id": "B1",
+      "name": "B1 地下一樓（大廳）",
+      "level": -1,
+      "plan": {
+        "file": "metro-B1.png",
+        "x": -133.66,
+        "z": -333.55,
+        "scale": 0.83259,
+        "rotation": 15.47
+      }
+    },
+    {
+      "id": "B2",
+      "name": "B2 地下二樓（台鐵高鐵月台、板南線大廳）",
+      "level": -2,
+      "plan": {
+        "file": "metro-B2.png",
+        "x": -77.71,
+        "z": -199.78,
+        "scale": 0.56416,
+        "rotation": 16.46
+      }
+    },
+    {
+      "id": "B3",
+      "name": "B3 地下三樓（轉乘通道、板南線月台）",
+      "level": -3,
+      "plan": {
+        "file": "metro-B3.png",
+        "x": -121.75,
+        "z": -210.46,
+        "scale": 0.63103,
+        "rotation": 13.5
+      }
+    },
+    {
+      "id": "B4",
+      "name": "B4 地下四樓（淡水信義線月台）",
+      "level": -4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A1_LINK",
+      "name": "往機場捷運 A1",
+      "floor": "B1",
+      "x": -128.7,
+      "z": -72.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "西端，往桃園機場捷運"
+    },
+    {
+      "id": "B1_NW",
+      "name": "",
+      "floor": "B1",
+      "x": -118.5,
+      "z": -70.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "西區停車場西北角"
+    },
+    {
+      "id": "Y_NW",
+      "name": "往台北地下街（Y區，西）",
+      "floor": "B1",
+      "x": -112.1,
+      "z": -102.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "西區停車場西北角"
+    },
+    {
+      "id": "B1_N1",
+      "name": "",
+      "floor": "B1",
+      "x": -0.8,
+      "z": -46,
+      "kind": "junction",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "西區停車場東北角"
+    },
+    {
+      "id": "Y_N1",
+      "name": "往台北地下街（Y區）",
+      "floor": "B1",
+      "x": 7.1,
+      "z": -79.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "西區停車場東北角"
+    },
+    {
+      "id": "B1_N2",
+      "name": "",
+      "floor": "B1",
+      "x": 53.5,
+      "z": -38.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "中央走道北口"
+    },
+    {
+      "id": "B1_N3",
+      "name": "",
+      "floor": "B1",
+      "x": 83.3,
+      "z": -37.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "台鐵大樓北側"
+    },
+    {
+      "id": "Y_N3",
+      "name": "往台北地下街（Y區，東）",
+      "floor": "B1",
+      "x": 88.1,
+      "z": -55.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "台鐵大樓北側"
+    },
+    {
+      "id": "B1_N4",
+      "name": "",
+      "floor": "B1",
+      "x": 125.5,
+      "z": -24,
+      "kind": "junction",
+      "area": "free",
+      "zone": "北側",
+      "landmark": "東側走道北口"
+    },
+    {
+      "id": "B1_NE",
+      "name": "",
+      "floor": "B1",
+      "x": 145.2,
+      "z": -30,
+      "kind": "junction",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "M1 出口附近"
+    },
+    {
+      "id": "MRT_NE",
+      "name": "捷運東北側大廳",
+      "floor": "B1",
+      "x": 160.1,
+      "z": -41.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "M1、M2 出口之間"
+    },
+    {
+      "id": "M1",
+      "name": "M1 出口（台鐵高鐵北一門）",
+      "floor": "B1",
+      "x": 142.4,
+      "z": -45.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "M1 出口",
+      "code": "M1"
+    },
+    {
+      "id": "M2",
+      "name": "M2 出口（市民大道）",
+      "floor": "B1",
+      "x": 185.8,
+      "z": -38.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "M2 出口",
+      "code": "M2"
+    },
+    {
+      "id": "R_LINK",
+      "name": "往中山地下街（R區）、台北轉運站",
+      "floor": "B1",
+      "x": 173.2,
+      "z": -82.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "東北角"
+    },
+    {
+      "id": "B1_NE_ST",
+      "name": "往 B3 轉乘通道（市民大道側）",
+      "floor": "B1",
+      "x": 172.5,
+      "z": -56.6,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "捷運東北側大廳樓梯口"
+    },
+    {
+      "id": "B1_EL3",
+      "name": "3 號電梯",
+      "floor": "B1",
+      "x": 162.7,
+      "z": -30.9,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "東北側",
+      "landmark": "捷運東北側大廳"
+    },
+    {
+      "id": "B1_W_TR",
+      "name": "",
+      "floor": "B1",
+      "x": -7.1,
+      "z": -13.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "西側",
+      "landmark": "台鐵出站口前"
+    },
+    {
+      "id": "B1_W_HSR",
+      "name": "",
+      "floor": "B1",
+      "x": -16.8,
+      "z": 35.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "西側",
+      "landmark": "高鐵出站口前"
+    },
+    {
+      "id": "B1_C_TR",
+      "name": "",
+      "floor": "B1",
+      "x": 49.3,
+      "z": -8.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "中央",
+      "landmark": "台鐵進站口前"
+    },
+    {
+      "id": "B1_C_HSR",
+      "name": "",
+      "floor": "B1",
+      "x": 40.3,
+      "z": 42.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "中央",
+      "landmark": "高鐵進站口前"
+    },
+    {
+      "id": "B1_E_TR",
+      "name": "",
+      "floor": "B1",
+      "x": 116.2,
+      "z": 12.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "東側",
+      "landmark": "台鐵東出口前"
+    },
+    {
+      "id": "B1_E_HSR",
+      "name": "",
+      "floor": "B1",
+      "x": 103.7,
+      "z": 60.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "東側",
+      "landmark": "高鐵東出口前"
+    },
+    {
+      "id": "TRA_B1_W",
+      "name": "台鐵 B1 付費區（西）",
+      "floor": "B1",
+      "x": 18.8,
+      "z": -16.6,
+      "kind": "junction",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵付費區西側"
+    },
+    {
+      "id": "TRA_B1_E",
+      "name": "台鐵 B1 付費區（東）",
+      "floor": "B1",
+      "x": 82.4,
+      "z": -6,
+      "kind": "junction",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵付費區東側"
+    },
+    {
+      "id": "HSR_B1_W",
+      "name": "高鐵 B1 付費區（西）",
+      "floor": "B1",
+      "x": 5.5,
+      "z": 37.6,
+      "kind": "junction",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵付費區西側"
+    },
+    {
+      "id": "HSR_B1_E",
+      "name": "高鐵 B1 付費區（東）",
+      "floor": "B1",
+      "x": 68.9,
+      "z": 49,
+      "kind": "junction",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵付費區東側"
+    },
+    {
+      "id": "TRA_G_W",
+      "name": "台鐵出站閘門（西）",
+      "floor": "B1",
+      "x": 3.3,
+      "z": -10.6,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵出站口"
+    },
+    {
+      "id": "TRA_G_CW",
+      "name": "台鐵進站閘門（中央西）",
+      "floor": "B1",
+      "x": 38.1,
+      "z": -11.3,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵進站口"
+    },
+    {
+      "id": "TRA_G_CE",
+      "name": "台鐵進站閘門（中央東）",
+      "floor": "B1",
+      "x": 61.8,
+      "z": -6.5,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵進站口"
+    },
+    {
+      "id": "TRA_G_E",
+      "name": "台鐵東出口閘門",
+      "floor": "B1",
+      "x": 105.8,
+      "z": 9.2,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵東出口"
+    },
+    {
+      "id": "HSR_G_W",
+      "name": "高鐵出站閘門（西）",
+      "floor": "B1",
+      "x": -6.8,
+      "z": 38.5,
+      "kind": "gate",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵出站口"
+    },
+    {
+      "id": "HSR_G_CW",
+      "name": "高鐵進站閘門（中央西）",
+      "floor": "B1",
+      "x": 27.9,
+      "z": 41.2,
+      "kind": "gate",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵進站口"
+    },
+    {
+      "id": "HSR_G_CE",
+      "name": "高鐵進站閘門（中央東）",
+      "floor": "B1",
+      "x": 52.4,
+      "z": 46.2,
+      "kind": "gate",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵進站口"
+    },
+    {
+      "id": "HSR_G_E",
+      "name": "高鐵出站閘門（東）",
+      "floor": "B1",
+      "x": 93.3,
+      "z": 57.5,
+      "kind": "gate",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵東出口"
+    },
+    {
+      "id": "B1_SW",
+      "name": "",
+      "floor": "B1",
+      "x": -135.5,
+      "z": 43,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "西區停車場西南角"
+    },
+    {
+      "id": "K_SW",
+      "name": "往 K 區地下街（西）",
+      "floor": "B1",
+      "x": -143.4,
+      "z": 67.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "西區停車場西南角"
+    },
+    {
+      "id": "B1_S1",
+      "name": "",
+      "floor": "B1",
+      "x": -22.7,
+      "z": 65.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "西區停車場東南角"
+    },
+    {
+      "id": "B1_S2",
+      "name": "",
+      "floor": "B1",
+      "x": 36.4,
+      "z": 70,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "中央走道南口"
+    },
+    {
+      "id": "B1_S2B",
+      "name": "",
+      "floor": "B1",
+      "x": 55.3,
+      "z": 73,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "往捷運南側大廳"
+    },
+    {
+      "id": "B1_S3",
+      "name": "",
+      "floor": "B1",
+      "x": 98.3,
+      "z": 81.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "東側走道南口"
+    },
+    {
+      "id": "B1_PW1",
+      "name": "",
+      "floor": "B1",
+      "x": 40.2,
+      "z": 121.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "K 區地下街入口旁"
+    },
+    {
+      "id": "K_LINK",
+      "name": "往 K 區地下街（東森廣場）",
+      "floor": "B1",
+      "x": 26.5,
+      "z": 118.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "K 區地下街入口"
+    },
+    {
+      "id": "B1_PW2",
+      "name": "",
+      "floor": "B1",
+      "x": 38.2,
+      "z": 144.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "捷運南側大廳北邊"
+    },
+    {
+      "id": "B1_PE1",
+      "name": "",
+      "floor": "B1",
+      "x": 86.2,
+      "z": 127.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "M3 通道口"
+    },
+    {
+      "id": "B1_MRT_S",
+      "name": "捷運南側大廳",
+      "floor": "B1",
+      "x": 66.6,
+      "z": 174,
+      "kind": "junction",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "捷運南側大廳"
+    },
+    {
+      "id": "M3",
+      "name": "M3 出口（天成飯店）",
+      "floor": "B1",
+      "x": 87,
+      "z": 166.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "南側",
+      "landmark": "M3 出口",
+      "code": "M3"
+    },
+    {
+      "id": "Z_LINK",
+      "name": "往站前地下街（Z區）",
+      "floor": "B1",
+      "x": -82.6,
+      "z": 151.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "站前地下街入口"
+    },
+    {
+      "id": "B1_SC_W",
+      "name": "",
+      "floor": "B1",
+      "x": -72.2,
+      "z": 148.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M5 出口旁"
+    },
+    {
+      "id": "M5",
+      "name": "M5 出口（站前廣場）",
+      "floor": "B1",
+      "x": -72.2,
+      "z": 123.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M5 出口",
+      "code": "M5"
+    },
+    {
+      "id": "B1_SC_1",
+      "name": "",
+      "floor": "B1",
+      "x": -43.6,
+      "z": 157.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "4 號電梯旁"
+    },
+    {
+      "id": "B1_EL4",
+      "name": "4 號電梯",
+      "floor": "B1",
+      "x": -32.5,
+      "z": 168,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M4、M5 出口之間"
+    },
+    {
+      "id": "B1_ST_W",
+      "name": "往板南線（西側樓梯）",
+      "floor": "B1",
+      "x": -46.7,
+      "z": 169.1,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "西側樓梯口"
+    },
+    {
+      "id": "B1_SC_2",
+      "name": "",
+      "floor": "B1",
+      "x": -8.8,
+      "z": 167.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M4、M6 出口之間"
+    },
+    {
+      "id": "M4",
+      "name": "M4 出口（台鐵高鐵南一門）",
+      "floor": "B1",
+      "x": 7.4,
+      "z": 132.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M4 出口",
+      "code": "M4"
+    },
+    {
+      "id": "M6",
+      "name": "M6 出口（台北凱撒飯店）",
+      "floor": "B1",
+      "x": -24.2,
+      "z": 191,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M6 出口",
+      "code": "M6"
+    },
+    {
+      "id": "B1_ST_M",
+      "name": "往板南線（M4/M6 樓梯）",
+      "floor": "B1",
+      "x": 0.3,
+      "z": 180.7,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M4/M6 樓梯口"
+    },
+    {
+      "id": "B1_SC_2B",
+      "name": "",
+      "floor": "B1",
+      "x": 29.3,
+      "z": 176.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "捷運南側大廳西段"
+    },
+    {
+      "id": "B1_SC_C",
+      "name": "",
+      "floor": "B1",
+      "x": 63.3,
+      "z": 185.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "捷運南側大廳中央"
+    },
+    {
+      "id": "B1_SC_4",
+      "name": "",
+      "floor": "B1",
+      "x": 78.7,
+      "z": 191.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M3、M8 出口之間"
+    },
+    {
+      "id": "M8",
+      "name": "M8 出口（公園路）",
+      "floor": "B1",
+      "x": 60.8,
+      "z": 219.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M8 出口",
+      "code": "M8"
+    },
+    {
+      "id": "B1_ST_E",
+      "name": "往板南線（M3/M8 樓梯）",
+      "floor": "B1",
+      "x": 75.6,
+      "z": 203,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M3/M8 樓梯口"
+    },
+    {
+      "id": "B1_SC_5",
+      "name": "",
+      "floor": "B1",
+      "x": 108.4,
+      "z": 204.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "7 號電梯旁"
+    },
+    {
+      "id": "B1_EL7",
+      "name": "7 號電梯",
+      "floor": "B1",
+      "x": 107.9,
+      "z": 205.6,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "捷運南側大廳東段"
+    },
+    {
+      "id": "B1_ST_E2",
+      "name": "往板南線（東側樓梯）",
+      "floor": "B1",
+      "x": 122.9,
+      "z": 198.3,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "東側樓梯口"
+    },
+    {
+      "id": "B1_SC_E",
+      "name": "",
+      "floor": "B1",
+      "x": 146.9,
+      "z": 197.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M7 出口旁"
+    },
+    {
+      "id": "M7",
+      "name": "M7 出口（中山北路）",
+      "floor": "B1",
+      "x": 160.4,
+      "z": 196.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "捷運南側",
+      "landmark": "M7 出口",
+      "code": "M7"
+    },
+    {
+      "id": "B2_L_W",
+      "name": "板南線西側閘門外",
+      "floor": "B2",
+      "x": -38.5,
+      "z": 171.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "M5 方向樓梯下"
+    },
+    {
+      "id": "B2_L_M",
+      "name": "板南線 M4/M6 閘門外",
+      "floor": "B2",
+      "x": -1,
+      "z": 180.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "M4/M6 方向樓梯下"
+    },
+    {
+      "id": "B2_L_E",
+      "name": "板南線 M3/M8 閘門外",
+      "floor": "B2",
+      "x": 80.4,
+      "z": 206.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "M3/M8 方向樓梯下"
+    },
+    {
+      "id": "B2_L_E2",
+      "name": "板南線 M7 閘門外",
+      "floor": "B2",
+      "x": 117.6,
+      "z": 198.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "M7 方向樓梯下"
+    },
+    {
+      "id": "B2_EL4",
+      "name": "4 號電梯（B2）",
+      "floor": "B2",
+      "x": -32.4,
+      "z": 168,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "西端"
+    },
+    {
+      "id": "B2_EL7",
+      "name": "7 號電梯（B2）",
+      "floor": "B2",
+      "x": 108,
+      "z": 205.6,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "板南線大廳",
+      "landmark": "東端"
+    },
+    {
+      "id": "BL_C_W",
+      "name": "板南線閘門（西）",
+      "floor": "B2",
+      "x": -30.9,
+      "z": 163.5,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "西端"
+    },
+    {
+      "id": "BL_C_1",
+      "name": "",
+      "floor": "B2",
+      "x": -1,
+      "z": 172.3,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往月台樓梯（西）"
+    },
+    {
+      "id": "BL_C_2",
+      "name": "",
+      "floor": "B2",
+      "x": 25.3,
+      "z": 180.1,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往月台樓梯"
+    },
+    {
+      "id": "BL_C_C",
+      "name": "板南線大廳中央",
+      "floor": "B2",
+      "x": 41.5,
+      "z": 184.9,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "6 號電梯旁"
+    },
+    {
+      "id": "BL_EL6",
+      "name": "6 號電梯（B2）",
+      "floor": "B2",
+      "x": 40.8,
+      "z": 187.2,
+      "kind": "elevator",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "中央"
+    },
+    {
+      "id": "BL_C_3",
+      "name": "",
+      "floor": "B2",
+      "x": 57.5,
+      "z": 189.6,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往月台樓梯"
+    },
+    {
+      "id": "BL_C_4",
+      "name": "板南線閘門（東）",
+      "floor": "B2",
+      "x": 84.8,
+      "z": 197.7,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往月台樓梯（東）"
+    },
+    {
+      "id": "BL_C_E",
+      "name": "板南線閘門（M7）",
+      "floor": "B2",
+      "x": 110.1,
+      "z": 199.9,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "東端"
+    },
+    {
+      "id": "BL_STUB_1",
+      "name": "",
+      "floor": "B2",
+      "x": 54.6,
+      "z": 168.7,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往淡水信義線"
+    },
+    {
+      "id": "BL_STUB_2",
+      "name": "往淡水信義線",
+      "floor": "B2",
+      "x": 67.2,
+      "z": 146,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往淡水信義線通道"
+    },
+    {
+      "id": "BL_EL1",
+      "name": "1 號電梯（B2）",
+      "floor": "B2",
+      "x": 72.6,
+      "z": 133.3,
+      "kind": "elevator",
+      "area": "paid:MRT",
+      "zone": "板南線大廳",
+      "landmark": "往淡水信義線通道北端"
+    },
+    {
+      "id": "TRA_P4_W",
+      "name": "台鐵第 4 月台（西段）",
+      "floor": "B2",
+      "x": 15,
+      "z": -14.4,
+      "kind": "platform",
+      "area": "paid:TRA",
+      "zone": "台鐵月台",
+      "landmark": "第 4 月台"
+    },
+    {
+      "id": "TRA_P4_E",
+      "name": "台鐵第 4 月台（東段）",
+      "floor": "B2",
+      "x": 80,
+      "z": -3,
+      "kind": "platform",
+      "area": "paid:TRA",
+      "zone": "台鐵月台",
+      "landmark": "第 4 月台"
+    },
+    {
+      "id": "TRA_P3_W",
+      "name": "台鐵第 3 月台（西段）",
+      "floor": "B2",
+      "x": 15,
+      "z": 0.2,
+      "kind": "platform",
+      "area": "paid:TRA",
+      "zone": "台鐵月台",
+      "landmark": "第 3 月台"
+    },
+    {
+      "id": "TRA_P3_E",
+      "name": "台鐵第 3 月台（東段）",
+      "floor": "B2",
+      "x": 80,
+      "z": 11.5,
+      "kind": "platform",
+      "area": "paid:TRA",
+      "zone": "台鐵月台",
+      "landmark": "第 3 月台"
+    },
+    {
+      "id": "HSR_P2_W",
+      "name": "高鐵第 2 月台（西段）",
+      "floor": "B2",
+      "x": 15,
+      "z": 20.4,
+      "kind": "platform",
+      "area": "paid:THSR",
+      "zone": "高鐵月台",
+      "landmark": "第 2 月台"
+    },
+    {
+      "id": "HSR_P2_E",
+      "name": "高鐵第 2 月台（東段）",
+      "floor": "B2",
+      "x": 80,
+      "z": 31.7,
+      "kind": "platform",
+      "area": "paid:THSR",
+      "zone": "高鐵月台",
+      "landmark": "第 2 月台"
+    },
+    {
+      "id": "HSR_P1_W",
+      "name": "高鐵第 1 月台（西段）",
+      "floor": "B2",
+      "x": 15,
+      "z": 33.9,
+      "kind": "platform",
+      "area": "paid:THSR",
+      "zone": "高鐵月台",
+      "landmark": "第 1 月台"
+    },
+    {
+      "id": "HSR_P1_E",
+      "name": "高鐵第 1 月台（東段）",
+      "floor": "B2",
+      "x": 80,
+      "z": 45.3,
+      "kind": "platform",
+      "area": "paid:THSR",
+      "zone": "高鐵月台",
+      "landmark": "第 1 月台"
+    },
+    {
+      "id": "B3_N",
+      "name": "轉乘通道北端（往 B1 市民大道側）",
+      "floor": "B3",
+      "x": 155.7,
+      "z": -37.9,
+      "kind": "stairs",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "北端樓梯"
+    },
+    {
+      "id": "B3_EL3",
+      "name": "3 號電梯（B3）",
+      "floor": "B3",
+      "x": 162.7,
+      "z": -29.1,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "北端"
+    },
+    {
+      "id": "B3_F_N",
+      "name": "",
+      "floor": "B3",
+      "x": 142.6,
+      "z": -14,
+      "kind": "junction",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "北段"
+    },
+    {
+      "id": "B3_F_W1",
+      "name": "",
+      "floor": "B3",
+      "x": 102.3,
+      "z": 13.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "台鐵 B3 閘門前"
+    },
+    {
+      "id": "B3_F_W2",
+      "name": "",
+      "floor": "B3",
+      "x": 99.7,
+      "z": 37.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "捷運閘門（西）前"
+    },
+    {
+      "id": "B3_F_W3",
+      "name": "",
+      "floor": "B3",
+      "x": 90.4,
+      "z": 54.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "高鐵 B3 閘門前"
+    },
+    {
+      "id": "B3_F_E1",
+      "name": "",
+      "floor": "B3",
+      "x": 137.4,
+      "z": 40,
+      "kind": "junction",
+      "area": "free",
+      "zone": "B3 轉乘通道",
+      "landmark": "捷運閘門（東）前"
+    },
+    {
+      "id": "TRA_B3",
+      "name": "台鐵 B3 付費區",
+      "floor": "B3",
+      "x": 80.2,
+      "z": 5.4,
+      "kind": "junction",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵 B3 驗票閘門內"
+    },
+    {
+      "id": "TRA_B3_G",
+      "name": "台鐵 B3 驗票閘門",
+      "floor": "B3",
+      "x": 87.8,
+      "z": 8.6,
+      "kind": "gate",
+      "area": "paid:TRA",
+      "zone": "台鐵",
+      "landmark": "台鐵 B3 驗票閘門"
+    },
+    {
+      "id": "HSR_B3",
+      "name": "高鐵 B3 付費區",
+      "floor": "B3",
+      "x": 72.6,
+      "z": 48.9,
+      "kind": "junction",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵 B3 驗票閘門內"
+    },
+    {
+      "id": "HSR_B3_G",
+      "name": "高鐵 B3 驗票閘門",
+      "floor": "B3",
+      "x": 81.2,
+      "z": 52.4,
+      "kind": "gate",
+      "area": "paid:THSR",
+      "zone": "高鐵",
+      "landmark": "高鐵 B3 驗票閘門"
+    },
+    {
+      "id": "ISL_GW",
+      "name": "捷運驗票閘門（西）",
+      "floor": "B3",
+      "x": 108.9,
+      "z": 39.6,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "捷運閘門"
+    },
+    {
+      "id": "ISL_GE",
+      "name": "捷運驗票閘門（東）",
+      "floor": "B3",
+      "x": 128.5,
+      "z": 39.1,
+      "kind": "gate",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "捷運閘門"
+    },
+    {
+      "id": "ISL_N",
+      "name": "捷運詢問處",
+      "floor": "B3",
+      "x": 122.6,
+      "z": 23.4,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "詢問處旁"
+    },
+    {
+      "id": "ISL_ST1",
+      "name": "往淡水信義線月台（北）",
+      "floor": "B3",
+      "x": 124.9,
+      "z": 30.7,
+      "kind": "stairs",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "北側樓梯"
+    },
+    {
+      "id": "ISL_EL2",
+      "name": "2 號電梯（B3）",
+      "floor": "B3",
+      "x": 114.4,
+      "z": 53.3,
+      "kind": "elevator",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "中央"
+    },
+    {
+      "id": "ISL_ST2",
+      "name": "往淡水信義線月台（南）",
+      "floor": "B3",
+      "x": 103.9,
+      "z": 76,
+      "kind": "stairs",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "南側樓梯"
+    },
+    {
+      "id": "ISL_S",
+      "name": "",
+      "floor": "B3",
+      "x": 89.3,
+      "z": 99.8,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "往板南線"
+    },
+    {
+      "id": "ISL_SE",
+      "name": "往板南線大廳",
+      "floor": "B3",
+      "x": 66.3,
+      "z": 124.3,
+      "kind": "stairs",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "南端樓梯"
+    },
+    {
+      "id": "ISL_EL1",
+      "name": "1 號電梯（B3）",
+      "floor": "B3",
+      "x": 72.4,
+      "z": 126.8,
+      "kind": "elevator",
+      "area": "paid:MRT",
+      "zone": "B3 捷運付費區",
+      "landmark": "南端"
+    },
+    {
+      "id": "BLP_1",
+      "name": "",
+      "floor": "B3",
+      "x": -15.5,
+      "z": 178.1,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "西段樓梯"
+    },
+    {
+      "id": "BLP_2",
+      "name": "",
+      "floor": "B3",
+      "x": 22,
+      "z": 187.1,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "中西段樓梯"
+    },
+    {
+      "id": "BLP_EL6",
+      "name": "6 號電梯（月台）",
+      "floor": "B3",
+      "x": 41.1,
+      "z": 191.8,
+      "kind": "elevator",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "月台中央"
+    },
+    {
+      "id": "BLP_C",
+      "name": "板南線月台",
+      "floor": "B3",
+      "x": 42.2,
+      "z": 187.1,
+      "kind": "platform",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "月台中央"
+    },
+    {
+      "id": "BLP_3",
+      "name": "",
+      "floor": "B3",
+      "x": 57.3,
+      "z": 195.6,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "中東段樓梯"
+    },
+    {
+      "id": "BLP_4",
+      "name": "",
+      "floor": "B3",
+      "x": 94.8,
+      "z": 204.6,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "板南線月台",
+      "landmark": "東段樓梯"
+    },
+    {
+      "id": "RP_N",
+      "name": "",
+      "floor": "B4",
+      "x": 124.9,
+      "z": 30.7,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "淡水信義線月台",
+      "landmark": "北側樓梯下"
+    },
+    {
+      "id": "RP_C",
+      "name": "淡水信義線月台",
+      "floor": "B4",
+      "x": 114.4,
+      "z": 53.3,
+      "kind": "platform",
+      "area": "paid:MRT",
+      "zone": "淡水信義線月台",
+      "landmark": "2 號電梯旁"
+    },
+    {
+      "id": "RP_S",
+      "name": "",
+      "floor": "B4",
+      "x": 103.9,
+      "z": 76,
+      "kind": "junction",
+      "area": "paid:MRT",
+      "zone": "淡水信義線月台",
+      "landmark": "南側樓梯下"
+    }
+  ],
+  "edges": [
+    {
+      "id": "A1_LINK>B1_NW:walk",
+      "from": "A1_LINK",
+      "to": "B1_NW",
+      "type": "walk",
+      "dist": 10.5
+    },
+    {
+      "id": "B1_NW>Y_NW:walk",
+      "from": "B1_NW",
+      "to": "Y_NW",
+      "type": "walk",
+      "dist": 32.5
+    },
+    {
+      "id": "B1_NW>B1_N1:walk",
+      "from": "B1_NW",
+      "to": "B1_N1",
+      "type": "walk",
+      "dist": 120
+    },
+    {
+      "id": "B1_N1>Y_N1:walk",
+      "from": "B1_N1",
+      "to": "Y_N1",
+      "type": "walk",
+      "dist": 34.5
+    },
+    {
+      "id": "B1_N1>B1_N2:walk",
+      "from": "B1_N1",
+      "to": "B1_N2",
+      "type": "walk",
+      "dist": 55
+    },
+    {
+      "id": "B1_N2>B1_N3:walk",
+      "from": "B1_N2",
+      "to": "B1_N3",
+      "type": "walk",
+      "dist": 30
+    },
+    {
+      "id": "B1_N3>Y_N3:walk",
+      "from": "B1_N3",
+      "to": "Y_N3",
+      "type": "walk",
+      "dist": 18.5
+    },
+    {
+      "id": "B1_N3>B1_N4:walk",
+      "from": "B1_N3",
+      "to": "B1_N4",
+      "type": "walk",
+      "dist": 44.5
+    },
+    {
+      "id": "B1_N4>B1_NE:walk",
+      "from": "B1_N4",
+      "to": "B1_NE",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "B1_NE>M1:walk",
+      "from": "B1_NE",
+      "to": "M1",
+      "type": "walk",
+      "dist": 16
+    },
+    {
+      "id": "B1_NE>MRT_NE:walk",
+      "from": "B1_NE",
+      "to": "MRT_NE",
+      "type": "walk",
+      "dist": 18.5
+    },
+    {
+      "id": "MRT_NE>M2:walk",
+      "from": "MRT_NE",
+      "to": "M2",
+      "type": "walk",
+      "dist": 26
+    },
+    {
+      "id": "MRT_NE>R_LINK:walk",
+      "from": "MRT_NE",
+      "to": "R_LINK",
+      "type": "walk",
+      "dist": 43.5
+    },
+    {
+      "id": "MRT_NE>B1_NE_ST:walk",
+      "from": "MRT_NE",
+      "to": "B1_NE_ST",
+      "type": "walk",
+      "dist": 20
+    },
+    {
+      "id": "MRT_NE>B1_EL3:walk",
+      "from": "MRT_NE",
+      "to": "B1_EL3",
+      "type": "walk",
+      "dist": 10.5
+    },
+    {
+      "id": "B1_NW>B1_SW:walk",
+      "from": "B1_NW",
+      "to": "B1_SW",
+      "type": "walk",
+      "dist": 114.5
+    },
+    {
+      "id": "B1_SW>K_SW:walk",
+      "from": "B1_SW",
+      "to": "K_SW",
+      "type": "walk",
+      "dist": 25.5
+    },
+    {
+      "id": "B1_N1>B1_W_TR:walk",
+      "from": "B1_N1",
+      "to": "B1_W_TR",
+      "type": "walk",
+      "dist": 33
+    },
+    {
+      "id": "B1_W_TR>B1_W_HSR:walk",
+      "from": "B1_W_TR",
+      "to": "B1_W_HSR",
+      "type": "walk",
+      "dist": 50
+    },
+    {
+      "id": "B1_W_HSR>B1_S1:walk",
+      "from": "B1_W_HSR",
+      "to": "B1_S1",
+      "type": "walk",
+      "dist": 30.5
+    },
+    {
+      "id": "B1_N2>B1_C_TR:walk",
+      "from": "B1_N2",
+      "to": "B1_C_TR",
+      "type": "walk",
+      "dist": 30.5
+    },
+    {
+      "id": "B1_C_TR>B1_C_HSR:walk",
+      "from": "B1_C_TR",
+      "to": "B1_C_HSR",
+      "type": "walk",
+      "dist": 52
+    },
+    {
+      "id": "B1_C_HSR>B1_S2:walk",
+      "from": "B1_C_HSR",
+      "to": "B1_S2",
+      "type": "walk",
+      "dist": 27.5
+    },
+    {
+      "id": "B1_N4>B1_E_TR:walk",
+      "from": "B1_N4",
+      "to": "B1_E_TR",
+      "type": "walk",
+      "dist": 37.5
+    },
+    {
+      "id": "B1_E_TR>B1_E_HSR:walk",
+      "from": "B1_E_TR",
+      "to": "B1_E_HSR",
+      "type": "walk",
+      "dist": 50
+    },
+    {
+      "id": "B1_E_HSR>B1_S3:walk",
+      "from": "B1_E_HSR",
+      "to": "B1_S3",
+      "type": "walk",
+      "dist": 22
+    },
+    {
+      "id": "B1_SW>B1_S1:walk",
+      "from": "B1_SW",
+      "to": "B1_S1",
+      "type": "walk",
+      "dist": 115
+    },
+    {
+      "id": "B1_S1>B1_S2:walk",
+      "from": "B1_S1",
+      "to": "B1_S2",
+      "type": "walk",
+      "dist": 59.5
+    },
+    {
+      "id": "B1_S2>B1_S2B:walk",
+      "from": "B1_S2",
+      "to": "B1_S2B",
+      "type": "walk",
+      "dist": 19
+    },
+    {
+      "id": "B1_S2B>B1_S3:walk",
+      "from": "B1_S2B",
+      "to": "B1_S3",
+      "type": "walk",
+      "dist": 44
+    },
+    {
+      "id": "B1_S2B>B1_PW1:walk",
+      "from": "B1_S2B",
+      "to": "B1_PW1",
+      "type": "walk",
+      "dist": 51
+    },
+    {
+      "id": "B1_PW1>K_LINK:walk",
+      "from": "B1_PW1",
+      "to": "K_LINK",
+      "type": "walk",
+      "dist": 14
+    },
+    {
+      "id": "B1_PW1>B1_PW2:walk",
+      "from": "B1_PW1",
+      "to": "B1_PW2",
+      "type": "walk",
+      "dist": 23
+    },
+    {
+      "id": "B1_PW2>B1_SC_2B:walk",
+      "from": "B1_PW2",
+      "to": "B1_SC_2B",
+      "type": "walk",
+      "dist": 33.5
+    },
+    {
+      "id": "B1_S3>B1_PE1:walk",
+      "from": "B1_S3",
+      "to": "B1_PE1",
+      "type": "walk",
+      "dist": 48
+    },
+    {
+      "id": "B1_PE1>M3:walk",
+      "from": "B1_PE1",
+      "to": "M3",
+      "type": "walk",
+      "dist": 38.5
+    },
+    {
+      "id": "B1_PE1>B1_MRT_S:walk",
+      "from": "B1_PE1",
+      "to": "B1_MRT_S",
+      "type": "walk",
+      "dist": 50
+    },
+    {
+      "id": "B1_MRT_S>B1_SC_C:walk",
+      "from": "B1_MRT_S",
+      "to": "B1_SC_C",
+      "type": "walk",
+      "dist": 12
+    },
+    {
+      "id": "Z_LINK>B1_SC_W:walk",
+      "from": "Z_LINK",
+      "to": "B1_SC_W",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "B1_SC_W>M5:walk",
+      "from": "B1_SC_W",
+      "to": "M5",
+      "type": "walk",
+      "dist": 25
+    },
+    {
+      "id": "B1_SC_W>B1_SC_1:walk",
+      "from": "B1_SC_W",
+      "to": "B1_SC_1",
+      "type": "walk",
+      "dist": 30
+    },
+    {
+      "id": "B1_SC_1>B1_EL4:walk",
+      "from": "B1_SC_1",
+      "to": "B1_EL4",
+      "type": "walk",
+      "dist": 15
+    },
+    {
+      "id": "B1_SC_1>B1_ST_W:walk",
+      "from": "B1_SC_1",
+      "to": "B1_ST_W",
+      "type": "walk",
+      "dist": 11.5
+    },
+    {
+      "id": "B1_SC_1>B1_SC_2:walk",
+      "from": "B1_SC_1",
+      "to": "B1_SC_2",
+      "type": "walk",
+      "dist": 36
+    },
+    {
+      "id": "B1_SC_2>M4:walk",
+      "from": "B1_SC_2",
+      "to": "M4",
+      "type": "walk",
+      "dist": 38.5
+    },
+    {
+      "id": "B1_SC_2>M6:walk",
+      "from": "B1_SC_2",
+      "to": "M6",
+      "type": "walk",
+      "dist": 28
+    },
+    {
+      "id": "B1_SC_2>B1_ST_M:walk",
+      "from": "B1_SC_2",
+      "to": "B1_ST_M",
+      "type": "walk",
+      "dist": 16
+    },
+    {
+      "id": "B1_SC_2>B1_SC_2B:walk",
+      "from": "B1_SC_2",
+      "to": "B1_SC_2B",
+      "type": "walk",
+      "dist": 39
+    },
+    {
+      "id": "B1_SC_2B>B1_SC_C:walk",
+      "from": "B1_SC_2B",
+      "to": "B1_SC_C",
+      "type": "walk",
+      "dist": 35.5
+    },
+    {
+      "id": "B1_SC_C>B1_SC_4:walk",
+      "from": "B1_SC_C",
+      "to": "B1_SC_4",
+      "type": "walk",
+      "dist": 16.5
+    },
+    {
+      "id": "B1_SC_4>M8:walk",
+      "from": "B1_SC_4",
+      "to": "M8",
+      "type": "walk",
+      "dist": 32.5
+    },
+    {
+      "id": "B1_SC_4>B1_ST_E:walk",
+      "from": "B1_SC_4",
+      "to": "B1_ST_E",
+      "type": "walk",
+      "dist": 11.5
+    },
+    {
+      "id": "B1_SC_4>B1_SC_5:walk",
+      "from": "B1_SC_4",
+      "to": "B1_SC_5",
+      "type": "walk",
+      "dist": 32.5
+    },
+    {
+      "id": "B1_SC_5>B1_EL7:walk",
+      "from": "B1_SC_5",
+      "to": "B1_EL7",
+      "type": "walk",
+      "dist": 1.5
+    },
+    {
+      "id": "B1_SC_5>B1_ST_E2:walk",
+      "from": "B1_SC_5",
+      "to": "B1_ST_E2",
+      "type": "walk",
+      "dist": 15.5
+    },
+    {
+      "id": "B1_SC_5>B1_SC_E:walk",
+      "from": "B1_SC_5",
+      "to": "B1_SC_E",
+      "type": "walk",
+      "dist": 39
+    },
+    {
+      "id": "B1_SC_E>M7:walk",
+      "from": "B1_SC_E",
+      "to": "M7",
+      "type": "walk",
+      "dist": 13.5
+    },
+    {
+      "id": "B1_W_TR>TRA_G_W:gate",
+      "from": "B1_W_TR",
+      "to": "TRA_G_W",
+      "type": "gate",
+      "dist": 11
+    },
+    {
+      "id": "TRA_G_W>TRA_B1_W:walk",
+      "from": "TRA_G_W",
+      "to": "TRA_B1_W",
+      "type": "walk",
+      "dist": 16.5
+    },
+    {
+      "id": "B1_C_TR>TRA_G_CW:gate",
+      "from": "B1_C_TR",
+      "to": "TRA_G_CW",
+      "type": "gate",
+      "dist": 11.5
+    },
+    {
+      "id": "TRA_G_CW>TRA_B1_W:walk",
+      "from": "TRA_G_CW",
+      "to": "TRA_B1_W",
+      "type": "walk",
+      "dist": 20
+    },
+    {
+      "id": "B1_C_TR>TRA_G_CE:gate",
+      "from": "B1_C_TR",
+      "to": "TRA_G_CE",
+      "type": "gate",
+      "dist": 12.5
+    },
+    {
+      "id": "TRA_G_CE>TRA_B1_E:walk",
+      "from": "TRA_G_CE",
+      "to": "TRA_B1_E",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "B1_E_TR>TRA_G_E:gate",
+      "from": "B1_E_TR",
+      "to": "TRA_G_E",
+      "type": "gate",
+      "dist": 11
+    },
+    {
+      "id": "TRA_G_E>TRA_B1_E:walk",
+      "from": "TRA_G_E",
+      "to": "TRA_B1_E",
+      "type": "walk",
+      "dist": 28
+    },
+    {
+      "id": "B1_W_HSR>HSR_G_W:gate",
+      "from": "B1_W_HSR",
+      "to": "HSR_G_W",
+      "type": "gate",
+      "dist": 10.5
+    },
+    {
+      "id": "HSR_G_W>HSR_B1_W:walk",
+      "from": "HSR_G_W",
+      "to": "HSR_B1_W",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "B1_C_HSR>HSR_G_CW:gate",
+      "from": "B1_C_HSR",
+      "to": "HSR_G_CW",
+      "type": "gate",
+      "dist": 12.5
+    },
+    {
+      "id": "HSR_G_CW>HSR_B1_W:walk",
+      "from": "HSR_G_CW",
+      "to": "HSR_B1_W",
+      "type": "walk",
+      "dist": 22.5
+    },
+    {
+      "id": "B1_C_HSR>HSR_G_CE:gate",
+      "from": "B1_C_HSR",
+      "to": "HSR_G_CE",
+      "type": "gate",
+      "dist": 12.5
+    },
+    {
+      "id": "HSR_G_CE>HSR_B1_E:walk",
+      "from": "HSR_G_CE",
+      "to": "HSR_B1_E",
+      "type": "walk",
+      "dist": 16.5
+    },
+    {
+      "id": "B1_E_HSR>HSR_G_E:gate",
+      "from": "B1_E_HSR",
+      "to": "HSR_G_E",
+      "type": "gate",
+      "dist": 11
+    },
+    {
+      "id": "HSR_G_E>HSR_B1_E:walk",
+      "from": "HSR_G_E",
+      "to": "HSR_B1_E",
+      "type": "walk",
+      "dist": 26
+    },
+    {
+      "id": "TRA_B1_W>TRA_P4_W:stairs",
+      "from": "TRA_B1_W",
+      "to": "TRA_P4_W",
+      "type": "stairs",
+      "dist": 19.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_B1_W>TRA_P3_W:stairs",
+      "from": "TRA_B1_W",
+      "to": "TRA_P3_W",
+      "type": "stairs",
+      "dist": 32,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_B1_E>TRA_P4_E:stairs",
+      "from": "TRA_B1_E",
+      "to": "TRA_P4_E",
+      "type": "stairs",
+      "dist": 19,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_B1_E>TRA_P3_E:stairs",
+      "from": "TRA_B1_E",
+      "to": "TRA_P3_E",
+      "type": "stairs",
+      "dist": 32.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B1_W>HSR_P2_W:stairs",
+      "from": "HSR_B1_W",
+      "to": "HSR_P2_W",
+      "type": "stairs",
+      "dist": 34.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B1_W>HSR_P1_W:stairs",
+      "from": "HSR_B1_W",
+      "to": "HSR_P1_W",
+      "type": "stairs",
+      "dist": 25,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B1_E>HSR_P2_E:stairs",
+      "from": "HSR_B1_E",
+      "to": "HSR_P2_E",
+      "type": "stairs",
+      "dist": 35.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B1_E>HSR_P1_E:stairs",
+      "from": "HSR_B1_E",
+      "to": "HSR_P1_E",
+      "type": "stairs",
+      "dist": 26.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_P4_E>TRA_B1_E:elevator",
+      "from": "TRA_P4_E",
+      "to": "TRA_B1_E",
+      "type": "elevator",
+      "dist": 10,
+      "note": "OSM 標示月台電梯（-2;0），是否停 B1 待確認"
+    },
+    {
+      "id": "TRA_P3_E>TRA_B1_E:elevator",
+      "from": "TRA_P3_E",
+      "to": "TRA_B1_E",
+      "type": "elevator",
+      "dist": 23.5,
+      "note": "OSM 標示月台電梯（-2;0），是否停 B1 待確認"
+    },
+    {
+      "id": "HSR_P2_E>HSR_B1_E:elevator",
+      "from": "HSR_P2_E",
+      "to": "HSR_B1_E",
+      "type": "elevator",
+      "dist": 26.5,
+      "note": "OSM 標示月台電梯（-2;0），是否停 B1 待確認"
+    },
+    {
+      "id": "HSR_P1_E>HSR_B1_E:elevator",
+      "from": "HSR_P1_E",
+      "to": "HSR_B1_E",
+      "type": "elevator",
+      "dist": 17.5,
+      "note": "OSM 標示月台電梯（-2;0），是否停 B1 待確認"
+    },
+    {
+      "id": "TRA_P4_W>TRA_P4_E:walk",
+      "from": "TRA_P4_W",
+      "to": "TRA_P4_E",
+      "type": "walk",
+      "dist": 66
+    },
+    {
+      "id": "TRA_P3_W>TRA_P3_E:walk",
+      "from": "TRA_P3_W",
+      "to": "TRA_P3_E",
+      "type": "walk",
+      "dist": 66
+    },
+    {
+      "id": "HSR_P2_W>HSR_P2_E:walk",
+      "from": "HSR_P2_W",
+      "to": "HSR_P2_E",
+      "type": "walk",
+      "dist": 66
+    },
+    {
+      "id": "HSR_P1_W>HSR_P1_E:walk",
+      "from": "HSR_P1_W",
+      "to": "HSR_P1_E",
+      "type": "walk",
+      "dist": 66
+    },
+    {
+      "id": "TRA_B3>TRA_P4_E:stairs",
+      "from": "TRA_B3",
+      "to": "TRA_P4_E",
+      "type": "stairs",
+      "dist": 23.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_B3>TRA_P3_E:stairs",
+      "from": "TRA_B3",
+      "to": "TRA_P3_E",
+      "type": "stairs",
+      "dist": 21,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B3>HSR_P2_E:stairs",
+      "from": "HSR_B3",
+      "to": "HSR_P2_E",
+      "type": "stairs",
+      "dist": 33.5,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "HSR_B3>HSR_P1_E:stairs",
+      "from": "HSR_B3",
+      "to": "HSR_P1_E",
+      "type": "stairs",
+      "dist": 23,
+      "note": "台鐵／高鐵月台位置取自 OSM、樓梯位置為推測，待現場確認"
+    },
+    {
+      "id": "TRA_B3>TRA_B3_G:walk",
+      "from": "TRA_B3",
+      "to": "TRA_B3_G",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "TRA_B3_G>B3_F_W1:gate",
+      "from": "TRA_B3_G",
+      "to": "B3_F_W1",
+      "type": "gate",
+      "dist": 15.5
+    },
+    {
+      "id": "HSR_B3>HSR_B3_G:walk",
+      "from": "HSR_B3",
+      "to": "HSR_B3_G",
+      "type": "walk",
+      "dist": 9.5
+    },
+    {
+      "id": "HSR_B3_G>B3_F_W3:gate",
+      "from": "HSR_B3_G",
+      "to": "B3_F_W3",
+      "type": "gate",
+      "dist": 9.5
+    },
+    {
+      "id": "B1_NE_ST>B3_N:stairs",
+      "from": "B1_NE_ST",
+      "to": "B3_N",
+      "type": "stairs",
+      "dist": 55,
+      "note": "北捷圖標「市民大道方向」；OSM 此處有往 B3 的手扶梯。只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "B1_EL3>B3_EL3:elevator",
+      "from": "B1_EL3",
+      "to": "B3_EL3",
+      "type": "elevator",
+      "dist": 14
+    },
+    {
+      "id": "B3_EL3>B3_N:walk",
+      "from": "B3_EL3",
+      "to": "B3_N",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "B3_N>B3_F_N:walk",
+      "from": "B3_N",
+      "to": "B3_F_N",
+      "type": "walk",
+      "dist": 27.5
+    },
+    {
+      "id": "B3_F_N>B3_F_W1:walk",
+      "from": "B3_F_N",
+      "to": "B3_F_W1",
+      "type": "walk",
+      "dist": 48.5
+    },
+    {
+      "id": "B3_F_W1>B3_F_W2:walk",
+      "from": "B3_F_W1",
+      "to": "B3_F_W2",
+      "type": "walk",
+      "dist": 24
+    },
+    {
+      "id": "B3_F_W2>B3_F_W3:walk",
+      "from": "B3_F_W2",
+      "to": "B3_F_W3",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "B3_F_N>B3_F_E1:walk",
+      "from": "B3_F_N",
+      "to": "B3_F_E1",
+      "type": "walk",
+      "dist": 54
+    },
+    {
+      "id": "B3_F_W2>ISL_GW:gate",
+      "from": "B3_F_W2",
+      "to": "ISL_GW",
+      "type": "gate",
+      "dist": 9.5
+    },
+    {
+      "id": "B3_F_E1>ISL_GE:gate",
+      "from": "B3_F_E1",
+      "to": "ISL_GE",
+      "type": "gate",
+      "dist": 9
+    },
+    {
+      "id": "ISL_GW>ISL_N:walk",
+      "from": "ISL_GW",
+      "to": "ISL_N",
+      "type": "walk",
+      "dist": 21
+    },
+    {
+      "id": "ISL_GE>ISL_N:walk",
+      "from": "ISL_GE",
+      "to": "ISL_N",
+      "type": "walk",
+      "dist": 17
+    },
+    {
+      "id": "ISL_N>ISL_ST1:walk",
+      "from": "ISL_N",
+      "to": "ISL_ST1",
+      "type": "walk",
+      "dist": 7.5
+    },
+    {
+      "id": "ISL_N>ISL_EL2:walk",
+      "from": "ISL_N",
+      "to": "ISL_EL2",
+      "type": "walk",
+      "dist": 31
+    },
+    {
+      "id": "ISL_EL2>ISL_ST2:walk",
+      "from": "ISL_EL2",
+      "to": "ISL_ST2",
+      "type": "walk",
+      "dist": 25
+    },
+    {
+      "id": "ISL_ST2>ISL_S:walk",
+      "from": "ISL_ST2",
+      "to": "ISL_S",
+      "type": "walk",
+      "dist": 28
+    },
+    {
+      "id": "ISL_S>ISL_SE:walk",
+      "from": "ISL_S",
+      "to": "ISL_SE",
+      "type": "walk",
+      "dist": 33.5,
+      "note": "付費島南段與板南線通道是否相連，待現場確認"
+    },
+    {
+      "id": "ISL_SE>ISL_EL1:walk",
+      "from": "ISL_SE",
+      "to": "ISL_EL1",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "ISL_ST1>RP_N:stairs",
+      "from": "ISL_ST1",
+      "to": "RP_N",
+      "type": "stairs",
+      "dist": 15,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "ISL_ST2>RP_S:stairs",
+      "from": "ISL_ST2",
+      "to": "RP_S",
+      "type": "stairs",
+      "dist": 15,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "ISL_EL2>RP_C:elevator",
+      "from": "ISL_EL2",
+      "to": "RP_C",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "RP_N>RP_C:walk",
+      "from": "RP_N",
+      "to": "RP_C",
+      "type": "walk",
+      "dist": 25
+    },
+    {
+      "id": "RP_C>RP_S:walk",
+      "from": "RP_C",
+      "to": "RP_S",
+      "type": "walk",
+      "dist": 25
+    },
+    {
+      "id": "BL_STUB_2>ISL_SE:stairs",
+      "from": "BL_STUB_2",
+      "to": "ISL_SE",
+      "type": "stairs",
+      "dist": 36.5,
+      "note": "北捷圖標「淡水信義線」。只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "BL_EL1>ISL_EL1:elevator",
+      "from": "BL_EL1",
+      "to": "ISL_EL1",
+      "type": "elevator",
+      "dist": 12.5
+    },
+    {
+      "id": "BL_C_C>BL_STUB_1:walk",
+      "from": "BL_C_C",
+      "to": "BL_STUB_1",
+      "type": "walk",
+      "dist": 21
+    },
+    {
+      "id": "BL_STUB_1>BL_STUB_2:walk",
+      "from": "BL_STUB_1",
+      "to": "BL_STUB_2",
+      "type": "walk",
+      "dist": 26
+    },
+    {
+      "id": "BL_STUB_2>BL_EL1:walk",
+      "from": "BL_STUB_2",
+      "to": "BL_EL1",
+      "type": "walk",
+      "dist": 14
+    },
+    {
+      "id": "B1_ST_W>B2_L_W:stairs",
+      "from": "B1_ST_W",
+      "to": "B2_L_W",
+      "type": "stairs",
+      "dist": 23.5,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "B1_ST_M>B2_L_M:stairs",
+      "from": "B1_ST_M",
+      "to": "B2_L_M",
+      "type": "stairs",
+      "dist": 16.5,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "B1_ST_E>B2_L_E:stairs",
+      "from": "B1_ST_E",
+      "to": "B2_L_E",
+      "type": "stairs",
+      "dist": 21,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "B1_ST_E2>B2_L_E2:stairs",
+      "from": "B1_ST_E2",
+      "to": "B2_L_E2",
+      "type": "stairs",
+      "dist": 20.5,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "B1_EL4>B2_EL4:elevator",
+      "from": "B1_EL4",
+      "to": "B2_EL4",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "B1_EL7>B2_EL7:elevator",
+      "from": "B1_EL7",
+      "to": "B2_EL7",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "B2_L_W>BL_C_W:gate",
+      "from": "B2_L_W",
+      "to": "BL_C_W",
+      "type": "gate",
+      "dist": 11,
+      "note": "OSM 此處有閘門；閘門在 B1 或 B2 待現場確認"
+    },
+    {
+      "id": "B2_EL4>BL_C_W:gate",
+      "from": "B2_EL4",
+      "to": "BL_C_W",
+      "type": "gate",
+      "dist": 4.5,
+      "note": "電梯旁的寬閘門，待確認"
+    },
+    {
+      "id": "B2_L_M>BL_C_1:gate",
+      "from": "B2_L_M",
+      "to": "BL_C_1",
+      "type": "gate",
+      "dist": 8,
+      "note": "閘門位置待現場確認"
+    },
+    {
+      "id": "B2_L_E>BL_C_4:gate",
+      "from": "B2_L_E",
+      "to": "BL_C_4",
+      "type": "gate",
+      "dist": 9.5,
+      "note": "OSM 此處有閘門；閘門在 B1 或 B2 待現場確認"
+    },
+    {
+      "id": "B2_L_E2>BL_C_E:gate",
+      "from": "B2_L_E2",
+      "to": "BL_C_E",
+      "type": "gate",
+      "dist": 7.5,
+      "note": "閘門位置待現場確認"
+    },
+    {
+      "id": "B2_EL7>BL_C_E:gate",
+      "from": "B2_EL7",
+      "to": "BL_C_E",
+      "type": "gate",
+      "dist": 6,
+      "note": "電梯旁的寬閘門，待確認"
+    },
+    {
+      "id": "BL_C_W>BL_C_1:walk",
+      "from": "BL_C_W",
+      "to": "BL_C_1",
+      "type": "walk",
+      "dist": 31
+    },
+    {
+      "id": "BL_C_1>BL_C_2:walk",
+      "from": "BL_C_1",
+      "to": "BL_C_2",
+      "type": "walk",
+      "dist": 27.5
+    },
+    {
+      "id": "BL_C_2>BL_C_C:walk",
+      "from": "BL_C_2",
+      "to": "BL_C_C",
+      "type": "walk",
+      "dist": 17
+    },
+    {
+      "id": "BL_C_C>BL_EL6:walk",
+      "from": "BL_C_C",
+      "to": "BL_EL6",
+      "type": "walk",
+      "dist": 2.5
+    },
+    {
+      "id": "BL_C_C>BL_C_3:walk",
+      "from": "BL_C_C",
+      "to": "BL_C_3",
+      "type": "walk",
+      "dist": 16.5
+    },
+    {
+      "id": "BL_C_3>BL_C_4:walk",
+      "from": "BL_C_3",
+      "to": "BL_C_4",
+      "type": "walk",
+      "dist": 28.5
+    },
+    {
+      "id": "BL_C_4>BL_C_E:walk",
+      "from": "BL_C_4",
+      "to": "BL_C_E",
+      "type": "walk",
+      "dist": 25.5
+    },
+    {
+      "id": "BL_C_1>BLP_1:stairs",
+      "from": "BL_C_1",
+      "to": "BLP_1",
+      "type": "stairs",
+      "dist": 30.5,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "BL_C_2>BLP_2:stairs",
+      "from": "BL_C_2",
+      "to": "BLP_2",
+      "type": "stairs",
+      "dist": 22.5,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "BL_C_3>BLP_3:stairs",
+      "from": "BL_C_3",
+      "to": "BLP_3",
+      "type": "stairs",
+      "dist": 21,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "BL_C_4>BLP_4:stairs",
+      "from": "BL_C_4",
+      "to": "BLP_4",
+      "type": "stairs",
+      "dist": 27,
+      "note": "只描了樓梯；手扶梯位置與方向待現場確認"
+    },
+    {
+      "id": "BL_EL6>BLP_EL6:elevator",
+      "from": "BL_EL6",
+      "to": "BLP_EL6",
+      "type": "elevator",
+      "dist": 10.5
+    },
+    {
+      "id": "BLP_1>BLP_2:walk",
+      "from": "BLP_1",
+      "to": "BLP_2",
+      "type": "walk",
+      "dist": 38.5
+    },
+    {
+      "id": "BLP_2>BLP_EL6:walk",
+      "from": "BLP_2",
+      "to": "BLP_EL6",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "BLP_EL6>BLP_C:walk",
+      "from": "BLP_EL6",
+      "to": "BLP_C",
+      "type": "walk",
+      "dist": 5
+    },
+    {
+      "id": "BLP_EL6>BLP_3:walk",
+      "from": "BLP_EL6",
+      "to": "BLP_3",
+      "type": "walk",
+      "dist": 16.5
+    },
+    {
+      "id": "BLP_3>BLP_4:walk",
+      "from": "BLP_3",
+      "to": "BLP_4",
+      "type": "walk",
+      "dist": 38.5
+    }
+  ]
+}

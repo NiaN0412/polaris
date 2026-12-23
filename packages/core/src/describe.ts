@@ -21,8 +21,12 @@ export function describeLocation(idx: StationIndex, id: string) {
   return { where, tail, text: where + tail };
 }
 
+/** 節點的稱呼：沒有名稱的路口改用位置描述 */
+export const placeName = (n: { name: string; landmark: string; zone: string }) => n.name || n.landmark || n.zone;
+
 export function describeStep(idx: StationIndex, s: RouteStep): string {
-  const a = idx.nodes.get(s.from)!, b = idx.nodes.get(s.to)!;
+  const na = idx.nodes.get(s.from)!, nb = idx.nodes.get(s.to)!;
+  const a = { ...na, name: placeName(na) }, b = { ...nb, name: placeName(nb) };
   const t = s.edge.type;
   if (t === 'walk') return `從「${a.name}」走到「${b.name}」（約 ${s.edge.dist} 公尺）`;
   if (t === 'gate') {

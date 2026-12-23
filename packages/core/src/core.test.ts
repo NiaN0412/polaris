@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import sample from '../../../data/station.sample.json' with { type: 'json' };
 import {
-  calibratePlan, confidence, describeLocation, findRoute, indexStation, loadStation, planToWorld,
+  calibratePlan, confidence, describeLocation, findRoute, indexStation, loadStation, placeName, planToWorld,
   suggestDist, validateStation, worldToPlan,
   type RawStation, type Route, type Station,
 } from './index.ts';
@@ -172,6 +172,10 @@ describe('geometry', () => {
 describe('describeLocation', () => {
   it('非出口節點會帶最近的出口距離', () => {
     expect(describeLocation(idx, 'Z_MC')!.text).toBe('B1 Z區麥當勞旁，距離 Z2 出口約 65 公尺');
+  });
+  it('沒有名稱的節點用位置描述稱呼', () => {
+    expect(placeName({ name: '', landmark: '中央走道北口', zone: '北側' })).toBe('中央走道北口');
+    expect(placeName({ name: '', landmark: '', zone: '北側' })).toBe('北側');
   });
   it('出口節點描述為面向出口', () => {
     expect(describeLocation(idx, 'Z8')!.text).toBe('B1 Z區Z8出口旁，面向 Z8 出口');
