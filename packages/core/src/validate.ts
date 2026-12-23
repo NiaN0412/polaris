@@ -45,9 +45,8 @@ export function validateStation(st: Station): Issue[] {
     if (a.area !== b.area && e.type !== 'gate') err(`邊 ${e.id} 跨越 ${a.area} ↔ ${b.area} 但不是閘門`, ref);
     if (a.area === b.area && e.type === 'gate') warn(`閘門 ${e.id} 兩端在同一區（${a.area}）`, ref);
     if (a.floor !== b.floor && (e.type === 'walk' || e.type === 'gate')) err(`邊 ${e.id} 跨樓層卻是 ${e.type}`, ref);
-    if (a.floor === b.floor && (e.type === 'stairs' || e.type === 'escalator' || e.type === 'elevator')) {
-      warn(`垂直移動的邊 ${e.id} 兩端在同一層`, ref);
-    }
+    // 同層的樓梯、手扶梯是合理的（夾層、高低差），電梯則一定跨樓層
+    if (a.floor === b.floor && e.type === 'elevator') warn(`電梯 ${e.id} 兩端在同一層`, ref);
     if (e.type === 'escalator' && !e.oneway) warn(`手扶梯 ${e.id} 未標示方向（oneway）`, ref);
     if (e.hours && (!HHMM.test(e.hours.open) || !HHMM.test(e.hours.close))) err(`邊 ${e.id} 營業時間格式要是 HH:MM`, ref);
     if (a.floor === b.floor) {

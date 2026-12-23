@@ -1,0 +1,4945 @@
+{
+  "meta": {
+    "name": "台北車站（OSM 匯入草稿）",
+    "version": 2,
+    "simulated": true,
+    "note": "由 OpenStreetMap 匯入（© OpenStreetMap contributors，ODbL 1.0），來源 OSM API。未經現場確認，OSM 的樓層標記可能有誤。"
+  },
+  "floors": [
+    {
+      "id": "1F",
+      "name": "1F 地面",
+      "level": 0
+    },
+    {
+      "id": "B1",
+      "name": "B1 地下一樓",
+      "level": -1
+    },
+    {
+      "id": "B2",
+      "name": "B2 地下二樓",
+      "level": -2
+    },
+    {
+      "id": "B3",
+      "name": "B3 地下三樓",
+      "level": -3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n3707479439",
+      "name": "",
+      "floor": "B1",
+      "x": -26.4,
+      "z": 188,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "路易莎咖啡旁"
+    },
+    {
+      "id": "n3707479456",
+      "name": "undefined 出口",
+      "floor": "B1",
+      "x": -18.8,
+      "z": 196.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "客美多咖啡旁"
+    },
+    {
+      "id": "n3707479438",
+      "name": "",
+      "floor": "B1",
+      "x": -77,
+      "z": 171.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "屯京拉麵旁"
+    },
+    {
+      "id": "n6134452981",
+      "name": "",
+      "floor": "B1",
+      "x": -77,
+      "z": 173.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "屯京拉麵旁"
+    },
+    {
+      "id": "n3707479440",
+      "name": "",
+      "floor": "B1",
+      "x": -36.5,
+      "z": 185.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "路易莎咖啡旁"
+    },
+    {
+      "id": "n3881407483",
+      "name": "",
+      "floor": "B1",
+      "x": -24,
+      "z": 180.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "7-Eleven旁"
+    },
+    {
+      "id": "n4462652052",
+      "name": "",
+      "floor": "B2",
+      "x": -102.1,
+      "z": 153.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n4462652053",
+      "name": "",
+      "floor": "B2",
+      "x": -98.8,
+      "z": 142.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n4958026454",
+      "name": "undefined 出口",
+      "floor": "B1",
+      "x": -198.6,
+      "z": -90.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "EZfly旁"
+    },
+    {
+      "id": "n4960030795",
+      "name": "",
+      "floor": "B1",
+      "x": -173.1,
+      "z": -85.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "EZfly旁"
+    },
+    {
+      "id": "n4960030804",
+      "name": "",
+      "floor": "B1",
+      "x": -53.1,
+      "z": -59.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n6681606270",
+      "name": "",
+      "floor": "B1",
+      "x": 18.7,
+      "z": -45.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183533",
+      "name": "",
+      "floor": "B1",
+      "x": 94,
+      "z": -32.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "臺鐵便當本舖3號店旁"
+    },
+    {
+      "id": "n5345261509",
+      "name": "",
+      "floor": "B1",
+      "x": 126.2,
+      "z": -26.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "台北車站B1置物櫃旁"
+    },
+    {
+      "id": "n4958026457",
+      "name": "",
+      "floor": "B1",
+      "x": 143.2,
+      "z": -23.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n7839706855",
+      "name": "",
+      "floor": "B1",
+      "x": 166.2,
+      "z": -4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421747",
+      "name": "",
+      "floor": "B1",
+      "x": -214.5,
+      "z": 53.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "宥祐素食坊旁"
+    },
+    {
+      "id": "n4960030794",
+      "name": "",
+      "floor": "B1",
+      "x": -207.4,
+      "z": 55.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n4960030797",
+      "name": "",
+      "floor": "B1",
+      "x": -198.1,
+      "z": 19.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n5299977562",
+      "name": "undefined 出口",
+      "floor": "B1",
+      "x": -173.5,
+      "z": -83.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n5299977563",
+      "name": "undefined 出口",
+      "floor": "B1",
+      "x": -172.8,
+      "z": -86.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "EZfly旁"
+    },
+    {
+      "id": "n4960030796",
+      "name": "",
+      "floor": "B1",
+      "x": -178.8,
+      "z": -112.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "EZfly旁"
+    },
+    {
+      "id": "n4960030803",
+      "name": "",
+      "floor": "B1",
+      "x": -73,
+      "z": 42.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n7003994278",
+      "name": "",
+      "floor": "B1",
+      "x": 182.4,
+      "z": -52.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n7002879583",
+      "name": "",
+      "floor": "B1",
+      "x": 180.1,
+      "z": -48.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n6134452982",
+      "name": "",
+      "floor": "B1",
+      "x": -74.3,
+      "z": 174.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "屯京拉麵旁"
+    },
+    {
+      "id": "n6134454486",
+      "name": "",
+      "floor": "B1",
+      "x": -1.2,
+      "z": 201.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "麵屋武藏旁"
+    },
+    {
+      "id": "n6134454487",
+      "name": "",
+      "floor": "B1",
+      "x": 5.2,
+      "z": 202.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "吉豚屋旁"
+    },
+    {
+      "id": "n6681606271",
+      "name": "",
+      "floor": "B1",
+      "x": 0.4,
+      "z": 55.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "高鐵售票處旁"
+    },
+    {
+      "id": "n9606203826",
+      "name": "",
+      "floor": "B1",
+      "x": 149.5,
+      "z": -34.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n4958026458",
+      "name": "",
+      "floor": "B1",
+      "x": 153.6,
+      "z": -42.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n7002886721",
+      "name": "",
+      "floor": "B1",
+      "x": 163.6,
+      "z": -57.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421745",
+      "name": "",
+      "floor": "B1",
+      "x": 99.5,
+      "z": 78.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421742",
+      "name": "",
+      "floor": "B1",
+      "x": 72.3,
+      "z": 133.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "康是美旁"
+    },
+    {
+      "id": "n12082104020",
+      "name": "",
+      "floor": "B1",
+      "x": 51.5,
+      "z": 174.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "樂田麵包屋旁"
+    },
+    {
+      "id": "n6995661042",
+      "name": "",
+      "floor": "B1",
+      "x": 86,
+      "z": 72,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n6681619230",
+      "name": "",
+      "floor": "B1",
+      "x": 101,
+      "z": 75.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n14182573224",
+      "name": "",
+      "floor": "1F",
+      "x": 22.4,
+      "z": 72.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n14254267484",
+      "name": "",
+      "floor": "1F",
+      "x": 10.4,
+      "z": 119.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n14254267475",
+      "name": "",
+      "floor": "1F",
+      "x": 4.8,
+      "z": 142,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n6939419002",
+      "name": "",
+      "floor": "1F",
+      "x": 3.3,
+      "z": 148.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n6995661043",
+      "name": "台鐵東出口",
+      "floor": "B1",
+      "x": 93.6,
+      "z": 22.9,
+      "kind": "gate",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066899",
+      "name": "",
+      "floor": "B1",
+      "x": 183.6,
+      "z": -102.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n5299977561",
+      "name": "",
+      "floor": "B1",
+      "x": 193.1,
+      "z": -95.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n7002886703",
+      "name": "",
+      "floor": "B1",
+      "x": 165.8,
+      "z": -61.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266242516",
+      "name": "",
+      "floor": "1F",
+      "x": 201.6,
+      "z": -97.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n3192472090",
+      "name": "R1 出口",
+      "floor": "1F",
+      "x": 203.7,
+      "z": -96.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R1"
+    },
+    {
+      "id": "n9266242514",
+      "name": "",
+      "floor": "1F",
+      "x": 211,
+      "z": -90.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266255463",
+      "name": "",
+      "floor": "1F",
+      "x": 220.4,
+      "z": -89.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266242515",
+      "name": "",
+      "floor": "1F",
+      "x": 206.8,
+      "z": -86.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266255423",
+      "name": "",
+      "floor": "1F",
+      "x": 193.2,
+      "z": -94.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266255461_1F",
+      "name": "R1 出口",
+      "floor": "1F",
+      "x": 202.1,
+      "z": -88.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R1"
+    },
+    {
+      "id": "n11262183534",
+      "name": "",
+      "floor": "B2",
+      "x": 99.3,
+      "z": -61.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652157",
+      "name": "",
+      "floor": "B2",
+      "x": 100.6,
+      "z": -68.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641912",
+      "name": "",
+      "floor": "B2",
+      "x": 102.4,
+      "z": -78.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652153",
+      "name": "",
+      "floor": "B2",
+      "x": 104.4,
+      "z": -89.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n9606065408",
+      "name": "",
+      "floor": "B2",
+      "x": 107.2,
+      "z": -104.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183528",
+      "name": "undefined 出口",
+      "floor": "B2",
+      "x": 108.4,
+      "z": -111,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652070",
+      "name": "",
+      "floor": "B2",
+      "x": -358.1,
+      "z": 59.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561589",
+      "name": "",
+      "floor": "B2",
+      "x": -300.5,
+      "z": 75.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561579",
+      "name": "",
+      "floor": "B2",
+      "x": -256.1,
+      "z": 87.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652077",
+      "name": "",
+      "floor": "B2",
+      "x": -195.9,
+      "z": 103.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652074",
+      "name": "",
+      "floor": "B2",
+      "x": -141.7,
+      "z": 117.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561597",
+      "name": "",
+      "floor": "B2",
+      "x": -94.7,
+      "z": 130.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652078",
+      "name": "",
+      "floor": "B2",
+      "x": -90.3,
+      "z": 131.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561598_B2",
+      "name": "電梯",
+      "floor": "B2",
+      "x": -76.2,
+      "z": 135.2,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n4462652050",
+      "name": "",
+      "floor": "B2",
+      "x": -201.9,
+      "z": 125.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652072",
+      "name": "",
+      "floor": "B2",
+      "x": -199.2,
+      "z": 115.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421722",
+      "name": "",
+      "floor": "B2",
+      "x": -187.3,
+      "z": 71.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652071",
+      "name": "",
+      "floor": "B2",
+      "x": -145,
+      "z": 129.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561593",
+      "name": "",
+      "floor": "B2",
+      "x": -138.9,
+      "z": 107,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561600",
+      "name": "電梯",
+      "floor": "B2",
+      "x": -136.5,
+      "z": 98.1,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652073",
+      "name": "",
+      "floor": "B2",
+      "x": -361.6,
+      "z": 72.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561585",
+      "name": "",
+      "floor": "B2",
+      "x": -349.9,
+      "z": 75.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561578",
+      "name": "",
+      "floor": "B2",
+      "x": -259.3,
+      "z": 99.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561599",
+      "name": "",
+      "floor": "B2",
+      "x": -92,
+      "z": 137.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561586",
+      "name": "",
+      "floor": "B2",
+      "x": -386.6,
+      "z": 44.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561591",
+      "name": "",
+      "floor": "B2",
+      "x": -403,
+      "z": 67.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652075",
+      "name": "",
+      "floor": "B2",
+      "x": -356.3,
+      "z": 53.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652154",
+      "name": "",
+      "floor": "B2",
+      "x": -506.7,
+      "z": -239.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652163",
+      "name": "",
+      "floor": "B2",
+      "x": -512.9,
+      "z": -220.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183517",
+      "name": "",
+      "floor": "B2",
+      "x": 31.3,
+      "z": -80.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652147",
+      "name": "",
+      "floor": "B2",
+      "x": -46.9,
+      "z": -94,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652162",
+      "name": "",
+      "floor": "B2",
+      "x": -171.3,
+      "z": -117.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652160",
+      "name": "",
+      "floor": "B2",
+      "x": -298.2,
+      "z": -149.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652164",
+      "name": "",
+      "floor": "B2",
+      "x": -370.8,
+      "z": -170.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652165",
+      "name": "",
+      "floor": "B2",
+      "x": -444.1,
+      "z": -196.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652159",
+      "name": "",
+      "floor": "B2",
+      "x": -436.6,
+      "z": -215.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652155",
+      "name": "",
+      "floor": "B2",
+      "x": -363.9,
+      "z": -188.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652152",
+      "name": "",
+      "floor": "B2",
+      "x": -292.7,
+      "z": -169.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652156",
+      "name": "",
+      "floor": "B2",
+      "x": -165.8,
+      "z": -136.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652150",
+      "name": "",
+      "floor": "B2",
+      "x": -43.4,
+      "z": -114,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183516",
+      "name": "",
+      "floor": "B2",
+      "x": 35.2,
+      "z": -100.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183522",
+      "name": "",
+      "floor": "B2",
+      "x": -42,
+      "z": -122.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n6681619231",
+      "name": "",
+      "floor": "B2",
+      "x": -48,
+      "z": -87.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248657",
+      "name": "",
+      "floor": "B1",
+      "x": 253.3,
+      "z": -160.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652177",
+      "name": "",
+      "floor": "B1",
+      "x": 301.3,
+      "z": -232.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n10908652176",
+      "name": "",
+      "floor": "B1",
+      "x": 315.9,
+      "z": -270.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248684",
+      "name": "",
+      "floor": "B1",
+      "x": 374.6,
+      "z": -1037.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n7002886726",
+      "name": "",
+      "floor": "B1",
+      "x": 172.7,
+      "z": -57.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n7002886712",
+      "name": "",
+      "floor": "B1",
+      "x": 175.3,
+      "z": -56,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248642",
+      "name": "",
+      "floor": "B1",
+      "x": 310.1,
+      "z": -271.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248649",
+      "name": "",
+      "floor": "B1",
+      "x": 221,
+      "z": -130,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248647",
+      "name": "",
+      "floor": "B1",
+      "x": 233,
+      "z": -121.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248656",
+      "name": "",
+      "floor": "B1",
+      "x": 248.5,
+      "z": -163.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248648",
+      "name": "",
+      "floor": "B1",
+      "x": 258.4,
+      "z": -156.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248655",
+      "name": "",
+      "floor": "B1",
+      "x": 236.7,
+      "z": -149.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248654",
+      "name": "",
+      "floor": "B1",
+      "x": 247.6,
+      "z": -141.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248653",
+      "name": "",
+      "floor": "B1",
+      "x": 242.6,
+      "z": -134.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248652",
+      "name": "",
+      "floor": "B1",
+      "x": 231.5,
+      "z": -142.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248651",
+      "name": "",
+      "floor": "B1",
+      "x": 226,
+      "z": -136.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11220248650",
+      "name": "",
+      "floor": "B1",
+      "x": 237.6,
+      "z": -127.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641898",
+      "name": "",
+      "floor": "B2",
+      "x": 201,
+      "z": -89.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641903",
+      "name": "",
+      "floor": "B2",
+      "x": 207.9,
+      "z": -99.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641910",
+      "name": "",
+      "floor": "B2",
+      "x": 174.8,
+      "z": -66.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641899",
+      "name": "",
+      "floor": "B2",
+      "x": 177.6,
+      "z": -66.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641904",
+      "name": "",
+      "floor": "B2",
+      "x": 189.4,
+      "z": -71.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641911",
+      "name": "",
+      "floor": "B2",
+      "x": 170.2,
+      "z": -67.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266255461_B2",
+      "name": "R1 出口",
+      "floor": "B2",
+      "x": 202.1,
+      "z": -88.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R1"
+    },
+    {
+      "id": "n11225066907",
+      "name": "",
+      "floor": "B2",
+      "x": 148.2,
+      "z": -71,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066894",
+      "name": "",
+      "floor": "B1",
+      "x": 213.1,
+      "z": -120.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066911",
+      "name": "",
+      "floor": "B1",
+      "x": 218.5,
+      "z": -116.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066893",
+      "name": "",
+      "floor": "B1",
+      "x": 225.6,
+      "z": -111.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066896",
+      "name": "",
+      "floor": "B1",
+      "x": 178.4,
+      "z": -76.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641905",
+      "name": "",
+      "floor": "B1",
+      "x": 185.3,
+      "z": -72.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066895",
+      "name": "",
+      "floor": "B1",
+      "x": 193.2,
+      "z": -66.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066898",
+      "name": "",
+      "floor": "B1",
+      "x": 200.1,
+      "z": -104,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11222641900",
+      "name": "",
+      "floor": "B1",
+      "x": 204.6,
+      "z": -100.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066897",
+      "name": "",
+      "floor": "B1",
+      "x": 213.5,
+      "z": -94.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n9266255461_B1",
+      "name": "R1 出口",
+      "floor": "B1",
+      "x": 202.1,
+      "z": -88.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R1"
+    },
+    {
+      "id": "n11225066900",
+      "name": "",
+      "floor": "1F",
+      "x": 206.9,
+      "z": -35.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n2793285508",
+      "name": "M2",
+      "floor": "1F",
+      "x": 202.6,
+      "z": -32.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "M2"
+    },
+    {
+      "id": "n11225066902",
+      "name": "",
+      "floor": "1F",
+      "x": 116.5,
+      "z": -50.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n2793285507",
+      "name": "M1",
+      "floor": "1F",
+      "x": 118,
+      "z": -50.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "M1"
+    },
+    {
+      "id": "n11225066903",
+      "name": "",
+      "floor": "B1",
+      "x": 145.9,
+      "z": -28.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066906",
+      "name": "",
+      "floor": "B1",
+      "x": 172.9,
+      "z": -38.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066905",
+      "name": "",
+      "floor": "B1",
+      "x": 178.9,
+      "z": -37.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066910",
+      "name": "",
+      "floor": "B1",
+      "x": 145.8,
+      "z": -44.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11225066904",
+      "name": "",
+      "floor": "B1",
+      "x": 141.3,
+      "z": -45.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183518",
+      "name": "",
+      "floor": "B1",
+      "x": 24.3,
+      "z": -118.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n13555854739",
+      "name": "",
+      "floor": "B1",
+      "x": 25.1,
+      "z": -123.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183521",
+      "name": "",
+      "floor": "B2",
+      "x": 29.6,
+      "z": -72.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183519",
+      "name": "",
+      "floor": "B2",
+      "x": 38.1,
+      "z": -116,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183520",
+      "name": "undefined 出口",
+      "floor": "B2",
+      "x": 39.2,
+      "z": -121.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183523",
+      "name": "",
+      "floor": "B1",
+      "x": -51.3,
+      "z": -68.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183524",
+      "name": "",
+      "floor": "B1",
+      "x": -52.1,
+      "z": -64.5,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183526",
+      "name": "",
+      "floor": "B1",
+      "x": -46.9,
+      "z": -68,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183529",
+      "name": "",
+      "floor": "B1",
+      "x": 93.7,
+      "z": -106.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n13555854744",
+      "name": "",
+      "floor": "B1",
+      "x": 94.6,
+      "z": -111.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183535",
+      "name": "",
+      "floor": "B1",
+      "x": 95.8,
+      "z": -41.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421740",
+      "name": "",
+      "floor": "B1",
+      "x": -72.3,
+      "z": 142.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561577",
+      "name": "",
+      "floor": "B1",
+      "x": -70.6,
+      "z": 136.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "Bitcoin Cryptocurrency ATM旁"
+    },
+    {
+      "id": "n12087421710",
+      "name": "",
+      "floor": "B1",
+      "x": -65.4,
+      "z": 117.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "Bitcoin Cryptocurrency ATM旁"
+    },
+    {
+      "id": "n12087421726",
+      "name": "",
+      "floor": "B1",
+      "x": 66.7,
+      "z": 178.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "Mister Donut旁"
+    },
+    {
+      "id": "n12087421715",
+      "name": "",
+      "floor": "B1",
+      "x": 60.1,
+      "z": 202.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "國泰世華商業銀行旁"
+    },
+    {
+      "id": "n12087421735_B2",
+      "name": "電梯",
+      "floor": "B2",
+      "x": 39.7,
+      "z": 95.8,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421724",
+      "name": "",
+      "floor": "B2",
+      "x": 13.2,
+      "z": 101.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "和洋食堂旁"
+    },
+    {
+      "id": "n6134454489_B1",
+      "name": "電梯",
+      "floor": "B1",
+      "x": 16.7,
+      "z": 145,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421717",
+      "name": "",
+      "floor": "B1",
+      "x": 1.9,
+      "z": 141.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421738",
+      "name": "",
+      "floor": "B1",
+      "x": 17.3,
+      "z": 141.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421718",
+      "name": "",
+      "floor": "B1",
+      "x": 3.1,
+      "z": 137.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421719",
+      "name": "",
+      "floor": "B1",
+      "x": -3.9,
+      "z": 160.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "國泰世華商業銀行旁"
+    },
+    {
+      "id": "n12087421721",
+      "name": "",
+      "floor": "B2",
+      "x": -52.9,
+      "z": 83.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421748_B2",
+      "name": "電梯",
+      "floor": "B2",
+      "x": -46.1,
+      "z": 71.5,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421728",
+      "name": "",
+      "floor": "B2",
+      "x": -80.8,
+      "z": 76.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421730",
+      "name": "",
+      "floor": "B2",
+      "x": 10.3,
+      "z": 111.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421723",
+      "name": "",
+      "floor": "B2",
+      "x": 7.4,
+      "z": 122.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561596",
+      "name": "",
+      "floor": "B2",
+      "x": -86.4,
+      "z": 98.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561595",
+      "name": "",
+      "floor": "B2",
+      "x": -126,
+      "z": 87.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421746",
+      "name": "",
+      "floor": "B2",
+      "x": -184.5,
+      "z": 60.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421741",
+      "name": "",
+      "floor": "B1",
+      "x": -77.7,
+      "z": 63.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n3881407484",
+      "name": "",
+      "floor": "B1",
+      "x": -17.8,
+      "z": 157.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "7-Eleven旁"
+    },
+    {
+      "id": "n12087421736",
+      "name": "",
+      "floor": "B1",
+      "x": 48.5,
+      "z": 98.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "7-Eleven旁"
+    },
+    {
+      "id": "n12087421735_B1",
+      "name": "電梯",
+      "floor": "B1",
+      "x": 39.7,
+      "z": 95.8,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421737",
+      "name": "",
+      "floor": "B1",
+      "x": 37.7,
+      "z": 136.3,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421744",
+      "name": "",
+      "floor": "B1",
+      "x": 42.3,
+      "z": 120.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421731",
+      "name": "",
+      "floor": "B1",
+      "x": 49,
+      "z": 96.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "7-Eleven旁"
+    },
+    {
+      "id": "n7839488061",
+      "name": "",
+      "floor": "B1",
+      "x": 146.6,
+      "z": 186.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421751",
+      "name": "K7 出口",
+      "floor": "1F",
+      "x": -55.7,
+      "z": 68.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "快樂頌旁",
+      "code": "K7"
+    },
+    {
+      "id": "n12087421712",
+      "name": "",
+      "floor": "1F",
+      "x": -49.8,
+      "z": 70.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "快樂頌旁"
+    },
+    {
+      "id": "n12087421748_1F",
+      "name": "電梯",
+      "floor": "1F",
+      "x": -46.1,
+      "z": 71.5,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12087421743",
+      "name": "",
+      "floor": "B1",
+      "x": 86.8,
+      "z": 140.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "康是美旁"
+    },
+    {
+      "id": "n12088561598_B1",
+      "name": "電梯",
+      "floor": "B1",
+      "x": -76.2,
+      "z": 135.2,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561583",
+      "name": "",
+      "floor": "B2",
+      "x": -253.9,
+      "z": 78.4,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561582",
+      "name": "",
+      "floor": "B2",
+      "x": -261.9,
+      "z": 109.8,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561584",
+      "name": "",
+      "floor": "B2",
+      "x": -352.2,
+      "z": 85.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561590",
+      "name": "",
+      "floor": "B2",
+      "x": -297.3,
+      "z": 63,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n12088561592",
+      "name": "",
+      "floor": "B2",
+      "x": -127.8,
+      "z": 94.6,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n13555854743",
+      "name": "",
+      "floor": "1F",
+      "x": 100.7,
+      "z": -102.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n13555854741",
+      "name": "",
+      "floor": "1F",
+      "x": 36,
+      "z": -113.7,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183530",
+      "name": "Y5 出口",
+      "floor": "1F",
+      "x": 37.4,
+      "z": -121.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y5"
+    },
+    {
+      "id": "n13555854740",
+      "name": "undefined 出口",
+      "floor": "1F",
+      "x": 37.9,
+      "z": -124.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183531",
+      "name": "Y3 出口",
+      "floor": "1F",
+      "x": 102.3,
+      "z": -110.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y3"
+    },
+    {
+      "id": "n13555854742",
+      "name": "undefined 出口",
+      "floor": "1F",
+      "x": 102.6,
+      "z": -112.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": ""
+    },
+    {
+      "id": "n13945014486",
+      "name": "",
+      "floor": "1F",
+      "x": -34.5,
+      "z": 178.9,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "天仁茗茶旁"
+    },
+    {
+      "id": "n3707479442",
+      "name": "",
+      "floor": "1F",
+      "x": -33.1,
+      "z": 174.1,
+      "kind": "junction",
+      "area": "free",
+      "zone": "",
+      "landmark": "天仁茗茶旁"
+    },
+    {
+      "id": "n3881407478",
+      "name": "undefined 出口",
+      "floor": "1F",
+      "x": -83.3,
+      "z": 167.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n3556411099",
+      "name": "Z4 出口",
+      "floor": "1F",
+      "x": -172.6,
+      "z": 134,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z4"
+    },
+    {
+      "id": "n3556410802",
+      "name": "Z2 出口",
+      "floor": "1F",
+      "x": -128.4,
+      "z": 145.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z2"
+    },
+    {
+      "id": "n3707479455",
+      "name": "undefined 出口",
+      "floor": "1F",
+      "x": 8.4,
+      "z": 191.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "站前諾貝爾眼科診所旁"
+    },
+    {
+      "id": "n7002886687",
+      "name": "",
+      "floor": "B3",
+      "x": 158.7,
+      "z": -27.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "捷運售票加值處旁"
+    },
+    {
+      "id": "n7002886702",
+      "name": "",
+      "floor": "B3",
+      "x": 156.4,
+      "z": -29.2,
+      "kind": "junction",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "捷運售票加值處旁"
+    },
+    {
+      "id": "n3505143594",
+      "name": "M7 出口",
+      "floor": "1F",
+      "x": 167,
+      "z": 192.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "",
+      "code": "M7"
+    },
+    {
+      "id": "n9260092525",
+      "name": "R2 出口",
+      "floor": "1F",
+      "x": 271.9,
+      "z": -193.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R2"
+    },
+    {
+      "id": "n6048308241",
+      "name": "R4 出口",
+      "floor": "1F",
+      "x": 316.6,
+      "z": -299.7,
+      "kind": "exit",
+      "area": "free",
+      "zone": "R區",
+      "landmark": "",
+      "code": "R4"
+    },
+    {
+      "id": "n3505143795",
+      "name": "Y6 出口",
+      "floor": "1F",
+      "x": 54,
+      "z": -67.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y6"
+    },
+    {
+      "id": "n3505143496",
+      "name": "Y7 出口",
+      "floor": "1F",
+      "x": -86.4,
+      "z": -130.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y7"
+    },
+    {
+      "id": "n4406419456",
+      "name": "Y8 出口",
+      "floor": "1F",
+      "x": -27.8,
+      "z": -64.7,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "OWNDAYS旁",
+      "code": "Y8"
+    },
+    {
+      "id": "n3505143694",
+      "name": "Y4 出口",
+      "floor": "1F",
+      "x": 76.4,
+      "z": -45.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "摩斯漢堡旁",
+      "code": "Y4"
+    },
+    {
+      "id": "n3505143997",
+      "name": "Y1 出口",
+      "floor": "1F",
+      "x": 167.2,
+      "z": -86.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y1"
+    },
+    {
+      "id": "n3505143993",
+      "name": "M5 出口",
+      "floor": "1F",
+      "x": -84.9,
+      "z": 112.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "M5"
+    },
+    {
+      "id": "n2793285506",
+      "name": "M8 出口",
+      "floor": "1F",
+      "x": 50.7,
+      "z": 223,
+      "kind": "exit",
+      "area": "free",
+      "zone": "",
+      "landmark": "",
+      "code": "M8"
+    },
+    {
+      "id": "n12087421754",
+      "name": "K1 出口",
+      "floor": "1F",
+      "x": 25.5,
+      "z": 90,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K1"
+    },
+    {
+      "id": "n12087421732",
+      "name": "K2 出口",
+      "floor": "1F",
+      "x": 35.9,
+      "z": 130.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K2"
+    },
+    {
+      "id": "n14254320847",
+      "name": "M4",
+      "floor": "1F",
+      "x": 33.6,
+      "z": 145.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "M4"
+    },
+    {
+      "id": "n3505143793",
+      "name": "M3 出口",
+      "floor": "1F",
+      "x": 80.1,
+      "z": 166.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "全家便利商店旁",
+      "code": "M3"
+    },
+    {
+      "id": "n4476417054",
+      "name": "K12 出口",
+      "floor": "1F",
+      "x": -217.6,
+      "z": 66.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K12"
+    },
+    {
+      "id": "n3355241659",
+      "name": "Z3出口",
+      "floor": "1F",
+      "x": -239.7,
+      "z": 79,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z3"
+    },
+    {
+      "id": "n4476417057",
+      "name": "Z6出口(館前路)",
+      "floor": "1F",
+      "x": -234.6,
+      "z": 117,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z6"
+    },
+    {
+      "id": "n4476417058",
+      "name": "Z8出口(懷寧街)",
+      "floor": "1F",
+      "x": -324.9,
+      "z": 92.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z8"
+    },
+    {
+      "id": "n4476417059",
+      "name": "Z9出口",
+      "floor": "1F",
+      "x": -383,
+      "z": 24.4,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z9"
+    },
+    {
+      "id": "n4476417055",
+      "name": "Z10出口",
+      "floor": "1F",
+      "x": -396.7,
+      "z": 86.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z10"
+    },
+    {
+      "id": "n3355241658",
+      "name": "Z5出口",
+      "floor": "1F",
+      "x": -345.2,
+      "z": 50.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z5"
+    },
+    {
+      "id": "n3355241657",
+      "name": "Z7出口",
+      "floor": "1F",
+      "x": -356.4,
+      "z": 29.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z7"
+    },
+    {
+      "id": "n4476417053",
+      "name": "K10 出口",
+      "floor": "1F",
+      "x": -175.5,
+      "z": 82.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K10"
+    },
+    {
+      "id": "n6134454489_1F",
+      "name": "電梯",
+      "floor": "1F",
+      "x": 16.7,
+      "z": 145,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n6224730660_B2",
+      "name": "電梯",
+      "floor": "B2",
+      "x": -162.5,
+      "z": 136.3,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n6224730660_1F",
+      "name": "電梯",
+      "floor": "1F",
+      "x": -162.5,
+      "z": 136.3,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": ""
+    },
+    {
+      "id": "n9277546671",
+      "name": "電梯",
+      "floor": "B1",
+      "x": 301.2,
+      "z": -226.1,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "R區",
+      "landmark": ""
+    },
+    {
+      "id": "n11262183532_B2",
+      "name": "Y4 出口",
+      "floor": "B2",
+      "x": 87.4,
+      "z": -47.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y4"
+    },
+    {
+      "id": "n11262183532_1F",
+      "name": "Y4 出口",
+      "floor": "1F",
+      "x": 87.4,
+      "z": -47.3,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "麥當勞旁",
+      "code": "Y4"
+    },
+    {
+      "id": "n12087421735_1F",
+      "name": "電梯",
+      "floor": "1F",
+      "x": 39.7,
+      "z": 95.8,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n14254267473_B1",
+      "name": "電梯",
+      "floor": "B1",
+      "x": 15,
+      "z": 144.7,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n14254267473_1F",
+      "name": "電梯",
+      "floor": "1F",
+      "x": 15,
+      "z": 144.7,
+      "kind": "elevator",
+      "area": "free",
+      "zone": "K區",
+      "landmark": ""
+    },
+    {
+      "id": "n3355241664",
+      "name": "Z1出口(臺北車站)",
+      "floor": "1F",
+      "x": -149.7,
+      "z": 93.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Z區",
+      "landmark": "",
+      "code": "Z1"
+    },
+    {
+      "id": "n9369867439",
+      "name": "K3 出口",
+      "floor": "1F",
+      "x": -4.2,
+      "z": 111.6,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K3"
+    },
+    {
+      "id": "n11225066908",
+      "name": "Y2u 出口",
+      "floor": "B2",
+      "x": 145.6,
+      "z": -58.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "",
+      "code": "Y2u"
+    },
+    {
+      "id": "n12087421750",
+      "name": "K6 出口",
+      "floor": "1F",
+      "x": -70.1,
+      "z": 89.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "快樂頌旁",
+      "code": "K6"
+    },
+    {
+      "id": "n12087421752",
+      "name": "K9 出口",
+      "floor": "1F",
+      "x": -150.7,
+      "z": 69.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K9"
+    },
+    {
+      "id": "n12087421753",
+      "name": "K11 出口",
+      "floor": "1F",
+      "x": -176,
+      "z": 62.8,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "",
+      "code": "K11"
+    },
+    {
+      "id": "n14182479258",
+      "name": "南1門 出口",
+      "floor": "1F",
+      "x": -46.6,
+      "z": 57.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "春上布丁蛋糕旁",
+      "code": "南1門"
+    },
+    {
+      "id": "n14182479260",
+      "name": "南1門 出口",
+      "floor": "1F",
+      "x": -38.1,
+      "z": 59,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "豪大大雞排旁",
+      "code": "南1門"
+    },
+    {
+      "id": "n14182479262",
+      "name": "南2門 出口",
+      "floor": "1F",
+      "x": 4.9,
+      "z": 66.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "不二緻果旁",
+      "code": "南2門"
+    },
+    {
+      "id": "n14182479263",
+      "name": "南1門 出口",
+      "floor": "1F",
+      "x": 38.8,
+      "z": 72.9,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "臺北火車站(2)i郵箱旁",
+      "code": "南1門"
+    },
+    {
+      "id": "n14182479265",
+      "name": "南1門 出口",
+      "floor": "1F",
+      "x": 48.5,
+      "z": 74.7,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "臺北火車站(2)i郵箱旁",
+      "code": "南1門"
+    },
+    {
+      "id": "n14182479268",
+      "name": "南2門 出口",
+      "floor": "1F",
+      "x": -4.5,
+      "z": 65,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "MAiSEN邁泉豬排旁",
+      "code": "南2門"
+    },
+    {
+      "id": "n14182529174",
+      "name": "北3門 出口",
+      "floor": "1F",
+      "x": -24.6,
+      "z": -59.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "OWNDAYS旁",
+      "code": "北3門"
+    },
+    {
+      "id": "n14182529180",
+      "name": "北3門 出口",
+      "floor": "1F",
+      "x": -16.1,
+      "z": -57.7,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "OWNDAYS旁",
+      "code": "北3門"
+    },
+    {
+      "id": "n14182529190",
+      "name": "北1門 出口",
+      "floor": "1F",
+      "x": 70.6,
+      "z": -41.5,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "摩斯漢堡旁",
+      "code": "北1門"
+    },
+    {
+      "id": "n14182529193",
+      "name": "北1門 出口",
+      "floor": "1F",
+      "x": 61.7,
+      "z": -43.2,
+      "kind": "exit",
+      "area": "free",
+      "zone": "Y區",
+      "landmark": "太陽堂旁",
+      "code": "北1門"
+    },
+    {
+      "id": "n14254320806",
+      "name": "K6 出口",
+      "floor": "1F",
+      "x": -71.6,
+      "z": 89.1,
+      "kind": "exit",
+      "area": "free",
+      "zone": "K區",
+      "landmark": "快樂頌旁",
+      "code": "K6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "n3707479438>n6134452981:walk",
+      "from": "n3707479438",
+      "to": "n6134452981",
+      "type": "walk",
+      "dist": 2.5
+    },
+    {
+      "id": "n3707479440>n3707479439:walk",
+      "from": "n3707479440",
+      "to": "n3707479439",
+      "type": "walk",
+      "dist": 10.5
+    },
+    {
+      "id": "n3881407483>n3707479439:stairs",
+      "from": "n3881407483",
+      "to": "n3707479439",
+      "type": "stairs",
+      "dist": 8
+    },
+    {
+      "id": "n4462652052>n4462652053:walk",
+      "from": "n4462652052",
+      "to": "n4462652053",
+      "type": "walk",
+      "dist": 11.5
+    },
+    {
+      "id": "n4958026454>n4960030795:walk",
+      "from": "n4958026454",
+      "to": "n4960030795",
+      "type": "walk",
+      "dist": 26
+    },
+    {
+      "id": "n4960030795>n4960030804:walk",
+      "from": "n4960030795",
+      "to": "n4960030804",
+      "type": "walk",
+      "dist": 122.5
+    },
+    {
+      "id": "n4960030804>n6681606270:walk",
+      "from": "n4960030804",
+      "to": "n6681606270",
+      "type": "walk",
+      "dist": 73
+    },
+    {
+      "id": "n6681606270>n11262183533:walk",
+      "from": "n6681606270",
+      "to": "n11262183533",
+      "type": "walk",
+      "dist": 76.5
+    },
+    {
+      "id": "n11262183533>n5345261509:walk",
+      "from": "n11262183533",
+      "to": "n5345261509",
+      "type": "walk",
+      "dist": 32.5
+    },
+    {
+      "id": "n5345261509>n4958026457:walk",
+      "from": "n5345261509",
+      "to": "n4958026457",
+      "type": "walk",
+      "dist": 17
+    },
+    {
+      "id": "n12087421747>n4960030794:walk",
+      "from": "n12087421747",
+      "to": "n4960030794",
+      "type": "walk",
+      "dist": 7.5
+    },
+    {
+      "id": "n4960030794>n4960030797:walk",
+      "from": "n4960030794",
+      "to": "n4960030797",
+      "type": "walk",
+      "dist": 37.5
+    },
+    {
+      "id": "n4960030797>n5299977562:walk",
+      "from": "n4960030797",
+      "to": "n5299977562",
+      "type": "walk",
+      "dist": 105.5
+    },
+    {
+      "id": "n5299977562>n4960030795:walk",
+      "from": "n5299977562",
+      "to": "n4960030795",
+      "type": "walk",
+      "dist": 2
+    },
+    {
+      "id": "n4960030795>n5299977563:walk",
+      "from": "n4960030795",
+      "to": "n5299977563",
+      "type": "walk",
+      "dist": 1.5
+    },
+    {
+      "id": "n5299977563>n4960030796:walk",
+      "from": "n5299977563",
+      "to": "n4960030796",
+      "type": "walk",
+      "dist": 26
+    },
+    {
+      "id": "n4960030797>n4960030803:walk",
+      "from": "n4960030797",
+      "to": "n4960030803",
+      "type": "walk",
+      "dist": 127.5
+    },
+    {
+      "id": "n7003994278>n7002879583:stairs",
+      "from": "n7003994278",
+      "to": "n7002879583",
+      "type": "stairs",
+      "dist": 4.5
+    },
+    {
+      "id": "n6134452981>n6134452982:walk",
+      "from": "n6134452981",
+      "to": "n6134452982",
+      "type": "walk",
+      "dist": 3
+    },
+    {
+      "id": "n3707479456>n6134454486:walk",
+      "from": "n3707479456",
+      "to": "n6134454486",
+      "type": "walk",
+      "dist": 18.5
+    },
+    {
+      "id": "n6134454486>n6134454487:walk",
+      "from": "n6134454486",
+      "to": "n6134454487",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n6681606271>n6681606270:walk",
+      "from": "n6681606271",
+      "to": "n6681606270",
+      "type": "walk",
+      "dist": 103
+    },
+    {
+      "id": "n9606203826>n4958026458:walk",
+      "from": "n9606203826",
+      "to": "n4958026458",
+      "type": "walk",
+      "dist": 9
+    },
+    {
+      "id": "n4958026458>n7002886721:walk",
+      "from": "n4958026458",
+      "to": "n7002886721",
+      "type": "walk",
+      "dist": 18
+    },
+    {
+      "id": "n12087421745>n12087421742:walk",
+      "from": "n12087421745",
+      "to": "n12087421742",
+      "type": "walk",
+      "dist": 61.5
+    },
+    {
+      "id": "n12087421742>n12082104020:walk",
+      "from": "n12087421742",
+      "to": "n12082104020",
+      "type": "walk",
+      "dist": 46
+    },
+    {
+      "id": "n4960030803>n6681606271:walk",
+      "from": "n4960030803",
+      "to": "n6681606271",
+      "type": "walk",
+      "dist": 74.5
+    },
+    {
+      "id": "n6681606271>n6995661042:walk",
+      "from": "n6681606271",
+      "to": "n6995661042",
+      "type": "walk",
+      "dist": 87
+    },
+    {
+      "id": "n6995661042>n6681619230:walk",
+      "from": "n6995661042",
+      "to": "n6681619230",
+      "type": "walk",
+      "dist": 15.5
+    },
+    {
+      "id": "n14254267484>n14254267475:walk",
+      "from": "n14254267484",
+      "to": "n14254267475",
+      "type": "walk",
+      "dist": 23
+    },
+    {
+      "id": "n6995661043>n6995661042:walk",
+      "from": "n6995661043",
+      "to": "n6995661042",
+      "type": "walk",
+      "dist": 49.5
+    },
+    {
+      "id": "n11225066899>n5299977561:walk",
+      "from": "n11225066899",
+      "to": "n5299977561",
+      "type": "walk",
+      "dist": 12
+    },
+    {
+      "id": "n7002886703>n7002886721:stairs",
+      "from": "n7002886703",
+      "to": "n7002886721",
+      "type": "stairs",
+      "dist": 4
+    },
+    {
+      "id": "n9266242516>n3192472090:walk",
+      "from": "n9266242516",
+      "to": "n3192472090",
+      "type": "walk",
+      "dist": 2.5
+    },
+    {
+      "id": "n3192472090>n9266242514:walk",
+      "from": "n3192472090",
+      "to": "n9266242514",
+      "type": "walk",
+      "dist": 9
+    },
+    {
+      "id": "n9266242514>n9266255463:walk",
+      "from": "n9266242514",
+      "to": "n9266255463",
+      "type": "walk",
+      "dist": 9.5
+    },
+    {
+      "id": "n9266242515>n9266242514:stairs",
+      "from": "n9266242515",
+      "to": "n9266242514",
+      "type": "stairs",
+      "dist": 6
+    },
+    {
+      "id": "n9266255423>n9266242516:stairs",
+      "from": "n9266255423",
+      "to": "n9266242516",
+      "type": "stairs",
+      "dist": 9
+    },
+    {
+      "id": "n9266255461_1F>n9266255423:walk",
+      "from": "n9266255461_1F",
+      "to": "n9266255423",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n11262183534>n10908652157:walk",
+      "from": "n11262183534",
+      "to": "n10908652157",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "n10908652157>n11222641912:walk",
+      "from": "n10908652157",
+      "to": "n11222641912",
+      "type": "walk",
+      "dist": 10
+    },
+    {
+      "id": "n11222641912>n10908652153:walk",
+      "from": "n11222641912",
+      "to": "n10908652153",
+      "type": "walk",
+      "dist": 10.5
+    },
+    {
+      "id": "n9606065408>n11262183528:walk",
+      "from": "n9606065408",
+      "to": "n11262183528",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n10908652070>n12088561589:walk",
+      "from": "n10908652070",
+      "to": "n12088561589",
+      "type": "walk",
+      "dist": 59.5
+    },
+    {
+      "id": "n12088561589>n12088561579:walk",
+      "from": "n12088561589",
+      "to": "n12088561579",
+      "type": "walk",
+      "dist": 46
+    },
+    {
+      "id": "n12088561579>n10908652077:walk",
+      "from": "n12088561579",
+      "to": "n10908652077",
+      "type": "walk",
+      "dist": 62.5
+    },
+    {
+      "id": "n10908652077>n10908652074:walk",
+      "from": "n10908652077",
+      "to": "n10908652074",
+      "type": "walk",
+      "dist": 56
+    },
+    {
+      "id": "n10908652074>n12088561597:walk",
+      "from": "n10908652074",
+      "to": "n12088561597",
+      "type": "walk",
+      "dist": 48.5
+    },
+    {
+      "id": "n12088561597>n10908652078:walk",
+      "from": "n12088561597",
+      "to": "n10908652078",
+      "type": "walk",
+      "dist": 4.5
+    },
+    {
+      "id": "n10908652078>n12088561598_B2:walk",
+      "from": "n10908652078",
+      "to": "n12088561598_B2",
+      "type": "walk",
+      "dist": 14.5
+    },
+    {
+      "id": "n4462652050>n10908652072:walk",
+      "from": "n4462652050",
+      "to": "n10908652072",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n10908652072>n10908652077:walk",
+      "from": "n10908652072",
+      "to": "n10908652077",
+      "type": "walk",
+      "dist": 13
+    },
+    {
+      "id": "n10908652077>n12087421722:walk",
+      "from": "n10908652077",
+      "to": "n12087421722",
+      "type": "walk",
+      "dist": 32.5
+    },
+    {
+      "id": "n10908652071>n10908652074:walk",
+      "from": "n10908652071",
+      "to": "n10908652074",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n10908652074>n12088561593:walk",
+      "from": "n10908652074",
+      "to": "n12088561593",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n12088561593>n12088561600:walk",
+      "from": "n12088561593",
+      "to": "n12088561600",
+      "type": "walk",
+      "dist": 9.5
+    },
+    {
+      "id": "n10908652073>n12088561585:walk",
+      "from": "n10908652073",
+      "to": "n12088561585",
+      "type": "walk",
+      "dist": 12
+    },
+    {
+      "id": "n12088561585>n12088561578:walk",
+      "from": "n12088561585",
+      "to": "n12088561578",
+      "type": "walk",
+      "dist": 93.5
+    },
+    {
+      "id": "n12088561578>n10908652072:walk",
+      "from": "n12088561578",
+      "to": "n10908652072",
+      "type": "walk",
+      "dist": 62
+    },
+    {
+      "id": "n10908652072>n10908652071:walk",
+      "from": "n10908652072",
+      "to": "n10908652071",
+      "type": "walk",
+      "dist": 56
+    },
+    {
+      "id": "n10908652071>n4462652053:walk",
+      "from": "n10908652071",
+      "to": "n4462652053",
+      "type": "walk",
+      "dist": 48
+    },
+    {
+      "id": "n12088561599>n10908652078:walk",
+      "from": "n12088561599",
+      "to": "n10908652078",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n10908652073>n10908652070:walk",
+      "from": "n10908652073",
+      "to": "n10908652070",
+      "type": "walk",
+      "dist": 13.5
+    },
+    {
+      "id": "n10908652070>n10908652075:walk",
+      "from": "n10908652070",
+      "to": "n10908652075",
+      "type": "walk",
+      "dist": 7
+    },
+    {
+      "id": "n10908652154>n10908652163:walk",
+      "from": "n10908652154",
+      "to": "n10908652163",
+      "type": "walk",
+      "dist": 20
+    },
+    {
+      "id": "n10908652157>n11262183517:walk",
+      "from": "n10908652157",
+      "to": "n11262183517",
+      "type": "walk",
+      "dist": 70.5
+    },
+    {
+      "id": "n11262183517>n10908652147:walk",
+      "from": "n11262183517",
+      "to": "n10908652147",
+      "type": "walk",
+      "dist": 79.5
+    },
+    {
+      "id": "n10908652160>n10908652164:walk",
+      "from": "n10908652160",
+      "to": "n10908652164",
+      "type": "walk",
+      "dist": 75.5
+    },
+    {
+      "id": "n10908652164>n10908652165:walk",
+      "from": "n10908652164",
+      "to": "n10908652165",
+      "type": "walk",
+      "dist": 78
+    },
+    {
+      "id": "n10908652159>n10908652155:walk",
+      "from": "n10908652159",
+      "to": "n10908652155",
+      "type": "walk",
+      "dist": 77.5
+    },
+    {
+      "id": "n10908652155>n10908652152:walk",
+      "from": "n10908652155",
+      "to": "n10908652152",
+      "type": "walk",
+      "dist": 73.5
+    },
+    {
+      "id": "n10908652150>n11262183516:walk",
+      "from": "n10908652150",
+      "to": "n11262183516",
+      "type": "walk",
+      "dist": 79.5
+    },
+    {
+      "id": "n11262183516>n10908652153:walk",
+      "from": "n11262183516",
+      "to": "n10908652153",
+      "type": "walk",
+      "dist": 70
+    },
+    {
+      "id": "n10908652159>n10908652165:walk",
+      "from": "n10908652159",
+      "to": "n10908652165",
+      "type": "walk",
+      "dist": 20
+    },
+    {
+      "id": "n10908652152>n10908652160:walk",
+      "from": "n10908652152",
+      "to": "n10908652160",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "n11262183522>n10908652150:walk",
+      "from": "n11262183522",
+      "to": "n10908652150",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "n10908652150>n10908652147:walk",
+      "from": "n10908652150",
+      "to": "n10908652147",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "n10908652147>n6681619231:walk",
+      "from": "n10908652147",
+      "to": "n6681619231",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n10908652156>n10908652162:walk",
+      "from": "n10908652156",
+      "to": "n10908652162",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "n7002886703>n7002886726:walk",
+      "from": "n7002886703",
+      "to": "n7002886726",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "n7002886726>n7002886712:walk",
+      "from": "n7002886726",
+      "to": "n7002886712",
+      "type": "walk",
+      "dist": 3
+    },
+    {
+      "id": "n7002886712>n7003994278:walk",
+      "from": "n7002886712",
+      "to": "n7003994278",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "n11220248642>n10908652176:walk",
+      "from": "n11220248642",
+      "to": "n10908652176",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n11220248649>n11220248647:walk",
+      "from": "n11220248649",
+      "to": "n11220248647",
+      "type": "walk",
+      "dist": 15
+    },
+    {
+      "id": "n11220248656>n11220248657:walk",
+      "from": "n11220248656",
+      "to": "n11220248657",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n11220248657>n11220248648:walk",
+      "from": "n11220248657",
+      "to": "n11220248648",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n11220248656>n11220248655:walk",
+      "from": "n11220248656",
+      "to": "n11220248655",
+      "type": "walk",
+      "dist": 19
+    },
+    {
+      "id": "n11220248655>n11220248654:walk",
+      "from": "n11220248655",
+      "to": "n11220248654",
+      "type": "walk",
+      "dist": 13.5
+    },
+    {
+      "id": "n11220248654>n11220248653:walk",
+      "from": "n11220248654",
+      "to": "n11220248653",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n11220248653>n11220248652:walk",
+      "from": "n11220248653",
+      "to": "n11220248652",
+      "type": "walk",
+      "dist": 14
+    },
+    {
+      "id": "n11220248652>n11220248651:walk",
+      "from": "n11220248652",
+      "to": "n11220248651",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n11220248651>n11220248650:walk",
+      "from": "n11220248651",
+      "to": "n11220248650",
+      "type": "walk",
+      "dist": 14.5
+    },
+    {
+      "id": "n11220248650>n11220248647:walk",
+      "from": "n11220248650",
+      "to": "n11220248647",
+      "type": "walk",
+      "dist": 7.5
+    },
+    {
+      "id": "n11220248648>n11220248654:stairs",
+      "from": "n11220248648",
+      "to": "n11220248654",
+      "type": "stairs",
+      "dist": 18.5
+    },
+    {
+      "id": "n11220248651>n11220248649:stairs",
+      "from": "n11220248651",
+      "to": "n11220248649",
+      "type": "stairs",
+      "dist": 8
+    },
+    {
+      "id": "n11220248655>n11220248652:stairs",
+      "from": "n11220248655",
+      "to": "n11220248652",
+      "type": "stairs",
+      "dist": 8
+    },
+    {
+      "id": "n11220248653>n11220248650:stairs",
+      "from": "n11220248653",
+      "to": "n11220248650",
+      "type": "stairs",
+      "dist": 8.5
+    },
+    {
+      "id": "n11222641898>n11222641903:walk",
+      "from": "n11222641898",
+      "to": "n11222641903",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n11222641910>n11222641899:walk",
+      "from": "n11222641910",
+      "to": "n11222641899",
+      "type": "walk",
+      "dist": 3
+    },
+    {
+      "id": "n11222641910>n11222641911:stairs",
+      "from": "n11222641910",
+      "to": "n11222641911",
+      "type": "stairs",
+      "dist": 4.5
+    },
+    {
+      "id": "n11222641898>n9266255461_B2:walk",
+      "from": "n11222641898",
+      "to": "n9266255461_B2",
+      "type": "walk",
+      "dist": 1.5
+    },
+    {
+      "id": "n10908652155>n10908652164:walk",
+      "from": "n10908652155",
+      "to": "n10908652164",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "n11222641911>n11225066907:walk",
+      "from": "n11222641911",
+      "to": "n11225066907",
+      "type": "walk",
+      "dist": 22.5
+    },
+    {
+      "id": "n11225066907>n11222641912:walk",
+      "from": "n11225066907",
+      "to": "n11222641912",
+      "type": "walk",
+      "dist": 46.5
+    },
+    {
+      "id": "n11225066894>n11225066911:walk",
+      "from": "n11225066894",
+      "to": "n11225066911",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n11225066911>n11225066893:walk",
+      "from": "n11225066911",
+      "to": "n11225066893",
+      "type": "walk",
+      "dist": 9
+    },
+    {
+      "id": "n11225066896>n11222641905:walk",
+      "from": "n11225066896",
+      "to": "n11222641905",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n11222641905>n11225066895:walk",
+      "from": "n11222641905",
+      "to": "n11225066895",
+      "type": "walk",
+      "dist": 9.5
+    },
+    {
+      "id": "n11225066898>n11222641900:walk",
+      "from": "n11225066898",
+      "to": "n11222641900",
+      "type": "walk",
+      "dist": 5.5
+    },
+    {
+      "id": "n11222641900>n11225066897:walk",
+      "from": "n11222641900",
+      "to": "n11225066897",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n9266255461_B1>n5299977561:walk",
+      "from": "n9266255461_B1",
+      "to": "n5299977561",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n11225066902>n2793285507:stairs",
+      "from": "n11225066902",
+      "to": "n2793285507",
+      "type": "stairs",
+      "dist": 1.5
+    },
+    {
+      "id": "n9606203826>n11225066903:stairs",
+      "from": "n9606203826",
+      "to": "n11225066903",
+      "type": "stairs",
+      "dist": 7.5
+    },
+    {
+      "id": "n11225066903>n4958026457:walk",
+      "from": "n11225066903",
+      "to": "n4958026457",
+      "type": "walk",
+      "dist": 5.5
+    },
+    {
+      "id": "n7002879583>n11225066906:walk",
+      "from": "n7002879583",
+      "to": "n11225066906",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n11225066905>n11225066906:walk",
+      "from": "n11225066905",
+      "to": "n11225066906",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n11225066906>n4958026458:walk",
+      "from": "n11225066906",
+      "to": "n4958026458",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "n4958026458>n11225066910:walk",
+      "from": "n4958026458",
+      "to": "n11225066910",
+      "type": "walk",
+      "dist": 8
+    },
+    {
+      "id": "n11225066910>n11225066904:walk",
+      "from": "n11225066910",
+      "to": "n11225066904",
+      "type": "walk",
+      "dist": 4.5
+    },
+    {
+      "id": "n11220248647>n11225066893:walk",
+      "from": "n11220248647",
+      "to": "n11225066893",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n11225066893>n11225066897:walk",
+      "from": "n11225066893",
+      "to": "n11225066897",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "n11225066897>n11225066895:walk",
+      "from": "n11225066897",
+      "to": "n11225066895",
+      "type": "walk",
+      "dist": 34.5
+    },
+    {
+      "id": "n11225066895>n7003994278:walk",
+      "from": "n11225066895",
+      "to": "n7003994278",
+      "type": "walk",
+      "dist": 18.5
+    },
+    {
+      "id": "n11220248649>n11225066894:walk",
+      "from": "n11220248649",
+      "to": "n11225066894",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n11225066894>n11225066898:walk",
+      "from": "n11225066894",
+      "to": "n11225066898",
+      "type": "walk",
+      "dist": 21
+    },
+    {
+      "id": "n11225066898>n5299977561:walk",
+      "from": "n11225066898",
+      "to": "n5299977561",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n5299977561>n11225066896:walk",
+      "from": "n5299977561",
+      "to": "n11225066896",
+      "type": "walk",
+      "dist": 23.5
+    },
+    {
+      "id": "n11225066896>n7002886703:walk",
+      "from": "n11225066896",
+      "to": "n7002886703",
+      "type": "walk",
+      "dist": 20
+    },
+    {
+      "id": "n11262183518>n13555854739:walk",
+      "from": "n11262183518",
+      "to": "n13555854739",
+      "type": "walk",
+      "dist": 5
+    },
+    {
+      "id": "n11262183521>n11262183517:walk",
+      "from": "n11262183521",
+      "to": "n11262183517",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n11262183517>n11262183516:walk",
+      "from": "n11262183517",
+      "to": "n11262183516",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "n11262183516>n11262183519:walk",
+      "from": "n11262183516",
+      "to": "n11262183519",
+      "type": "walk",
+      "dist": 15.5
+    },
+    {
+      "id": "n11262183519>n11262183520:walk",
+      "from": "n11262183519",
+      "to": "n11262183520",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n11262183523>n11262183524:walk",
+      "from": "n11262183523",
+      "to": "n11262183524",
+      "type": "walk",
+      "dist": 4
+    },
+    {
+      "id": "n11262183524>n4960030804:walk",
+      "from": "n11262183524",
+      "to": "n4960030804",
+      "type": "walk",
+      "dist": 4.5
+    },
+    {
+      "id": "n11262183529>n13555854744:walk",
+      "from": "n11262183529",
+      "to": "n13555854744",
+      "type": "walk",
+      "dist": 5
+    },
+    {
+      "id": "n11262183535>n11262183533:walk",
+      "from": "n11262183535",
+      "to": "n11262183533",
+      "type": "walk",
+      "dist": 10
+    },
+    {
+      "id": "n12087421740>n12088561577:walk",
+      "from": "n12087421740",
+      "to": "n12088561577",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n12088561577>n12087421710:walk",
+      "from": "n12088561577",
+      "to": "n12087421710",
+      "type": "walk",
+      "dist": 19.5
+    },
+    {
+      "id": "n12087421726>n12087421715:walk",
+      "from": "n12087421726",
+      "to": "n12087421715",
+      "type": "walk",
+      "dist": 25
+    },
+    {
+      "id": "n6134454489_B1>n12087421717:walk",
+      "from": "n6134454489_B1",
+      "to": "n12087421717",
+      "type": "walk",
+      "dist": 15
+    },
+    {
+      "id": "n12087421738>n12087421718:walk",
+      "from": "n12087421738",
+      "to": "n12087421718",
+      "type": "walk",
+      "dist": 15
+    },
+    {
+      "id": "n12087421718>n12087421717:walk",
+      "from": "n12087421718",
+      "to": "n12087421717",
+      "type": "walk",
+      "dist": 4
+    },
+    {
+      "id": "n12087421717>n12087421719:walk",
+      "from": "n12087421717",
+      "to": "n12087421719",
+      "type": "walk",
+      "dist": 20.5
+    },
+    {
+      "id": "n12087421728>n12087421721:walk",
+      "from": "n12087421728",
+      "to": "n12087421721",
+      "type": "walk",
+      "dist": 29
+    },
+    {
+      "id": "n12087421721>n12087421724:walk",
+      "from": "n12087421721",
+      "to": "n12087421724",
+      "type": "walk",
+      "dist": 68.5
+    },
+    {
+      "id": "n12087421724>n12087421730:walk",
+      "from": "n12087421724",
+      "to": "n12087421730",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n12087421730>n12087421723:walk",
+      "from": "n12087421730",
+      "to": "n12087421723",
+      "type": "walk",
+      "dist": 11.5
+    },
+    {
+      "id": "n12087421723>n12088561596:walk",
+      "from": "n12087421723",
+      "to": "n12088561596",
+      "type": "walk",
+      "dist": 97
+    },
+    {
+      "id": "n12088561596>n12088561595:walk",
+      "from": "n12088561596",
+      "to": "n12088561595",
+      "type": "walk",
+      "dist": 41
+    },
+    {
+      "id": "n12088561595>n12087421722:walk",
+      "from": "n12088561595",
+      "to": "n12087421722",
+      "type": "walk",
+      "dist": 63.5
+    },
+    {
+      "id": "n12087421722>n12087421746:walk",
+      "from": "n12087421722",
+      "to": "n12087421746",
+      "type": "walk",
+      "dist": 11
+    },
+    {
+      "id": "n4960030803>n12087421741:walk",
+      "from": "n4960030803",
+      "to": "n12087421741",
+      "type": "walk",
+      "dist": 21.5
+    },
+    {
+      "id": "n3881407484>n3881407483:walk",
+      "from": "n3881407484",
+      "to": "n3881407483",
+      "type": "walk",
+      "dist": 24
+    },
+    {
+      "id": "n12087421736>n12087421735_B1:walk",
+      "from": "n12087421736",
+      "to": "n12087421735_B1",
+      "type": "walk",
+      "dist": 9
+    },
+    {
+      "id": "n12087421737>n12087421744:walk",
+      "from": "n12087421737",
+      "to": "n12087421744",
+      "type": "walk",
+      "dist": 17
+    },
+    {
+      "id": "n12087421744>n12087421736:walk",
+      "from": "n12087421744",
+      "to": "n12087421736",
+      "type": "walk",
+      "dist": 23
+    },
+    {
+      "id": "n12087421736>n12087421731:walk",
+      "from": "n12087421736",
+      "to": "n12087421731",
+      "type": "walk",
+      "dist": 1.5
+    },
+    {
+      "id": "n12087421740>n3881407484:walk",
+      "from": "n12087421740",
+      "to": "n3881407484",
+      "type": "walk",
+      "dist": 56.5
+    },
+    {
+      "id": "n3881407484>n12087421719:walk",
+      "from": "n3881407484",
+      "to": "n12087421719",
+      "type": "walk",
+      "dist": 14.5
+    },
+    {
+      "id": "n12087421719>n12082104020:walk",
+      "from": "n12087421719",
+      "to": "n12082104020",
+      "type": "walk",
+      "dist": 57
+    },
+    {
+      "id": "n12082104020>n12087421726:walk",
+      "from": "n12082104020",
+      "to": "n12087421726",
+      "type": "walk",
+      "dist": 15.5
+    },
+    {
+      "id": "n12087421751>n12087421712:walk",
+      "from": "n12087421751",
+      "to": "n12087421712",
+      "type": "walk",
+      "dist": 6
+    },
+    {
+      "id": "n12087421712>n12087421748_1F:walk",
+      "from": "n12087421712",
+      "to": "n12087421748_1F",
+      "type": "walk",
+      "dist": 4
+    },
+    {
+      "id": "n12087421744>n12087421742:walk",
+      "from": "n12087421744",
+      "to": "n12087421742",
+      "type": "walk",
+      "dist": 33
+    },
+    {
+      "id": "n12087421742>n12087421743:walk",
+      "from": "n12087421742",
+      "to": "n12087421743",
+      "type": "walk",
+      "dist": 16
+    },
+    {
+      "id": "n6681619230>n12087421745:stairs",
+      "from": "n6681619230",
+      "to": "n12087421745",
+      "type": "stairs",
+      "dist": 3.5
+    },
+    {
+      "id": "n12088561598_B1>n12088561577:walk",
+      "from": "n12088561598_B1",
+      "to": "n12088561577",
+      "type": "walk",
+      "dist": 5.5
+    },
+    {
+      "id": "n12088561583>n12088561579:walk",
+      "from": "n12088561583",
+      "to": "n12088561579",
+      "type": "walk",
+      "dist": 9
+    },
+    {
+      "id": "n12088561579>n12088561578:walk",
+      "from": "n12088561579",
+      "to": "n12088561578",
+      "type": "walk",
+      "dist": 13
+    },
+    {
+      "id": "n12088561578>n12088561582:walk",
+      "from": "n12088561578",
+      "to": "n12088561582",
+      "type": "walk",
+      "dist": 10.5
+    },
+    {
+      "id": "n12088561585>n12088561584:walk",
+      "from": "n12088561585",
+      "to": "n12088561584",
+      "type": "walk",
+      "dist": 9.5
+    },
+    {
+      "id": "n12088561590>n12088561589:walk",
+      "from": "n12088561590",
+      "to": "n12088561589",
+      "type": "walk",
+      "dist": 12.5
+    },
+    {
+      "id": "n12088561595>n12088561592:walk",
+      "from": "n12088561595",
+      "to": "n12088561592",
+      "type": "walk",
+      "dist": 7
+    },
+    {
+      "id": "n12087421728>n12088561596:walk",
+      "from": "n12087421728",
+      "to": "n12088561596",
+      "type": "walk",
+      "dist": 22.5
+    },
+    {
+      "id": "n11262183530>n13555854740:walk",
+      "from": "n11262183530",
+      "to": "n13555854740",
+      "type": "walk",
+      "dist": 3
+    },
+    {
+      "id": "n11262183531>n13555854742:walk",
+      "from": "n11262183531",
+      "to": "n13555854742",
+      "type": "walk",
+      "dist": 2
+    },
+    {
+      "id": "n13945014486>n3707479442:walk",
+      "from": "n13945014486",
+      "to": "n3707479442",
+      "type": "walk",
+      "dist": 5
+    },
+    {
+      "id": "n3881407478>n3707479438:stairs",
+      "from": "n3881407478",
+      "to": "n3707479438",
+      "type": "stairs",
+      "dist": 22.5,
+      "note": "OSM：樓梯端點的樓層是推測的"
+    },
+    {
+      "id": "n3556411099>n4462652050:stairs",
+      "from": "n3556411099",
+      "to": "n4462652050",
+      "type": "stairs",
+      "dist": 60.5
+    },
+    {
+      "id": "n4462652052>n3556410802:stairs",
+      "from": "n4462652052",
+      "to": "n3556410802",
+      "type": "stairs",
+      "dist": 57.5
+    },
+    {
+      "id": "n3707479455>n6134454487:stairs",
+      "from": "n3707479455",
+      "to": "n6134454487",
+      "type": "stairs",
+      "dist": 26.5,
+      "note": "OSM：樓梯端點的樓層是推測的"
+    },
+    {
+      "id": "n6681619231>n11262183523:stairs",
+      "from": "n6681619231",
+      "to": "n11262183523",
+      "type": "stairs",
+      "dist": 34.5
+    },
+    {
+      "id": "n7002886712>n7002886687:escalator",
+      "from": "n7002886712",
+      "to": "n7002886687",
+      "type": "escalator",
+      "dist": 57,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n7002886726>n7002886702:escalator",
+      "from": "n7002886726",
+      "to": "n7002886702",
+      "type": "escalator",
+      "dist": 56.5,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n7839488061>n3505143594:stairs",
+      "from": "n7839488061",
+      "to": "n3505143594",
+      "type": "stairs",
+      "dist": 36
+    },
+    {
+      "id": "n11220248656>n9260092525:escalator",
+      "from": "n11220248656",
+      "to": "n9260092525",
+      "type": "escalator",
+      "dist": 50,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n11220248642>n6048308241:escalator",
+      "from": "n11220248642",
+      "to": "n6048308241",
+      "type": "escalator",
+      "dist": 40.5,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n11222641903>n11222641900:stairs",
+      "from": "n11222641903",
+      "to": "n11222641900",
+      "type": "stairs",
+      "dist": 28
+    },
+    {
+      "id": "n11222641904>n11222641905:stairs",
+      "from": "n11222641904",
+      "to": "n11222641905",
+      "type": "stairs",
+      "dist": 29
+    },
+    {
+      "id": "n11225066904>n2793285507:stairs",
+      "from": "n11225066904",
+      "to": "n2793285507",
+      "type": "stairs",
+      "dist": 39
+    },
+    {
+      "id": "n11225066905>n2793285508:stairs",
+      "from": "n11225066905",
+      "to": "n2793285508",
+      "type": "stairs",
+      "dist": 39
+    },
+    {
+      "id": "n11225066907>n11225066910:stairs",
+      "from": "n11225066907",
+      "to": "n11225066910",
+      "type": "stairs",
+      "dist": 51
+    },
+    {
+      "id": "n11225066911>n3192472090:escalator",
+      "from": "n11225066911",
+      "to": "n3192472090",
+      "type": "escalator",
+      "dist": 37,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n11262183519>n11262183518:escalator",
+      "from": "n11262183519",
+      "to": "n11262183518",
+      "type": "escalator",
+      "dist": 26,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n11262183521>n3505143795:stairs",
+      "from": "n11262183521",
+      "to": "n3505143795",
+      "type": "stairs",
+      "dist": 55,
+      "note": "OSM：樓梯端點的樓層是推測的"
+    },
+    {
+      "id": "n11262183522>n3505143496:stairs",
+      "from": "n11262183522",
+      "to": "n3505143496",
+      "type": "stairs",
+      "dist": 75.5
+    },
+    {
+      "id": "n11262183526>n4406419456:stairs",
+      "from": "n11262183526",
+      "to": "n4406419456",
+      "type": "stairs",
+      "dist": 34.5
+    },
+    {
+      "id": "n9606065408>n11262183529:escalator",
+      "from": "n9606065408",
+      "to": "n11262183529",
+      "type": "escalator",
+      "dist": 25.5,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n11262183534>n11262183535:stairs",
+      "from": "n11262183534",
+      "to": "n11262183535",
+      "type": "stairs",
+      "dist": 34.5
+    },
+    {
+      "id": "n11262183535>n3505143694:stairs",
+      "from": "n11262183535",
+      "to": "n3505143694",
+      "type": "stairs",
+      "dist": 34.5
+    },
+    {
+      "id": "n11225066907>n3505143997:stairs",
+      "from": "n11225066907",
+      "to": "n3505143997",
+      "type": "stairs",
+      "dist": 64
+    },
+    {
+      "id": "n12087421710>n3505143993:stairs",
+      "from": "n12087421710",
+      "to": "n3505143993",
+      "type": "stairs",
+      "dist": 35
+    },
+    {
+      "id": "n12087421723>n12087421718:stairs",
+      "from": "n12087421723",
+      "to": "n12087421718",
+      "type": "stairs",
+      "dist": 30.5
+    },
+    {
+      "id": "n12087421715>n2793285506:stairs",
+      "from": "n12087421715",
+      "to": "n2793285506",
+      "type": "stairs",
+      "dist": 40.5
+    },
+    {
+      "id": "n12087421728>n12087421741:stairs",
+      "from": "n12087421728",
+      "to": "n12087421741",
+      "type": "stairs",
+      "dist": 28.5
+    },
+    {
+      "id": "n12087421730>n12087421744:stairs",
+      "from": "n12087421730",
+      "to": "n12087421744",
+      "type": "stairs",
+      "dist": 48
+    },
+    {
+      "id": "n12087421731>n12087421754:stairs",
+      "from": "n12087421731",
+      "to": "n12087421754",
+      "type": "stairs",
+      "dist": 39.5
+    },
+    {
+      "id": "n12087421737>n12087421732:stairs",
+      "from": "n12087421737",
+      "to": "n12087421732",
+      "type": "stairs",
+      "dist": 38
+    },
+    {
+      "id": "n12087421738>n14254320847:escalator",
+      "from": "n12087421738",
+      "to": "n14254320847",
+      "type": "escalator",
+      "dist": 29,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n12087421741>n12087421751:stairs",
+      "from": "n12087421741",
+      "to": "n12087421751",
+      "type": "stairs",
+      "dist": 37.5
+    },
+    {
+      "id": "n12087421743>n3505143793:stairs",
+      "from": "n12087421743",
+      "to": "n3505143793",
+      "type": "stairs",
+      "dist": 42
+    },
+    {
+      "id": "n12087421746>n4960030794:stairs",
+      "from": "n12087421746",
+      "to": "n4960030794",
+      "type": "stairs",
+      "dist": 38.5
+    },
+    {
+      "id": "n12087421747>n4476417054:stairs",
+      "from": "n12087421747",
+      "to": "n4476417054",
+      "type": "stairs",
+      "dist": 28
+    },
+    {
+      "id": "n12088561583>n3355241659:stairs",
+      "from": "n12088561583",
+      "to": "n3355241659",
+      "type": "stairs",
+      "dist": 65.5
+    },
+    {
+      "id": "n12088561582>n4476417057:stairs",
+      "from": "n12088561582",
+      "to": "n4476417057",
+      "type": "stairs",
+      "dist": 58
+    },
+    {
+      "id": "n12088561584>n4476417058:stairs",
+      "from": "n12088561584",
+      "to": "n4476417058",
+      "type": "stairs",
+      "dist": 58.5
+    },
+    {
+      "id": "n12088561586>n4476417059:stairs",
+      "from": "n12088561586",
+      "to": "n4476417059",
+      "type": "stairs",
+      "dist": 50
+    },
+    {
+      "id": "n12088561591>n4476417055:stairs",
+      "from": "n12088561591",
+      "to": "n4476417055",
+      "type": "stairs",
+      "dist": 58
+    },
+    {
+      "id": "n12088561590>n3355241658:stairs",
+      "from": "n12088561590",
+      "to": "n3355241658",
+      "type": "stairs",
+      "dist": 79.5
+    },
+    {
+      "id": "n10908652075>n3355241657:stairs",
+      "from": "n10908652075",
+      "to": "n3355241657",
+      "type": "stairs",
+      "dist": 53.5
+    },
+    {
+      "id": "n12088561592>n4476417053:stairs",
+      "from": "n12088561592",
+      "to": "n4476417053",
+      "type": "stairs",
+      "dist": 79.5
+    },
+    {
+      "id": "n12088561599>n12087421740:stairs",
+      "from": "n12088561599",
+      "to": "n12087421740",
+      "type": "stairs",
+      "dist": 35.5
+    },
+    {
+      "id": "n13555854739>n11262183530:escalator",
+      "from": "n13555854739",
+      "to": "n11262183530",
+      "type": "escalator",
+      "dist": 24.5,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n13555854744>n11262183531:escalator",
+      "from": "n13555854744",
+      "to": "n11262183531",
+      "type": "escalator",
+      "dist": 20,
+      "note": "OSM：手扶梯方向未知（conveying=yes）"
+    },
+    {
+      "id": "n3707479440>n13945014486:stairs",
+      "from": "n3707479440",
+      "to": "n13945014486",
+      "type": "stairs",
+      "dist": 22
+    },
+    {
+      "id": "n6134454489_1F>n14254267475:walk",
+      "from": "n6134454489_1F",
+      "to": "n14254267475",
+      "type": "walk",
+      "dist": 12,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n6134454489_B1>n6134454489_1F:elevator",
+      "from": "n6134454489_B1",
+      "to": "n6134454489_1F",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n6224730660_B2>n10908652071:walk",
+      "from": "n6224730660_B2",
+      "to": "n10908652071",
+      "type": "walk",
+      "dist": 18.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n6224730660_1F>n3556411099:walk",
+      "from": "n6224730660_1F",
+      "to": "n3556411099",
+      "type": "walk",
+      "dist": 10.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n6224730660_B2>n6224730660_1F:elevator",
+      "from": "n6224730660_B2",
+      "to": "n6224730660_1F",
+      "type": "elevator",
+      "dist": 12
+    },
+    {
+      "id": "n9266255461_B2>n9266255461_B1:elevator",
+      "from": "n9266255461_B2",
+      "to": "n9266255461_B1",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n9266255461_B1>n9266255461_1F:elevator",
+      "from": "n9266255461_B1",
+      "to": "n9266255461_1F",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n9277546671>n10908652177:walk",
+      "from": "n9277546671",
+      "to": "n10908652177",
+      "type": "walk",
+      "dist": 6.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n11262183532_B2>n11262183534:walk",
+      "from": "n11262183532_B2",
+      "to": "n11262183534",
+      "type": "walk",
+      "dist": 18,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n11262183532_1F>n3505143694:walk",
+      "from": "n11262183532_1F",
+      "to": "n3505143694",
+      "type": "walk",
+      "dist": 11,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n11262183532_B2>n11262183532_1F:elevator",
+      "from": "n11262183532_B2",
+      "to": "n11262183532_1F",
+      "type": "elevator",
+      "dist": 12
+    },
+    {
+      "id": "n12087421735_1F>n12087421754:walk",
+      "from": "n12087421735_1F",
+      "to": "n12087421754",
+      "type": "walk",
+      "dist": 15.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n12087421735_B2>n12087421735_B1:elevator",
+      "from": "n12087421735_B2",
+      "to": "n12087421735_B1",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n12087421735_B1>n12087421735_1F:elevator",
+      "from": "n12087421735_B1",
+      "to": "n12087421735_1F",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n12087421748_B2>n12087421748_1F:elevator",
+      "from": "n12087421748_B2",
+      "to": "n12087421748_1F",
+      "type": "elevator",
+      "dist": 12
+    },
+    {
+      "id": "n12088561598_B2>n12088561598_B1:elevator",
+      "from": "n12088561598_B2",
+      "to": "n12088561598_B1",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n14254267473_B1>n6134454489_B1:walk",
+      "from": "n14254267473_B1",
+      "to": "n6134454489_B1",
+      "type": "walk",
+      "dist": 1.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n14254267473_1F>n6134454489_1F:walk",
+      "from": "n14254267473_1F",
+      "to": "n6134454489_1F",
+      "type": "walk",
+      "dist": 1.5,
+      "note": "OSM：電梯自動連到最近的通道"
+    },
+    {
+      "id": "n14254267473_B1>n14254267473_1F:elevator",
+      "from": "n14254267473_B1",
+      "to": "n14254267473_1F",
+      "type": "elevator",
+      "dist": 6
+    },
+    {
+      "id": "n3355241664>n4476417053:walk",
+      "from": "n3355241664",
+      "to": "n4476417053",
+      "type": "walk",
+      "dist": 28,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n9369867439>n14254267484:walk",
+      "from": "n9369867439",
+      "to": "n14254267484",
+      "type": "walk",
+      "dist": 17,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n11225066908>n11225066907:walk",
+      "from": "n11225066908",
+      "to": "n11225066907",
+      "type": "walk",
+      "dist": 12.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n12087421750>n12087421751:walk",
+      "from": "n12087421750",
+      "to": "n12087421751",
+      "type": "walk",
+      "dist": 25,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n12087421752>n3355241664:walk",
+      "from": "n12087421752",
+      "to": "n3355241664",
+      "type": "walk",
+      "dist": 23.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n12087421753>n4476417053:walk",
+      "from": "n12087421753",
+      "to": "n4476417053",
+      "type": "walk",
+      "dist": 19.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479258>n12087421712:walk",
+      "from": "n14182479258",
+      "to": "n12087421712",
+      "type": "walk",
+      "dist": 13.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479260>n14182479258:walk",
+      "from": "n14182479260",
+      "to": "n14182479258",
+      "type": "walk",
+      "dist": 8.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479262>n14182573224:walk",
+      "from": "n14182479262",
+      "to": "n14182573224",
+      "type": "walk",
+      "dist": 18.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479263>n14182573224:walk",
+      "from": "n14182479263",
+      "to": "n14182573224",
+      "type": "walk",
+      "dist": 16.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479265>n14182479263:walk",
+      "from": "n14182479265",
+      "to": "n14182479263",
+      "type": "walk",
+      "dist": 10,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182479268>n14182479262:walk",
+      "from": "n14182479268",
+      "to": "n14182479262",
+      "type": "walk",
+      "dist": 9.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182529174>n4406419456:walk",
+      "from": "n14182529174",
+      "to": "n4406419456",
+      "type": "walk",
+      "dist": 6.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182529180>n14182529174:walk",
+      "from": "n14182529180",
+      "to": "n14182529174",
+      "type": "walk",
+      "dist": 8.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182529190>n3505143694:walk",
+      "from": "n14182529190",
+      "to": "n3505143694",
+      "type": "walk",
+      "dist": 7,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14182529193>n14182529190:walk",
+      "from": "n14182529193",
+      "to": "n14182529190",
+      "type": "walk",
+      "dist": 9,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n14254320806>n12087421750:walk",
+      "from": "n14254320806",
+      "to": "n12087421750",
+      "type": "walk",
+      "dist": 1.5,
+      "note": "OSM：出口自動連到最近的通道"
+    },
+    {
+      "id": "n3707479439>n3707479456:walk",
+      "from": "n3707479439",
+      "to": "n3707479456",
+      "type": "walk",
+      "dist": 15
+    },
+    {
+      "id": "n4958026457>n7839706855:walk",
+      "from": "n4958026457",
+      "to": "n7839706855",
+      "type": "walk",
+      "dist": 42
+    },
+    {
+      "id": "n4960030804>n4960030803:walk",
+      "from": "n4960030804",
+      "to": "n4960030803",
+      "type": "walk",
+      "dist": 104
+    },
+    {
+      "id": "n6681619230>n5345261509:walk",
+      "from": "n6681619230",
+      "to": "n5345261509",
+      "type": "walk",
+      "dist": 108
+    },
+    {
+      "id": "n10908652153>n9606065408:walk",
+      "from": "n10908652153",
+      "to": "n9606065408",
+      "type": "walk",
+      "dist": 15.5
+    },
+    {
+      "id": "n4462652053>n12088561599:walk",
+      "from": "n4462652053",
+      "to": "n12088561599",
+      "type": "walk",
+      "dist": 12
+    },
+    {
+      "id": "n12088561586>n12088561591:walk",
+      "from": "n12088561586",
+      "to": "n12088561591",
+      "type": "walk",
+      "dist": 36.5
+    },
+    {
+      "id": "n12088561591>n10908652073:walk",
+      "from": "n12088561591",
+      "to": "n10908652073",
+      "type": "walk",
+      "dist": 47
+    },
+    {
+      "id": "n10908652147>n10908652162:walk",
+      "from": "n10908652147",
+      "to": "n10908652162",
+      "type": "walk",
+      "dist": 126.5
+    },
+    {
+      "id": "n10908652162>n10908652160:walk",
+      "from": "n10908652162",
+      "to": "n10908652160",
+      "type": "walk",
+      "dist": 131
+    },
+    {
+      "id": "n10908652165>n10908652163:walk",
+      "from": "n10908652165",
+      "to": "n10908652163",
+      "type": "walk",
+      "dist": 73
+    },
+    {
+      "id": "n10908652152>n10908652156:walk",
+      "from": "n10908652152",
+      "to": "n10908652156",
+      "type": "walk",
+      "dist": 131
+    },
+    {
+      "id": "n10908652156>n10908652150:walk",
+      "from": "n10908652156",
+      "to": "n10908652150",
+      "type": "walk",
+      "dist": 124.5
+    },
+    {
+      "id": "n10908652177>n10908652176:walk",
+      "from": "n10908652177",
+      "to": "n10908652176",
+      "type": "walk",
+      "dist": 40.5
+    },
+    {
+      "id": "n11222641899>n11222641904:walk",
+      "from": "n11222641899",
+      "to": "n11222641904",
+      "type": "walk",
+      "dist": 17.5
+    },
+    {
+      "id": "n11222641899>n11222641898:walk",
+      "from": "n11222641899",
+      "to": "n11222641898",
+      "type": "walk",
+      "dist": 39.5
+    },
+    {
+      "id": "n11225066900>n2793285508:walk",
+      "from": "n11225066900",
+      "to": "n2793285508",
+      "type": "walk",
+      "dist": 7.5
+    },
+    {
+      "id": "n11262183524>n11262183526:walk",
+      "from": "n11262183524",
+      "to": "n11262183526",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n12087421735_B2>n12087421724:walk",
+      "from": "n12087421735_B2",
+      "to": "n12087421724",
+      "type": "walk",
+      "dist": 36
+    },
+    {
+      "id": "n12087421721>n12087421748_B2:walk",
+      "from": "n12087421721",
+      "to": "n12087421748_B2",
+      "type": "walk",
+      "dist": 17
+    },
+    {
+      "id": "n12087421728>n12087421746:walk",
+      "from": "n12087421728",
+      "to": "n12087421746",
+      "type": "walk",
+      "dist": 115.5
+    },
+    {
+      "id": "n12087421726>n7839488061:walk",
+      "from": "n12087421726",
+      "to": "n7839488061",
+      "type": "walk",
+      "dist": 91.5
+    },
+    {
+      "id": "n12088561592>n12088561593:walk",
+      "from": "n12088561592",
+      "to": "n12088561593",
+      "type": "walk",
+      "dist": 22.5
+    },
+    {
+      "id": "n12088561596>n12088561597:walk",
+      "from": "n12088561596",
+      "to": "n12088561597",
+      "type": "walk",
+      "dist": 33
+    },
+    {
+      "id": "n13555854743>n11262183531:walk",
+      "from": "n13555854743",
+      "to": "n11262183531",
+      "type": "walk",
+      "dist": 8.5
+    },
+    {
+      "id": "n13555854741>n11262183530:walk",
+      "from": "n13555854741",
+      "to": "n11262183530",
+      "type": "walk",
+      "dist": 7.5
+    },
+    {
+      "id": "n3707479440>n6134452981:walk",
+      "from": "n3707479440",
+      "to": "n6134452981",
+      "type": "walk",
+      "dist": 44
+    },
+    {
+      "id": "n6939419002>n14254267475:walk",
+      "from": "n6939419002",
+      "to": "n14254267475",
+      "type": "walk",
+      "dist": 6.5
+    },
+    {
+      "id": "n10908652159>n10908652154:walk",
+      "from": "n10908652159",
+      "to": "n10908652154",
+      "type": "walk",
+      "dist": 74.5
+    },
+    {
+      "id": "n10908652177>n11220248657:walk",
+      "from": "n10908652177",
+      "to": "n11220248657",
+      "type": "walk",
+      "dist": 87
+    },
+    {
+      "id": "n14182573224>n14254267484:walk",
+      "from": "n14182573224",
+      "to": "n14254267484",
+      "type": "walk",
+      "dist": 49
+    },
+    {
+      "id": "n10908652176>n11220248684:walk",
+      "from": "n10908652176",
+      "to": "n11220248684",
+      "type": "walk",
+      "dist": 795.5
+    }
+  ]
+}

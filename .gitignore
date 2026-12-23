@@ -13,3 +13,6 @@ dist/
 data/plans/
 data/backups/
 *.tmp
+
+# OSM 原始下載（可重新下載）
+data/osm/

@@ -12,7 +12,8 @@
     "start": "npm run start -w @polaris/server",
     "test": "vitest run",
     "validate": "node scripts/validate-station.ts",
-    "typecheck": "tsc -p packages/core && tsc -p apps/server && tsc -p apps/web",
+    "import:osm": "node scripts/osm-import.ts",
+    "typecheck": "tsc -p packages/core && tsc -p apps/server && tsc -p apps/web && tsc -p scripts",
     "tunnel": "cloudflared tunnel --url http://localhost:8787"
   },
   "engines": {

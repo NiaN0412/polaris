@@ -32,7 +32,7 @@ export function calibratePlan(p: FloorPlan, a: { u: number; v: number }, b: { u:
 }
 
 /** 垂直移動每層的等效距離（公尺），用於新邊的預設值；實際值可在編輯器修改。 */
-const PER_LEVEL: Partial<Record<EdgeType, number>> = { stairs: 15, escalator: 12, elevator: 6 };
+export const PER_LEVEL: Partial<Record<EdgeType, number>> = { stairs: 15, escalator: 12, elevator: 6 };
 
 /** 依兩端座標與樓層差建議的邊長（公尺，取到 0.5）。 */
 export function suggestDist(a: StationNode, b: StationNode, type: EdgeType, levelDiff = 0): number {

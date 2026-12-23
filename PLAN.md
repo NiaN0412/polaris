@@ -66,7 +66,8 @@
 ### Phase 1 — 空間模型 v2 與資料工具（最重要）
 
 > **進度（2026-12-18）**：✅ 資料編輯器 `/editor`（底圖、兩點校正、連線工具、跨樓層連線、復原、草稿暫存、即時驗證、存檔熱更新）、✅ 驗證加強（付費區進出閘門、孤立節點、重複邊、距離合理性、營業時間格式，並標出問題位置）、✅ 寫入權限（本機或 EDITOR_TOKEN）、✅ 資料來源調查（[docs/SOURCES.md](docs/SOURCES.md)）、23 個測試。
-> ⏳ 還沒做：實際描圖建立 B1＋轉乘資料（要先決定要不要匯入 OSM，見 SOURCES.md 的授權注意）。
+> ✅ OSM 匯入工具（`npm run import:osm`，資料採 ODbL）：地下街與出口骨架 251 節點，驗證 0 錯誤，草稿在 `data/station.osm.json`。
+> ⏳ 還沒做：OSM 缺的台鐵／高鐵／捷運大廳、閘門、月台連通，要用北捷 PDF 在編輯器裡補；地下街樓層要現場確認。
 - **新的資料結構**
   - 節點：`id, floor, x, z, kind（出入口/閘門/電梯/樓梯口/手扶梯口/店家/指示牌/路口）, area（free｜paid:MRT｜paid:TRA｜paid:THSR｜paid:A1）, landmarks[], signs[]`
   - 邊：`from, to, type, dist, oneway, hours, width, steps`

@@ -62,3 +62,17 @@ npm run tunnel     # Cloudflare Tunnel 取得 https 網址（需先安裝 cloudf
 - 邊的 `id` 可省略，預設為 `from>to:type`
 - 樓層 `plan`：底圖檔名與擺放（`x`, `z` 左上角公尺座標、`scale` 公尺/像素、`rotation` 度）
 - 邊另有選填的 `width`（淨寬公尺）、`steps`（階數）、`note`
+
+## 從 OpenStreetMap 匯入
+
+```bash
+npm run import:osm -- --fetch   # 下載北車範圍的 OSM 資料（data/osm/，不進版控）並轉換
+npm run import:osm              # 用已下載的資料重新轉換
+```
+
+產出 `data/station.osm.json`（草稿），在編輯器按「匯入」載入、修正後再存檔。
+匯入會：只取地下室內的步行路網、依相連通道推斷樓梯端點的樓層、電梯每層一個節點、
+從月台往外推付費區（碰到閘門停）、合併沒有意義的轉折點、只留最大的連通區塊。
+
+**授權**：`data/station.osm.json` 以及由它修改而來的資料衍生自 OpenStreetMap，
+依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) 釋出，須標示「© OpenStreetMap contributors」。
