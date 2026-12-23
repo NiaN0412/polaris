@@ -110,6 +110,8 @@ export class StationScene {
 
   private clear(g: THREE.Group) {
     g.traverse(o => {
+      // group.clear() 只會對直接子物件觸發 removed，掛在節點底下的標籤 DOM 會殘留，必須自己拿掉
+      if (o instanceof CSS2DObject) o.element.remove();
       if (o instanceof THREE.Mesh || o instanceof THREE.Line) {
         o.geometry.dispose();
         (Array.isArray(o.material) ? o.material : [o.material]).forEach(m => m.dispose());

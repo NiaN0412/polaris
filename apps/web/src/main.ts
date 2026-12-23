@@ -1,8 +1,9 @@
 import './style.css';
 import {
-  describeLocation, describeStep, findRoute, indexStation,
+  describeLocation, describeStep, findRoute, indexStation, listPlaces, placeName,
   type EdgeState, type Mode, type Route, type Station,
 } from '@polaris/core';
+import { Picker, type PickTarget } from './picker.ts';
 import { StationScene, type ViewKind } from './scene.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -32,23 +33,38 @@ if (kept) {
   sessionStorage.removeItem('polaris.keep');
   try { Object.assign(S, JSON.parse(kept)); } catch { /* 忽略壞資料 */ }
 }
-if (!idx.nodes.has(S.from!)) S.from = station.nodes[0]?.id ?? null;
-if (!idx.nodes.has(S.to!)) S.to = station.nodes[1]?.id ?? null;
+// 預設：第一個出口 → 第一個月台（資料換了、舊的 id 不存在時也一樣）
+const starters = listPlaces(station.nodes);
+if (!idx.nodes.has(S.from!)) S.from = starters.find(p => p.category === 'exit')?.node.id ?? starters[0]?.node.id ?? null;
+if (!idx.nodes.has(S.to!)) S.to = starters.find(p => p.category === 'platform')?.node.id ?? starters[1]?.node.id ?? null;
 
 $('simWarn').hidden = !station.meta.simulated;
 const scene = new StationScene($('canvasWrap'), idx, [$('floorTabs'), $('viewTabs'), $('selCard')]);
 
-// ---------- 選單 ----------
+// ---------- 出發地／目的地 ----------
 const floorsTopDown = [...station.floors].sort((a, b) => b.level - a.level);
-const options = floorsTopDown.map(f => {
-  const items = station.nodes.filter(n => n.floor === f.id);
-  return `<optgroup label="${f.name}">${items.map(n => `<option value="${n.id}">${n.zone}｜${n.name}</option>`).join('')}</optgroup>`;
-}).join('');
-const fromSel = $<HTMLSelectElement>('fromSel'), toSel = $<HTMLSelectElement>('toSel'), modeSel = $<HTMLSelectElement>('modeSel');
-fromSel.innerHTML = toSel.innerHTML = options;
-fromSel.onchange = () => { S.from = fromSel.value; update(); };
-toSel.onchange = () => { S.to = toSel.value; update(); };
-modeSel.onchange = () => { S.mode = modeSel.value as Mode; update(); };
+/** 在地圖上點選時，點到的節點要填到哪一格 */
+let mapPickFor: PickTarget | null = null;
+const picker = new Picker(idx, {
+  onSelect(target, id) { S[target] = id; update(); },
+  onMapPick(target) {
+    mapPickFor = target;
+    $('selCard').hidden = true;
+    toast(`在地圖上點一個地點，設為${target === 'from' ? '出發地' : '目的地'}`);
+  },
+});
+const fromBtn = $('fromBtn'), toBtn = $('toBtn');
+fromBtn.onclick = () => picker.open('from', S.from);
+toBtn.onclick = () => picker.open('to', S.to);
+$('swapBtn').onclick = () => { [S.from, S.to] = [S.to, S.from]; update(); };
+document.querySelectorAll<HTMLButtonElement>('#modeTabs button').forEach(b => {
+  b.onclick = () => { S.mode = b.dataset.mode as Mode; update(); };
+});
+function showField(btn: HTMLElement, id: string | null, empty: string) {
+  const n = id ? idx.nodes.get(id) : undefined;
+  btn.querySelector('b')!.textContent = n ? `${placeName(n)}（${n.floor}）` : empty;
+  btn.classList.toggle('empty', !n);
+}
 
 const tabs = $('floorTabs');
 for (const f of ['all', ...floorsTopDown.map(f => f.id)]) {
@@ -73,18 +89,32 @@ document.querySelectorAll<HTMLButtonElement>('#viewTabs button').forEach(b => { 
 scene.onPick = id => {
   const card = $('selCard');
   if (!id) { card.hidden = true; return; }
+  if (mapPickFor) {
+    S[mapPickFor] = id;
+    mapPickFor = null;
+    card.hidden = true;
+    update();
+    return;
+  }
   const n = idx.nodes.get(id)!;
   card.hidden = false;
-  card.innerHTML = `<b>${n.name}</b><div class="sub">${describeLocation(idx, id)!.text}</div>
-    <button data-a="from">設為出發地</button><button data-a="to">設為目的地</button><button data-a="x">✕</button>`;
-  card.querySelectorAll<HTMLButtonElement>('button').forEach(b => {
+  card.replaceChildren();
+  const title = document.createElement('b');
+  title.textContent = placeName(n);
+  const sub = document.createElement('div');
+  sub.className = 'sub';
+  sub.textContent = describeLocation(idx, id)!.text;
+  card.append(title, sub);
+  for (const [a, label] of [['from', '設為出發地'], ['to', '設為目的地'], ['x', '✕']] as const) {
+    const b = document.createElement('button');
+    b.textContent = label;
     b.onclick = () => {
-      if (b.dataset.a === 'from') S.from = id;
-      if (b.dataset.a === 'to') S.to = id;
+      if (a !== 'x') { S[a] = id; if (n.name) Picker.remember(id); }
       card.hidden = true;
       update();
     };
-  });
+    card.appendChild(b);
+  }
 };
 
 // ---------- 路線 ----------
@@ -98,9 +128,13 @@ function update() {
 }
 
 function render() {
-  if (S.from) fromSel.value = S.from;
-  if (S.to) toSel.value = S.to;
-  modeSel.value = S.mode;
+  showField(fromBtn, S.from, '選擇出發地');
+  showField(toBtn, S.to, '選擇目的地');
+  document.querySelectorAll<HTMLButtonElement>('#modeTabs button').forEach(b => {
+    const on = b.dataset.mode === S.mode;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-checked', String(on));
+  });
   $('fromDesc').textContent = S.from ? `你在：${describeLocation(idx, S.from)!.text}` : '';
   const sum = $('routeSum'), ol = $('steps');
   ol.innerHTML = '';

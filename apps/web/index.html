@@ -37,16 +37,17 @@
       </header>
 
       <section class="card">
-        <label>出發地 <select id="fromSel"></select></label>
-        <label>目的地 <select id="toSel"></select></label>
-        <label>模式
-          <select id="modeSel">
-            <option value="normal">一般</option>
-            <option value="luggage">🧳 行李箱</option>
-            <option value="wheelchair">♿ 輪椅</option>
-            <option value="rush">🏃 趕車</option>
-          </select>
-        </label>
+        <div class="trip">
+          <button id="fromBtn" class="field from"><span class="pinDot"></span><span class="fv"><small>出發地</small><b></b></span></button>
+          <button id="toBtn" class="field to"><span class="pinDot"></span><span class="fv"><small>目的地</small><b></b></span></button>
+          <button id="swapBtn" class="swap" title="對調出發地與目的地" aria-label="對調出發地與目的地">⇅</button>
+        </div>
+        <div id="modeTabs" class="modes" role="radiogroup" aria-label="模式">
+          <button data-mode="normal">🚶 一般</button>
+          <button data-mode="luggage">🧳 行李箱</button>
+          <button data-mode="wheelchair">♿ 輪椅</button>
+          <button data-mode="rush">🏃 趕車</button>
+        </div>
         <div id="fromDesc" class="desc"></div>
         <div id="routeSum" class="sum"></div>
         <ol id="steps"></ol>

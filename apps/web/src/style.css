@@ -26,6 +26,46 @@ button { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); b
 #steps li { margin: 6px 0; color: #c4d2e6 }
 #steps li.gate { color: #d9b8ff }
 
+/* 出發地／目的地：兩個大按鈕＋對調 */
+.trip { position: relative; margin-top: 10px; display: grid; gap: 6px; padding-right: 44px }
+.field { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 9px 12px; background: #0e1727; border-radius: 10px }
+.field:hover { border-color: var(--accent) }
+.field .fv { display: flex; flex-direction: column; min-width: 0 }
+.field small { color: var(--mute); font-size: 11px }
+.field b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.field.empty b { color: var(--mute); font-weight: 400 }
+.pinDot { flex: none; width: 12px; height: 12px; border-radius: 50%; border: 3px solid #2b7fff }
+.field.to .pinDot { border-color: #ff8a2b; border-radius: 3px }
+.swap { position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; padding: 0; border-radius: 50%; font-size: 17px }
+.modes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 10px }
+.modes button { padding: 7px 2px; font-size: 13px; background: #0e1727 }
+.modes button.on { background: var(--accent); color: #04202a; border-color: var(--accent); font-weight: 700 }
+
+/* 地點挑選面板：桌機蓋在右側面板上，手機全螢幕 */
+#picker { position: fixed; z-index: 40; top: 0; right: 0; bottom: 0; width: 360px; background: var(--panel); border-left: 1px solid var(--line);
+  display: flex; flex-direction: column; padding: 12px 12px 0; box-shadow: -8px 0 24px #0006 }
+#picker[hidden] { display: none }
+.pk-head { display: flex; align-items: center; gap: 8px }
+.pk-back { width: 36px; height: 36px; padding: 0; font-size: 18px }
+.pk-title { font-size: 17px; font-weight: 700 }
+#picker input { margin-top: 10px; width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--accent); background: #0e1727; color: var(--text); font: inherit; font-size: 16px }
+.pk-chips { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0 4px; scrollbar-width: none; flex: none }
+.pk-chips button { flex: none; padding: 5px 11px; border-radius: 999px; font-size: 13px }
+.pk-chips button.on { background: var(--accent); color: #04202a; border-color: var(--accent); font-weight: 700 }
+.pk-map { margin-top: 6px; text-align: left; background: transparent; border-style: dashed; color: #cfe0f5; flex: none }
+.pk-list { flex: 1; overflow-y: auto; margin: 8px -12px 0; padding: 0 12px 24px; overscroll-behavior: contain }
+.pk-sec { position: sticky; top: 0; background: var(--panel); color: var(--mute); font-size: 12px; padding: 10px 0 4px; z-index: 1 }
+.pk-item { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: transparent; border: 0; border-radius: 8px; padding: 8px 6px }
+.pk-item:hover, .pk-item.active { background: #1d2b45 }
+.pk-item.current { outline: 1px solid var(--accent) }
+.pk-ico { flex: none; width: 28px; text-align: center; font-size: 17px }
+.pk-txt { display: flex; flex-direction: column; min-width: 0; flex: 1 }
+.pk-name { font-weight: 600 }
+.pk-code { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 5px; background: #7dffc4; color: #04202a; font-size: 12px; font-weight: 800 }
+.pk-sub { color: var(--mute); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.pk-check { color: var(--accent); font-weight: 700 }
+.pk-empty { color: var(--mute); padding: 20px 4px; line-height: 1.7 }
+
 /* overflow + isolation：CSS2D 標籤自帶 z-index，必須關在舞台裡，否則會蓋到工具列與下方面板 */
 #stage { position: relative; min-width: 0; min-height: 0; overflow: hidden; isolation: isolate }
 #canvasWrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; touch-action: none }
@@ -60,4 +100,5 @@ button { padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line); b
   #panel { border-left: 0; border-top: 1px solid var(--line) }
   #legend { display: none }
   #selCard { width: auto; left: 10px; right: 10px }
+  #picker { width: auto; left: 0; border-left: 0 }
 }
